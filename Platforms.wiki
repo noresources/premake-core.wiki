@@ -1,0 +1,64 @@
+== Platforms ==
+
+I am working on a replacement for the platforms API introduced in Premake 4.1. This is a big job, and it will take a while to cover all the gaps and port all of the existing code and actions. I'll be using this page to document the changes and current status; when it is done it will get merged into the official documentation.
+
+If you want to discuss this API, please use [[http://industriousone.com/forums/premake|the forums]]. Please do not comment inline.
+
+=== Current Status ===
+
+As of 24-Jan, Visual Studio 2008 C++ projects have been ported to the new API, with a few caveats:
+
+* You have to use the new action "vs2008ng". This allows the old "vs2008" action to continue to operate as normal until the new API is fully implemented.
+* The old platforms API should work with the new code, but the reverse is not true. If you use this API in your projects you will only be able to use the vs2008ng action.
+* It is slow. There is no caching or optimization, and it is doing a lot more work than necessary. I'll get to it.
+* I have only tested Windows builds so far. Other systems and architectures might be borked. Or not.
+* Not all features are available yet: file excludes and virtual paths in particular.
+* This is absolutely, positively, very much a work in progress. There are lots of ways to break things.
+
+=== The Platforms API ===
+
+"Platforms" is a bit of a misnomer here; once again I am following the Visual Studio nomenclature. Really, platforms are just another set of build configuration names, providing another axis on which to configure your project.
+
+{{{
+#!lua
+configuration { "Debug", "Release" }
+platforms { "Win32", "Win64", "Xbox360" }
+}}}
+
+Once set, your listed platforms will appear in the Platforms list of your IDE. So you can choose a "Debug Win32" build, or a "Release Xbox360" build, or any combination of the two lists.
+
+Just like the build configurations, the platform names have no meaning on their own. As before, you provide meaning by applying settings using the configuration function.
+
+{{{
+#!lua
+configuration { "Debug", "Release" }
+platforms { "Win32", "Win64", "Xbox360" }
+
+configuration { "Win32" }
+    system "Windows"
+    architecture "x32"
+
+configuration { "Win32" }
+    system "Windows"
+    architecture "x64"
+
+configuration { "Xbox360" }
+    system "Xbox360"
+}}}
+
+Unlike build configurations, platforms are completely optional. If you don't need them, just don't call the platforms function at all, and the toolset's default behavior will be used.
+
+Platforms are just another form of build configuration. You can use all of the same settings, and the same scoping rules apply. You can use the system() and architecture() settings without platforms, and you can use otherwise non-platform settings in a platform configuration. If you've ever done build configurations like "Debug Static", "Debug DLL", "Release Static", and "Release DLL", platforms can really simplify things. 
+
+{{{
+#!lua
+configuration { "Debug", "Release" }
+platforms { "Static", "DLL" }
+
+configuration { "Static" }
+    kind "StaticLib"
+
+configuration { "DLL" }
+    kind "SharedLib"
+    defines { "DLL_EXPORTS" }
+}}}
