@@ -7,3 +7,8 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 === Stuff In The Works ===
 
 * [[Platforms]]
+
+=== Extending Premake ===
+* [[Coding style]]
+* [[Lua tips]]
+* [[Extending API]]
