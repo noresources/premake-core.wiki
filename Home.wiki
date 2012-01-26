@@ -12,3 +12,7 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 * [[Coding style]]
 * [[Lua tips]]
 * [[Extending API]]
+
+=== Qt add-on ===
+* [[Getting started with Qt and Premake]]
+* [[Qt add-on reference manual]]
