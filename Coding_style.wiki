@@ -1,0 +1,9 @@
+== Coding style ==
+
+(To be completed)
+
+===Identation===
+* Tabs, no spaces
+
+=== Declarations ===
+* Declare functions and variables as local or inside module-specific namespace
