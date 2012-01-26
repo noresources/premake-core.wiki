@@ -1,16 +1,21 @@
+== Lua tips ==
+
 Short introduction for newcomers without previous Lua experience.
 
-== Differences from C and C++ ==
+=== Differences from C and C++ ===
 
 * Use **~=** instead of **!=** operator
 * You cannot use **+** to concatenate strings, use operator **..** instead
 * There are no shortcuts like **+=**, use full constructions like **a = a + b** 
 
-==  //a.name// has the same meaning as //a["name"]// ==
+
+===  //a.name// has the same meaning as //a["name"]// ===
 But a[name] is different.
 
-== Table traversal ==
-=== Iteration through array-like table ===
+
+=== Table traversal ===
+
+==== Iteration through array-like table ====
 {{{
 #!lua
 local t = { "a", "b", "c" }
@@ -30,7 +35,8 @@ If index (i) is unused you may often see it declared as '_' variable
 for _,v in ipairs(t) do
 }}}
 
-=== Iteration through associative table ===
+
+==== Iteration through associative table ====
 {{{
 #!lua
 basedir = {
