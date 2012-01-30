@@ -7,6 +7,7 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 === Stuff In The Works ===
 
 * [[Platforms]]
+* [[Removes]]
 
 === Extending Premake ===
 * [[Coding style]]
