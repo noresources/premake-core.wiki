@@ -1,4 +1,4 @@
-I assume you've already read [http://industriousone.com/premake-quick-start Premake Quick Start] and [http://industriousone.com/scripting-premake Scripting with Premake].
+I assume you've already read [[http://industriousone.com/premake-quick-start|Premake Quick Start]] and [[http://industriousone.com/scripting-premake|Scripting with Premake]].
 
 == Getting started with Qt and Premake ==
 
