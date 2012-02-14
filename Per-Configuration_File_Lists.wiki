@@ -11,5 +11,6 @@ configuration "Debug"
     files { "debugger.cpp" }
 
 -- or, exclude the file only from the release configuration
+configuration "Release"
     removefiles { "debugger.cpp" }
 }}}
