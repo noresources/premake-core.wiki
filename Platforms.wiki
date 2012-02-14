@@ -8,11 +8,10 @@ If you want to discuss this API, please use [[http://industriousone.com/forums/p
 
 As of 01-Feb, Visual Studio 2008 and 2010 C++ projects have been ported to the new API, with a few caveats:
 
-* You have to use the new action "vs2008ng" or "vs2010ng" (where "ng" stands for "next generation". This allows the old actions to continue to operate as normal until the new API is fully implemented.
+* You have to use the new action "vs2008ng" or "vs2010ng" (where "ng" stands for "next generation". This allows the old actions to continue to operate as normal until the new API is fully implemented. Support for the other actions will come along later.
 * The old platforms API should work with the new code, but the reverse is not true. If you use this API in your projects you will only be able to use the new "ng" actions.
-* It is slow. There is no caching or optimization, and it is doing a lot more work than necessary. I'll get to it.
-* I have only tested Windows builds so far. Other systems and architectures might be borked. Or not.
-* Not all features are available yet: file excludes in particular.
+* It isn't as fast as it could be, though it isn't bad.
+* I have only tested Windows builds so far. Other systems and architectures might be borked. Or not. If you try it, leave a note on your results.
 * This is absolutely, positively, very much a work in progress. There are lots of ways to break things.
 
 === The Platforms API ===
