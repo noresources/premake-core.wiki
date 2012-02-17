@@ -20,4 +20,4 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 * [[Qt add-on reference manual]]
 
 == Other information ==
-* [[Projects using Premake]]
+* [[Projects and organizations using Premake]]
