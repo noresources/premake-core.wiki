@@ -1,0 +1,13 @@
+Configurations and platforms may not be specified per-project. Like all of the other new platforms API stuff, this only works for Visual Studio right now, and only when using the new vs2008ng and vs2010ng actions.
+
+As an example, a project that should build for Windows, but not for a game console:
+
+{{{
+#!lua
+solution "MySolution"
+    configurations { "Debug", "Release" }
+    platforms { "Windows", "PS3" }
+
+project "MyProject"
+    removeplatforms { "PS3" }
+}}}
