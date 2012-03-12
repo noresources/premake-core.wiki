@@ -1,0 +1,19 @@
+== Token Replacement ==
+
+The intention is to provide a few context objects: sln, prj, cfg, and file. You can then access any field of those objects:
+
+{{{
+#!lua
+	%(sln.name)
+	%(prj.location)
+	%(cfg.targetdir)
+}}}
+
+The contents of the $() would be run through loadstring() and executed at token-replacement time, so in theory more complex replacements could be used.
+
+{{{
+#!lua
+	%(sln.name:gsub(' ', '_'))
+}}}
+
+I haven't actually done any work against this yet, so it is all open for discussion and subject to change.
