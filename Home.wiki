@@ -11,6 +11,7 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 * [[Per-Project Configurations]]
 * [[Per-Configuration File Lists]]
 * [[Custom Build Commands]]
+* [[Token Replacement]]
 
 === Extending Premake ===
 * [[Coding style]]
