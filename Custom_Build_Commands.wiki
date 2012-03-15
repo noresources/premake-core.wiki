@@ -35,6 +35,9 @@ If the outputs of the command include any source code files, they will be automa
 
 Build rules require token replacement to be at all useful; I've proposed a syntax for tokens here. As my initial requirement is Visual Studio only I may punt on this and use the tokens built into Visual Studio to start (i.e. $(InputFile), $(IntDir), etc.). But proper token support will be required before porting to Xcode and Makefiles.
 
+=== More complex example ===
+* [[Qt build rules draft]]
+
 === References ===
 
 * [[https://sourceforge.net/tracker/?func=detail&aid=2793087&group_id=71616&atid=531880|Todd Berkebile's patch on SourceForge]]
