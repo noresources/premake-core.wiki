@@ -1,0 +1,93 @@
+{{{
+#!lua
+--
+-- Header files which contain Q_OBJECT macro are "compiled" to moc_*.cpp files which
+-- are just plain C++ sources containing some meta-object code and all needed includes
+--
+buildrule {
+    name = "moc",
+    description = 'moc %(file.name)',
+    filematcher = premake.qt.ismocableheader, -- function defined in qt-support.lua
+    dependencies = {},
+    commands = {
+        '%(cfg.qtbin)/moc %(cfg.mocflags) -o %(rule.outputs[1]) %(file.fullpath)'
+    },
+    outputs = {
+        '%(cfg.mocdir)/moc_%(file.basename).cpp' -- CMake folks prefer *.cxx here
+    }
+}
+
+--
+-- Source files which contain #include "sourcefilename.moc" are "compiled" to
+-- "sourcefilename.moc" containing the same kind of meta-object code but without includes
+--
+buildrule {
+    name = "moc-i",
+    description = 'moc %(file.name)',
+    filematcher = premake.qt.ismocablecppfile, -- function defined in qt-support.lua
+    dependencies = {},
+    commands = {
+        '%(cfg.qtbin)/moc %(cfg.mocflags) -i -o %(rule.outputs[1]) %(file.fullpath)'
+    },
+    outputs = {
+        '%(cfg.mocdir)/%(file.basename).moc'
+    }
+}
+
+--
+-- *.ui (User Interface) files are compiled to header files ui_*.h, which are included
+-- by project source files
+--
+buildrule {
+    name = "uic",
+    description = 'uic %(file.name)',
+    filematcher = "**.ui",
+    dependencies = premake.qt.ui_depends, -- iterator defined in qt-support.lua
+    commands = {
+        '%(cfg.qtbin)/uic %(file.fullpath) -o %(rule.outputs[1])'
+    },
+    outputs = {
+        '%(cfg.uidir)/ui_%(file.basename).h'
+    }
+}
+
+--
+-- *.qrc files (lists of embedded resources) are compiled into qrc_*.cpp files which
+-- should be compiled and linked into target
+--
+buildrule {
+    name = "rcc",
+    description = 'rcc %(file.name)',
+    filematcher = "**.qrc",
+    dependencies = premake.qt.qrc_depends, -- iterator defined in qt-support.lua
+    commands = {
+        '%(cfg.qtbin)/rcc -name %(file.basename) %(file.fullpath) -o %(rule.outputs[1])'
+    },
+    outputs = {
+        '%(cfg.rccdir)/qrc_%(file.basename).cpp'
+    }
+}
+
+--
+-- Translation source files (*.ts, also *.xlf is possible) are compiled to binary
+-- translations *.qm
+--
+buildrule {
+    name = "lrelease",
+    description = 'lrelease %(file.name)',
+    filematcher = "**.ts",
+    dependencies = {},
+    commands = {
+        -- Warning: embedded builds of Qt may lack lrelese so we may want to use external
+        '%(cfg.qtbin)/lrelease %(file.fullpath) -qm %(rule.outputs[1])'
+    },
+    outputs = {
+        '%(cfg.qmdir)/%(file.basename).qm'
+    }
+}
+
+
+-- Other rules:
+--  cppincludesmoc (?)
+
+}}}
