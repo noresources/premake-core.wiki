@@ -91,3 +91,6 @@ buildrule {
 --  cppincludesmoc (?)
 
 }}}
+
+== References ==
+* qt-support.lua: https://gist.github.com/1312957
