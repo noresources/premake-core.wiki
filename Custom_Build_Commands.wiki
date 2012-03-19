@@ -6,7 +6,12 @@ If you want to discuss this API, please use [[http://industriousone.com/forums/p
 
 === Current Status ===
 
-Just getting started. Nothing to see here yet.
+Basic support (commands and outputs only) for Visual Studio 2008 and 2010, C++ projects only right now. With some significant limitations:
+
+* Doesn't detect paths in commands or outputs, so everything must be specified relative to the generated project location.
+* No token expansion yet; use the Visual Studio built-in symbols for now.
+* No syntax validation yet.
+* Both commands and outputs have to use table syntax { } for now; will eventually allow simple strings.
 
 === Syntax and Usage ===
 
