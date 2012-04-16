@@ -1,4 +1,4 @@
-Configurations and platforms may not be specified per-project. Like all of the other new platforms API stuff, this only works for Visual Studio right now, and only when using the new vs2008ng and vs2010ng actions.
+Configurations and platforms may now be specified per-project. Like all of the other new platforms API stuff, this only works for Visual Studio right now, and only when using the new vs2008ng and vs2010ng actions.
 
 As an example, a project that should build for Windows, but not for a game console:
 
@@ -11,3 +11,28 @@ solution "MySolution"
 project "MyProject"
     removeplatforms { "PS3" }
 }}}
+
+A related feature, configuration maps, translate between the configuration sets of different projects, allowing more flexibility in how projects are combined. For example. a unit test library might be configured with the generic debug and release configurations.
+
+{{{
+#!lua
+project "UnitTest"
+    configurations { "Debug", "Release" }
+
+}}}
+
+To reuse that test project in a solution which contains a more complex set of configurations, create a mapping between the two sets of configurations.
+
+{{{
+#!lua
+solution "MySolution"
+    configurations { "Debug", "Development", "Profile", "Release" }
+
+project "UnitTest"
+    configmap {
+        ["Development"] = "Debug",
+        ["Profile"] = "Release"
+    }
+}}}
+
+
