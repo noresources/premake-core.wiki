@@ -16,4 +16,4 @@ The contents of the $() would be run through loadstring() and executed at token-
 	%(sln.name:gsub(' ', '_'))
 }}}
 
-This is currently working in premake-dev. You can use sln, prj, cfg, and file to represent the current solution, project, configuration, and file configuration respectively. Note that these values must in scope for the type of value you are trying to substitute or the object will be nil.
+This is currently working in premake-dev. You can use sln, prj, cfg, and file to represent the current solution, project, configuration, and file configuration respectively. Note that these values must in scope for the type of value you are trying to substitute or the object will be nil. You'll have to hunt around for the available fields until I have a chance to document them, but in general they follow the API names (includedirs, location, flags, etc.).
