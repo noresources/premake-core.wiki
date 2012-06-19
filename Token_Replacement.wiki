@@ -4,16 +4,38 @@ The intention is to provide a few context objects: sln, prj, cfg, and file. You 
 
 {{{
 #!lua
-	%(sln.name)
-	%(prj.location)
-	%(cfg.targetdir)
+	%{sln.name}
+	%{prj.location}
+	%{cfg.targetdir}
 }}}
 
 The contents of the $() would be run through loadstring() and executed at token-replacement time, so in theory more complex replacements could be used.
 
 {{{
 #!lua
-	%(sln.name:gsub(' ', '_'))
+	%{sln.name:gsub(' ', '_')}
 }}}
 
 This is currently working in premake-dev. You can use sln, prj, cfg, and file to represent the current solution, project, configuration, and file configuration respectively. Note that these values must in scope for the type of value you are trying to substitute or the object will be nil. You'll have to hunt around for the available fields until I have a chance to document them, but in general they follow the API names (includedirs, location, flags, etc.).
+
+Some known tokens:
+
+{{{
+#!lua
+sln.name
+
+prj.name
+prj.language
+
+cfg.architecture
+cfg.buildcfg
+cfg.kind
+cfg.longname
+cfg.objdir
+cfg.platform
+cfg.shortname
+cfg.system
+
+file.basename
+file.path
+}}}
