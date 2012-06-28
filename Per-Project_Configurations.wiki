@@ -1,4 +1,4 @@
-Configurations and platforms may now be specified per-project. Like all of the other new platforms API stuff, this only works for Visual Studio right now, and only when using the new vs2008ng and vs2010ng actions.
+Configurations and platforms may now be specified per-project. Like all of the other new platforms API stuff, this only works for Visual Studio and GMake right now, and only when using the new vs2008ng, vs2010ng, and gmakeng actions.
 
 As an example, a project that should build for Windows, but not for a game console:
 
@@ -34,5 +34,4 @@ project "UnitTest"
         ["Profile"] = "Release"
     }
 }}}
-
 
