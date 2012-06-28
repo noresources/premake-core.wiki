@@ -6,11 +6,10 @@ If you want to discuss this API, please use [[http://industriousone.com/forums/p
 
 === Current Status ===
 
-As of 01-Feb, Visual Studio 2008 and 2010 C++ projects have been ported to the new API, with a few caveats:
+As of 28-Jun, Visual Studio 2008, Visual Studio 2010, and GMake C++ projects have been ported to the new API, with a few caveats:
 
-* You have to use the new action "vs2008ng" or "vs2010ng" (where "ng" stands for "next generation". This allows the old actions to continue to operate as normal until the new API is fully implemented. Support for the other actions will come along later.
-* The old platforms API should work with the new code, but the reverse is not true. If you use this API in your projects you will only be able to use the new "ng" actions.
-* It isn't as fast as it could be, though it isn't bad.
+* You have to use the new action "vs2008ng", "vs2010ng", or "gmakeng" (where "ng" stands for "next generation". This allows the old actions to continue to operate as normal until the new API is fully implemented. Support for the other actions will come along later.
+* The old platforms API should work with the new code, but the reverse is not true. If you use these new APIs in your projects you will only be able to use the new "ng" actions.
 * I have only tested Windows builds so far. Other systems and architectures might be borked. Or not. If you try it, leave a note on your results.
 * This is absolutely, positively, very much a work in progress. There are lots of ways to break things.
 
