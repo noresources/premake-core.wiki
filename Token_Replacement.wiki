@@ -36,6 +36,8 @@ cfg.platform
 cfg.shortname
 cfg.system
 
+file.abspath
 file.basename
-file.path
+file.name
+file.relpath
 }}}
