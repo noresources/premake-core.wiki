@@ -2,7 +2,7 @@
 
 (To be completed)
 
-===Identation===
+===Indentation===
 * Tabs, no spaces
 
 === Declarations ===
