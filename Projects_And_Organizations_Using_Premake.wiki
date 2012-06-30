@@ -5,6 +5,7 @@
 
 == Open Source Projects Using Premake ==
 
+* [[http://wildfiregames.com/0ad/|0 A.D.]]
 * [[http://box2d.org|Box2D]]
 * [[http://bulletphysics.org|Bullet Physics Library]]
 * [[https://picoforge.int-evry.fr/cgi-bin/twiki/view/Gpucv/Web/WebHome|GpuCV]]
