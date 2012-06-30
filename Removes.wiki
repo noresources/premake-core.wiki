@@ -22,24 +22,6 @@ Remove the NoExceptions flag from a previous configuration.
 removeflags "NoExceptions"
 }}}
 
-In any given configuration block, the removes are always processed first. In this example, the WINDOWS symbol will not be removed, even though it appears earlier in the script, because it is in the same block as the remove. 
-
-{{{
-#!lua
-defines { "WINDOWS", "LINUX", "MACOSX" }
-removedefines "WINDOWS"
-}}}
-
-To allow the remove to happen, start a new configuration block.
-
-{{{
-#!lua
-defines { "WINDOWS", "LINUX", "MACOSX" }
-
-configuration {}
-   removedefines "WINDOWS"
-}}}
-
 You can use wildcards in removes. This example will remove both WIN32 and WIN64 from the defines.
 
 {{{
