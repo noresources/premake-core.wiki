@@ -12,3 +12,4 @@
 * [[http://code.google.com/p/oolua/|OOLua]]
 * [[http://www.ode.org/|Open Dynamics Engine]]
 * [[http://code.google.com/p/ticpp/|TinyXML++]]
+* [[http://vdrift.net/|VDrift]]
