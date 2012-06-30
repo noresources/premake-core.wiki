@@ -6,3 +6,7 @@
 == Open Source Projects Using Premake ==
 
 * [[http://box2d.org|Box2D]]
+* [[http://bulletphysics.org|Bullet Physics Library]]
+* [[http://code.google.com/p/oolua/|OOLua]]
+* [[http://www.ode.org/|Open Dynamics Engine]]
+* [[http://code.google.com/p/ticpp/|TinyXML++]]
