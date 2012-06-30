@@ -7,6 +7,7 @@
 
 * [[http://box2d.org|Box2D]]
 * [[http://bulletphysics.org|Bullet Physics Library]]
+* [[https://picoforge.int-evry.fr/cgi-bin/twiki/view/Gpucv/Web/WebHome|GpuCV]]
 * [[http://code.google.com/p/oolua/|OOLua]]
 * [[http://www.ode.org/|Open Dynamics Engine]]
 * [[http://code.google.com/p/ticpp/|TinyXML++]]
