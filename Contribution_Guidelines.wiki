@@ -1,0 +1,6 @@
+== Prerequisites ==
+# Install [[http://mercurial.selenic.com/|Mercurial]]
+# Clone premake-dev repository
+{{{
+hg clone ssh://hg@bitbucket.org/premake/premake-dev
+}}}
