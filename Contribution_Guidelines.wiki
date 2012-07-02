@@ -1,6 +1,25 @@
 To make contributions to Premake, you need to install [[http://mercurial.selenic.com/|Mercurial]]. 
+== Configuring Mercurial ==
+== One or Two Patches ==
+If you just have one or two patches you would like to submit you probably just want to clone our repository. 
 # Clone premake-dev repository
 {{{
 hg clone ssh://hg@bitbucket.org/premake/premake-dev
 }}}
+# Make any changes you like, commit them to your local repository and then run
+{{{
+hg export tip > description_of_patch.diff
+}}}
+Then create a patch request in the tracker and attach description_of_patch.diff to it.
 
+== Contributing to Premake ==
+If you would like to get more involved with Premake, and begin making contributions to our code on a longer term basis, you should take the following steps:
+
+# Create an account on BitBucket.
+# Go to the premake-dev repository and click on the fork button.
+# Clone your forked repository to your local machine.
+# Make a topic branch for individual features or fixes, hg checkout -b newfeaturebranch master.
+# Make any changes you want to make, commit them and do a hg push.
+# Make a pull request.
+
+While getting used to Mercurial there are several guides... You can also ask questions on IRC (#premake on freenode.net) or our mailing list. 
