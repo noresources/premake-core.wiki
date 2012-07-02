@@ -1,6 +1,6 @@
-== Prerequisites ==
-# Install [[http://mercurial.selenic.com/|Mercurial]]
+To make contributions to Premake, you need to install [[http://mercurial.selenic.com/|Mercurial]]. 
 # Clone premake-dev repository
 {{{
 hg clone ssh://hg@bitbucket.org/premake/premake-dev
 }}}
+
