@@ -1,5 +1,16 @@
-To make contributions to Premake, you need to install [[http://mercurial.selenic.com/|Mercurial]]. 
+This is still very much a work in progress. If you would like to comment or offer feedback, please do so in the discussion forums rather than editing inline, so we can try to keep this somewhat manageable. Thanks! —<<user starkos>>
+
+== Some Examples ==
+
+Here are contribution guides from some other projects that we can use as examples.
+
+* [[http://www.ogre3d.org/docs/OGREDeveloperGuide/index.html|OGRE Developer Guide]]
+* [[http://wiki.qt-project.org/Main_Page|QT Project Wiki]]
+
 == Configuring Mercurial ==
+
+To make contributions to Premake, you need to install [[http://mercurial.selenic.com/|Mercurial]]. 
+
 == One or Two Patches ==
 If you just have one or two patches you would like to submit you probably just want to clone our repository. 
 # Clone premake-dev repository
@@ -19,7 +30,8 @@ If you would like to get more involved with Premake, and begin making contributi
 # Go to the premake-dev repository and click on the fork button.
 # Clone your forked repository to your local machine.
 # Make a topic branch for individual features or fixes, hg checkout -b newfeaturebranch master.
-# Make any changes you want to make, commit them and do a hg push.
+# Make the necessary changes. staying focused on a single feature or fix. Do not mix multiple features or fixes in the same branch; instead create a new branch for each.
+# Commit your changes and hg push
 # Make a pull request.
 
 While getting used to Mercurial there are several guides... You can also ask questions on IRC (#premake on freenode.net) or our mailing list. 
