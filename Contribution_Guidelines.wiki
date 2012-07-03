@@ -6,10 +6,20 @@ Here are contribution guides from some other projects that we can use as example
 
 * [[http://www.ogre3d.org/docs/OGREDeveloperGuide/index.html|OGRE Developer Guide]]
 * [[http://wiki.qt-project.org/Main_Page|QT Project Wiki]]
+* [[http://drupal.org/getting-involved-guide|Drupal Getting Involved Guide]]
 
 == Configuring Mercurial ==
 
-To make contributions to Premake, you need to install [[http://mercurial.selenic.com/|Mercurial]]. 
+Premake uses [[http://mercurial.selenic.com/|Mercurial]] as its source control system, hosted by [[http://bitbucket.org|BitBucket]]. If you are unfamiliar with Mercurial, Joel Spolsky has written [[http://hginit.com/|an excellent introduction]], and there are [[http://mercurial.selenic.com/wiki/Tutorial|official tutorials]] and [[http://hgbook.red-bean.com/|a Red Book]] to help you get started.
+
+We recommend the following configuration, which can be made globally by editing **~~/.hgrc** on Mac OS X and Linux, or **C:\Users\<your user name>\mercurial.ini** on Windows.
+
+At a minimum, you must set your user name and email address, to identify yourself as the author of any commits you make.
+
+{{{
+[ui]
+username = Susan Example <susan@example.com>
+}}}
 
 == One or Two Patches ==
 If you just have one or two patches you would like to submit you probably just want to clone our repository. 
