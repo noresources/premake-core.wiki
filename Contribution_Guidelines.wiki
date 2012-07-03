@@ -21,6 +21,8 @@ At a minimum, you must set your user name and email address, to identify yoursel
 username = Susan Example <susan@example.com>
 }}}
 
+**Question:** Should we recommend the [[http://mercurial.selenic.com/wiki/EolExtension|EOL Extension]]?
+
 == One or Two Patches ==
 If you just have one or two patches you would like to submit you probably just want to clone our repository. 
 # Clone premake-dev repository
