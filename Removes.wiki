@@ -27,7 +27,5 @@ You can use wildcards in removes. This example will remove both WIN32 and WIN64 
 {{{
 #!lua
 defines { "WIN32", "WIN64", "LINUX", "MACOSX" }
-
-configuration {}
-   removedefines "WIN*"
+removedefines "WIN*"
 }}}
