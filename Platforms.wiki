@@ -8,9 +8,9 @@ If you want to discuss this API, please use [[http://industriousone.com/forums/p
 
 As of 28-Jun, Visual Studio 2008, Visual Studio 2010, and GMake C++ projects have been ported to the new API, with a few caveats:
 
-* You have to use the new action "vs2008ng", "vs2010ng", or "gmakeng" (where "ng" stands for "next generation". This allows the old actions to continue to operate as normal until the new API is fully implemented. Support for the other actions will come along later.
+* You have to use the new actions "vs2008ng", "vs2010ng", or "gmakeng" (where "ng" stands for "next generation". This allows the old actions to continue to operate as normal until the new API is fully implemented. Support for the other actions will come along later.
 * The old platforms API should work with the new code, but the reverse is not true. If you use these new APIs in your projects you will only be able to use the new "ng" actions.
-* I have only tested Windows builds so far. Other systems and architectures might be borked. Or not. If you try it, leave a note on your results.
+* Most testing is being done on Windows builds so far. Other systems and architectures might be borked. Or not. If you try it, leave a note on your results.
 * This is absolutely, positively, very much a work in progress. There are lots of ways to break things.
 
 === The Platforms API ===
@@ -25,11 +25,11 @@ platforms { "Win32", "Win64", "Xbox360" }
 
 Once set, your listed platforms will appear in the Platforms list of your IDE. So you can choose a "Debug Win32" build, or a "Release Xbox360" build, or any combination of the two lists.
 
-Just like the build configurations, the platform names have no meaning on their own. As before, you provide meaning by applying settings using the configuration function.
+Just like the build configurations, the platform names have no meaning on their own. You provide meaning by applying settings using the configuration function.
 
 {{{
 #!lua
-configuration { "Debug", "Release" }
+configurations { "Debug", "Release" }
 platforms { "Win32", "Win64", "Xbox360" }
 
 configuration { "Win32" }
@@ -44,7 +44,7 @@ configuration { "Xbox360" }
     system "Xbox360"
 }}}
 
-Unlike build configurations, platforms are completely optional. If you don't need them, just don't call the platforms function at all, and the toolset's default behavior will be used.
+Unlike build configurations, platforms are completely optional. If you don't need them, just don't call the platforms function at all and the toolset's default behavior will be used.
 
 Platforms are just another form of build configuration. You can use all of the same settings, and the same scoping rules apply. You can use the system() and architecture() settings without platforms, and you can use otherwise non-platform settings in a platform configuration. If you've ever done build configurations like "Debug Static", "Debug DLL", "Release Static", and "Release DLL", platforms can really simplify things. 
 
