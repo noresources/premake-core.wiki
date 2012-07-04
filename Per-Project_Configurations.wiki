@@ -1,6 +1,6 @@
-Configurations and platforms may now be specified per-project. Like all of the other new platforms API stuff, this only works for Visual Studio and GMake right now, and only when using the new vs2008ng, vs2010ng, and gmakeng actions.
+Configurations and platform lists may now be specified per-project. Like all of the other new platforms API stuff, this only works for Visual Studio and GMake C++ projects right now, and only when using the new vs2008ng, vs2010ng, and gmakeng actions.
 
-As an example, a project that should build for Windows, but not for a game console:
+As an example, a project that should build for Windows, but not for a game console, can remove that platform:
 
 {{{
 #!lua
@@ -12,7 +12,7 @@ project "MyProject"
     removeplatforms { "PS3" }
 }}}
 
-A related feature, configuration maps, translate between the configuration sets of different projects, allowing more flexibility in how projects are combined. For example. a unit test library might be configured with the generic debug and release configurations.
+A related feature, configuration maps, translate a solution-level configuration to project-level values, allowing projects with different configuration and platform lists to be combined in a single solution. For example. a unit test library might be configured with the generic debug and release configurations.
 
 {{{
 #!lua
@@ -34,4 +34,3 @@ project "UnitTest"
         ["Profile"] = "Release"
     }
 }}}
-
