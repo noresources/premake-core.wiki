@@ -5,7 +5,7 @@ This is still very much a work in progress. If you would like to comment or offe
 Here are contribution guides from some other projects that we can use as examples.
 
 * [[http://www.ogre3d.org/docs/OGREDeveloperGuide/index.html|OGRE Developer Guide]]
-* [[http://wiki.qt-project.org/Main_Page|QT Project Wiki]]
+* [[http://wiki.qt-project.org/Main_Page|Qt Project Wiki]]
 * [[http://drupal.org/getting-involved-guide|Drupal Getting Involved Guide]]
 
 == Configuring Mercurial ==
