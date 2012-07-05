@@ -1,17 +1,19 @@
-== Custom Build Commands ==
-
-I'm going to be starting work on custom build commands this week (12-Mar). Visual Studio only to start, gradually ported to the other actions, like all of the new stuff going in right now.
-
-If you want to discuss this API, please use [[http://industriousone.com/forums/premake|the forums]]. Please do not comment inline.
+This is still a new feature, and likely incomplete. Give it a try, and post your feedback to [[http://industriousone.com/forums/premake|the forums]]. Please do not comment inline.
 
 === Current Status ===
 
-Basic support (commands and outputs only) for Visual Studio 2008 and 2010, C++ projects only right now. With some significant limitations:
+Basic support (commands and outputs) for Visual Studio 2008, 2010, and GMake C++ projects only right now. With some limitations:
 
 * Doesn't detect paths in commands or outputs, so everything must be specified relative to the generated project location.
-* No token expansion yet; use the Visual Studio built-in symbols for now.
+* Commands that output C/C++ source files are not fed into the build process yet (but commands that output object files are fed to the linker).
 * No syntax validation yet.
 * Both commands and outputs have to use table syntax { } for now; will eventually allow simple strings.
+
+Help fixing these issues, or any other gaps, would be most appreciated!
+
+== Custom Build Commands ==
+
+Custom build commands provide the ability to compile or process new types of files, other than the C/C++ or C# files Premake supports out of the box. You can compile a Cg shader program, or process an image.
 
 === Syntax and Usage ===
 
@@ -21,30 +23,21 @@ An example: compiling all Lua files to bytecode using the **luac** compiler.
 #!lua
 configuration '**.lua'
    buildrule {
-      description = 'Compiling "%(file.abspath)"',
-      dependencies = {},  -- None for this case, but they would go here
+      description = 'Compiling %{file.relpath}',
       commands = {
-         'luac -o "%(cfg.objdir)/%(file.basename).out" "%(file.fullpath)"'
+         'luac -o "%{cfg.objdir}/%{file.basename}.out" "%{file.relpath}"'
       },
       outputs = {
-         '%(cfg.objdir)/%(file.basename).out'
+         '%{cfg.objdir}/%{file.basename}.c'
       }
    }
 }}}
 
-The basic syntax follows Visual Studio's model, but it should be easy to see how it would make to makefiles.
+The basic syntax follows Visual Studio's model, but it should be easy to see how it would translate to makefiles.
 
 Build rules follow the same configuration scoping as the rest of the Premake API. You can apply rules to a specific platform or build configuration, to specific files or all files, or to any combination.
 
-If the outputs of the command include any source code files, they will be automatically added to the build with the appropriate dependencies set. If the outputs include any object files, they will be automatically added to the link step.
-
-Build rules require token replacement to be at all useful; I've proposed a syntax for tokens here. As my initial requirement is Visual Studio only I may punt on this and use the tokens built into Visual Studio to start (i.e. $(InputFile), $(IntDir), etc.). But proper token support will be required before porting to Xcode and Makefiles.
+If the outputs of the command include any source code files, they will be automatically added to the build with the appropriate dependencies set (not done yet). If the outputs include any object files, they will be automatically added to the link step.
 
 === More complex example ===
 * [[Qt build rules draft]]
-
-=== References ===
-
-* [[https://sourceforge.net/tracker/?func=detail&aid=2793087&group_id=71616&atid=531880|Todd Berkebile's patch on SourceForge]]
-* [[https://sourceforge.net/tracker/?func=detail&aid=3016869&group_id=71616&atid=531880|SketchyLizard's patch on SourceForge]]
-* [[http://industriousone.com/post/custom-file-rules|Discussion on the Premake forums]]
