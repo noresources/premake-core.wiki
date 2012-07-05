@@ -34,3 +34,5 @@ project "UnitTest"
         ["Profile"] = "Release"
     }
 }}}
+
+It is important to note that projects can't *add* new configurations to the solution. They can only remove support for existing solution configurations, or map them to a different project configuration.
