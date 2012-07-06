@@ -41,9 +41,15 @@ If you would like to get more involved with Premake, and begin making contributi
 # Create an account on BitBucket.
 # Go to the premake-dev repository and click on the fork button.
 # Clone your forked repository to your local machine.
-# Make a topic branch for individual features or fixes, hg checkout -b newfeaturebranch master.
+# Make a topic branch for individual features or fixes 
+{{{hg branch newfeaturebranch}}}
 # Make the necessary changes. staying focused on a single feature or fix. Do not mix multiple features or fixes in the same branch; instead create a new branch for each.
 # Commit your changes and hg push
-# Make a pull request.
+# Make a pull request to premake-stable if your patch fixes a bug and does not introduce any new features or API changes, or to premake-dev otherwise.
 
 While getting used to Mercurial there are several guides... You can also ask questions on IRC (#premake on freenode.net) or our mailing list. 
+
+== Recommendations ==
+# Don't mix unrelated changes in a single patch. In particular, don't change formatting of unrelated code even if you see it does not follow out coding style. If you intend to fix a bug, make sure your patch is minimal so it can be applied to stable branch without risk of introduction of new bugs.
+# If you develop new feature, prefer to submit it as a single commit. Ideally 1 commit = 1 independent feature or 1 bugfix.
+# Don't break API compatibility with previous Premake versions when possible.
