@@ -1,3 +1,5 @@
+If you are using Premake feel free to add your organization or project to the lists below.
+
 == Organizations Using Premake ==
 
 * [[http://www.kalydo.com/|Kalydo]]
