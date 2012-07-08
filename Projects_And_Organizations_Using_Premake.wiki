@@ -15,3 +15,4 @@ If you are using Premake feel free to add your organization or project to the li
 * [[http://www.ode.org/|Open Dynamics Engine]]
 * [[http://code.google.com/p/ticpp/|TinyXML++]]
 * [[http://vdrift.net/|VDrift]]
+* [[http://glsdk.sourceforge.net/docs/html/index.html|The Unofficial OpenGL SDK]], and the companion [[http://www.arcsynthesis.org/gltut/|Learning Modern Graphics]] eBook.
