@@ -13,6 +13,7 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 * [[Custom Build Commands]]
 * [[Token Replacement]]
 * [[External Projects]]
+* [[Per-File Configurations]]
 
 === Extending Premake ===
 * [[Coding style]]
