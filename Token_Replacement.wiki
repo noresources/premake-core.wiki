@@ -29,7 +29,9 @@ prj.language
 
 cfg.architecture
 cfg.buildcfg
+cfg.buildtarget -- (see "targets", below)
 cfg.kind
+cfg.linktarget -- (see "targets", below)
 cfg.longname
 cfg.objdir
 cfg.platform
@@ -40,4 +42,16 @@ file.abspath
 file.basename
 file.name
 file.relpath
+
+-- These values are available on build and link targets
+target.abspath
+target.basename
+target.bundlename
+target.bundlepath
+target.directory
+target.extension
+target.name
+target.prefix
+target.relpath
+target.suffix
 }}}
