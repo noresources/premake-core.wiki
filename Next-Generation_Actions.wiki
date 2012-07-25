@@ -8,7 +8,7 @@ Once I feel enough functionality is available in the next-gen actions I will rem
 | C# Support                      | In progress | In progress | No           |
 |[[Platforms]]                    | Yes         | Yes         | Yes          |
 |[[Removes]]                      | Yes         | Yes         | Yes          |
-|[[Per-Project Configurations]]   | Yes         | Yes         | In progress  |
+|[[Per-Project Configurations]]   | Yes         | Yes         | Yes          |
 |[[Per-Configuration File Lists]] | Yes         | Yes         | Yes          |
 |[[Custom Build Commands]]        | Yes         | Yes         | Yes          |
 |[[Token Replacement]]            | Yes         | Yes         | Yes          |
