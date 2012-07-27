@@ -1,8 +1,7 @@
-
-
 The toolset function allows you to specify which toolset to use to build your project. 
 
-<code>
+{{{
+#!lua
 configuration "gcc"
   toolset "gcc"
 
@@ -14,7 +13,7 @@ configuration "IntelCompiler"
 
 configuration "C#"
   toolset "dotnet"
-</code>
+}}}
 
 The default toolset will be set by the action, so vs2010 will choose msbuild for the C compiler, make will choose gcc.
 
