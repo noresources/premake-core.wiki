@@ -15,7 +15,7 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 * [[Token Replacement]]
 * [[External Projects]]
 * [[Per-File Configurations]]
-* [[Toolset keyword]]
+* [[Toolset Keyword]]
 
 === Extending Premake ===
 * [[Coding style]]
