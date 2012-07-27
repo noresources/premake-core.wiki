@@ -1,0 +1,19 @@
+The toolset function allows you to specify which toolset to use to build your project. 
+
+{{{
+#!lua
+configuration "gcc"
+  toolset "gcc"
+
+configuration "OpenWatcom"
+  toolset "ow"
+  
+configuration "IntelCompiler"
+  toolset "icc"
+
+configuration "C#"
+  toolset "dotnet"
+}}}
+
+The default toolset will be set by the action, so vs2010 will choose msbuild for the C compiler, make will choose gcc.
+
