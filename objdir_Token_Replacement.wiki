@@ -1,0 +1,16 @@
+== objdir Token Replacement ==
+
+The objdir keyword specifies the output directory for the compiler's object files. To avoid name conflicts between different builds & projects, Premake will by default append **/platform name/build config/project name** on to your specified objdir. 
+
+However, if you use token replacement **and** specify an objdir which is unique for each platform/build cfg/project, then Premake will disable this magic suffix and allow you to specify the directory exactly.
+
+Example :
+{{{
+#!lua
+configurations { "debug", "release" }
+platforms { "StaticCore", "SharedCore" }
+
+Project "MyLib"
+  -- eg. this will produce objects in obj/debug/StaticCore/MyLib
+  objdir "obj/%{cfg.buildcfg}/%{cfg.platform}/%{prj.name}"
+}}}
