@@ -60,3 +60,24 @@ configuration { "DLL" }
     kind "SharedLib"
     defines { "DLL_EXPORTS" }
 }}}
+
+=== Under the Hood ===
+
+How does all of this get translated into the generated project files?
+
+==== Visual Studio ====
+
+Visual Studio has two "layers" of configurations, one at the solution level, and another at the project level. The solution level configurations follow the Premake model described above closely (or, more accurately, Premake follows the Visual Studio model): a build configuration and platform, both of which are arbitrary strings. These are what you see in the Visual Studio toolbar, and how you usually switch between different builds.
+
+At the project level, each solution configuration is mapped to a project configuration name, again just an arbitrary string, and an architecture. The platform identifier, present at the solution level, disappears. You can see this mapping in Visual Studio's Configuration Manager: the solution build configuration and platform are shown at the top; the grid shows how that pairing is mapped to each project, and whether it the project should be included in the build or not.
+
+Premake takes care of mapping the build configurations and platforms listed in your script to these per-project configuration-architecture pairs. It does so by synthesizing a project configuration name (by appending the your build configuration and platform names together) and deducing an architecture from the flags specified in the configuration. 
+
+Using the example above, you would end up with project configurations like "Debug Win32|Win32", which represents of the pairing of the "Debug" build configuration and "Win32" platform specified in the script. The script indicates this is a 32-bit configuration, so the architecture is indicated by the second "Win32". The 64-bit configuration would appear as "Debug Win64|x64".
+
+
+==== Makefiles ====
+
+(To do...)
+
+
