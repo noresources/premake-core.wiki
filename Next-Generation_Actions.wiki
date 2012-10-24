@@ -5,7 +5,7 @@ These next-generation actions have an "ng" suffix to distinguish them: vs2008ng,
 Once I feel enough functionality is available in the next-gen actions I will remove the old actions, drop the "ng" suffix, and start yanking deprecated code.
 
 |=Feature                         |=vs2008ng    |=vs2010ng    |=gmakeng      |
-| C# Support                      | In progress | In progress | No           |
+| C# Support                      | Yes | Yes | In progress           |
 |[[Platforms]]                    | Yes         | Yes         | Yes          |
 |[[Removes]]                      | Yes         | Yes         | Yes          |
 |[[Per-Project Configurations]]   | Yes         | Yes         | Yes          |
@@ -14,9 +14,10 @@ Once I feel enough functionality is available in the next-gen actions I will rem
 |[[Token Replacement]]            | Yes         | Yes         | Yes          |
 |[[External Projects]]            | Yes         | Yes         | No           |
 |[[Per-File Configurations]]      | Yes         | Yes         | Yes          |
+|[[Filename]]                            | Yes         | Yes         | No          |
 
 Visual Studio 2005 and Visual Studio 2008 share an implementation; the feature support for both is the same.
 
-Xcode 4 support and Code::Blocks support is coming.
+Xcode 4 support and Code::Blocks support is coming. An updated clean action is also in the works.
 
 Visual Studio 2002, Visual Studio 2003, and CodeLite may be dropped from this release. Feel free to lobby for or against this move in [[http://industriousone.com/forums/premake|the forums]].
