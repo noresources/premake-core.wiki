@@ -19,7 +19,7 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 
 === New API calls information ===
 
-* [[filename]]
+* [[Filename|filename]]
 * [[namespace]]
 * [[objdir Token Replacement|objdir]]
 * [[Toolset Keyword|toolset]]
