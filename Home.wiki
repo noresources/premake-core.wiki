@@ -4,7 +4,7 @@ Welcome to the Premake-dev wiki on BitBucket. This is where new Premake features
 
 You might be looking for [[http://industriousone.com/premake|the Premake website instead]]?
 
-=== Stuff In The Works ===
+=== Major Features ===
 
 * [[Next-Generation Actions]]
 * [[Platforms]]
@@ -13,14 +13,19 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 * [[Per-Configuration File Lists]]
 * [[Custom Build Commands]]
 * [[Token Replacement]]
-** [[objdir Token Replacement]]
 * [[External Projects]]
 * [[Per-File Configurations]]
-* [[Toolset Keyword]]
-* [[Filename]]
 * [[Usages]]
 
+=== New API calls information ===
+
+* [[filename]]
+* [[namespace]]
+* [[objdir Token Replacement|objdir]]
+* [[Toolset Keyword|toolset]]
+
 === Extending Premake ===
+
 * [[Coding style]]
 * [[Lua tips]]
 * [[Extending API]]
