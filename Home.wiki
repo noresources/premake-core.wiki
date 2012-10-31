@@ -4,7 +4,16 @@ Welcome to the Premake-dev wiki on BitBucket. This is where new Premake features
 
 You might be looking for [[http://industriousone.com/premake|the Premake website instead]]?
 
+=== Contributing ===
+
+Help us make Premake even better!
+
+* [[Help Wanted!]]
+* [[Contribution Guidelines]]
+
 === Major Features ===
+
+These new features have been added to the premake-dev repository and will be appearing in the next major release of Premake (expected to be 5.0).
 
 * [[Next-Generation Actions]]
 * [[Platforms]]
@@ -17,7 +26,9 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 * [[Per-File Configurations]]
 * [[Usages]]
 
-=== New API calls information ===
+=== New API calls ===
+
+These new project scripting APIs have been added to the premake-dev repository and will be appearing in the next major release of Premake (expected to be 5.0).
 
 * [[Filename|filename]]
 * [[namespace]]
@@ -29,7 +40,6 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 * [[Coding style]]
 * [[Lua tips]]
 * [[Extending API]]
-* [[Contribution Guidelines]]
 
 === Qt add-on ===
 * [[Getting started with Qt and Premake]]
