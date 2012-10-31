@@ -1,11 +1,31 @@
 Premake is growing fast! I am trying to get myself out of the way as the current bottleneck to progress, and I could really use some help dealing with some of these growing pains.
 
-* Premake content is spread across BitBucket, SourceForge, and Industrious One (add some links?). We would like to centralize around BitBucket as much as we can, so everything is in one place and people can contribute and discuss it using only a single login. We need to deal with the following areas, and could use some help.
+=== One Site to Rule Them All ===
 
-  * Issue Tracking. Move the issues from SourceForge to BitBucket.
+Premake content is spread across BitBucket, SourceForge, and Industrious One (add some links?). We would like to centralize around BitBucket as much as we can, so everything is in one place and people can contribute and discuss it using only a single login. We need to deal with the following areas, and could use some help.
 
-  * Documentation. I'm leaning toward moving the documentation to the wiki (Premake-stable for officially released stuff, Premake-dev for works in progress). This has the added advantage of allowing other people to extend and correct it. We've also discussed using Doxygen or the like to automatically generate it. We could use someone to take charge of this and run with it.
+* Issue Tracking. Move the issues from SourceForge to BitBucket.
 
-  * Discussion Forms. No idea what we're going to do about this.
+* Documentation. I'm leaning toward moving the documentation to the wiki (Premake-stable for officially released stuff, Premake-dev for works in progress). This has the added advantage of allowing other people to extend and correct it. We'd also like to start documenting the internal APIs to help us move toward better support for add-ons, which would be better handled by something like Doxygen. We could use someone to take charge of this effort and run with it.
 
-  * Downloads. Right now, SourceForge is probably the best place for these. 
+* Discussion Forms. No idea what we're going to do about this; open to suggestions.
+
+* Downloads. Right now, SourceForge is probably the best place for these, so we can just leave them where they are.
+
+=== Split Development Model ===
+
+I would like to move toward a split development model: a small, well-defined core that provides project script parsing and object management, and a collection of add-ons that turn that information into project files and other output. See this forums post for more information. To make this happen, we'll need a way to set up and manage two closely related source code repositories, via sub-modules are some other mechanism. We could use someone to run with this and figure out a viable approach.
+
+=== Contribution Guide ===
+
+The Contribution Guide could use some work.
+
+=== Bug Fixes ===
+
+We are ever so slowly moving toward a 4.4 release, and could use help squashing bugs. Check out the SourceForge bug tracker for tickets in the "4.4" group and submit patches or pull requests.
+
+=== What Else? ===
+
+What did I miss?
+
+
