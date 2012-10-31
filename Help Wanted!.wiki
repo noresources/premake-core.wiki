@@ -1,0 +1,11 @@
+Premake is growing fast! I am trying to get myself out of the way as the current bottleneck to progress, and I could really use some help dealing with some of these growing pains.
+
+* Premake content is spread across BitBucket, SourceForge, and Industrious One (add some links?). We would like to centralize around BitBucket as much as we can, so everything is in one place and people can contribute and discuss it using only a single login. We need to deal with the following areas, and could use some help.
+
+  * Issue Tracking. Move the issues from SourceForge to BitBucket.
+
+  * Documentation. I'm leaning toward moving the documentation to the wiki (Premake-stable for officially released stuff, Premake-dev for works in progress). This has the added advantage of allowing other people to extend and correct it. We've also discussed using Doxygen or the like to automatically generate it. We could use someone to take charge of this and run with it.
+
+  * Discussion Forms. No idea what we're going to do about this.
+
+  * Downloads. Right now, SourceForge is probably the best place for these. 
