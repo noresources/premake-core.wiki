@@ -1,0 +1,3 @@
+The following flags have been added or modified.
+
+**NoImplicitLink** turns off Visual Studio's default behavior of automatically linking dependent projects. 
