@@ -1,3 +1,5 @@
 The following flags have been added or modified.
 
-**NoImplicitLink** turns off Visual Studio's default behavior of automatically linking dependent projects. 
+**NoImplicitLink** turns off Visual Studio's default behavior of automatically linking dependent projects.
+
+**NoRuntimeChecks** turns off Visual Studio's [[http://msdn.microsoft.com/en-us/library/8wtf2dfz.aspx|default stack frame and uninitialized variable checks]] on debug builds.
