@@ -33,6 +33,7 @@ These new project scripting APIs have been added to the premake-dev repository a
 * [[Filename|filename]]
 * [[flags]]
 * [[forceincludes]]
+* [[group]]
 * [[namespace]]
 * [[objdir Token Replacement|objdir]]
 * [[Toolset Keyword|toolset]]
