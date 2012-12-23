@@ -9,21 +9,21 @@ You might be looking for [[http://industriousone.com/premake|the Premake website
 Help us make Premake even better!
 
 * [[Help Wanted!]]
-* [[Contribution Guidelines]]
+* [[Contribution_Guidelines|Contribution Guidelines]]
 
 === Major Features ===
 
 These new features have been added to the premake-dev repository and will be appearing in the next major release of Premake (expected to be 5.0).
 
-* [[Next-Generation Actions]]
+* [[Next-Generation_Actions|Next-Generation Actions]]
 * [[Platforms]]
 * [[Removes]]
-* [[Per-Project Configurations]]
-* [[Per-Configuration File Lists]]
-* [[Custom Build Commands]]
-* [[Token Replacement]]
-* [[External Projects]]
-* [[Per-File Configurations]]
+* [[Per-Project_Configurations|Per-Project Configurations]]
+* [[Per-Configuration_File_Lists|Per-Configuration File Lists]]
+* [[Custom_Build_Commands|Custom Build Commands]]
+* [[Token_Replacement|Token Replacement]]
+* [[External_Projects|External Projects]]
+* [[Per-File_Configurations|Per-File Configurations]]
 * [[Usages]]
 
 === New API calls ===
@@ -40,13 +40,13 @@ These new project scripting APIs have been added to the premake-dev repository a
 
 === Extending Premake ===
 
-* [[Coding style]]
+* [[Coding_style|Coding style]]
 * [[Lua tips]]
-* [[Extending API]]
+* [[Extending_API|Extending API]]
 
 === Qt add-on ===
-* [[Getting started with Qt and Premake]]
-* [[Qt add-on reference manual]]
+* [[Getting_started_with_Qt_and_Premake|Getting started with Qt and Premake]]
+* [[Qt_add-on_reference_manual|Qt add-on reference manual]]
 
 == Other information ==
-* [[Projects And Organizations Using Premake]]
+* [[Projects_And_Organizations_Using_Premake|Projects And Organizations Using Premake]]
