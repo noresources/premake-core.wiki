@@ -30,6 +30,7 @@ These new features have been added to the premake-dev repository and will be app
 
 These new project scripting APIs have been added to the premake-dev repository and will be appearing in the next major release of Premake (expected to be 5.0).
 
+* [[configmap]]
 * [[Filename|filename]]
 * [[flags]]
 * [[forceincludes]]
