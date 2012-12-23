@@ -26,6 +26,7 @@ Projects.
 
 The solution contains four build configurations, while the project contains only the standard Debug and Release. Map the extra solution configurations to Debug and Release.
 
+
 {{{
 #!lua
 solution "MySolution"
@@ -39,6 +40,7 @@ project "MyProject"
 }}}
 
 It can be useful to specify a map globally for a solution, but only apply it if the target configuration is actually present in the project. In this example, host executables can be built for either Windows or Mac, while some projects build for an embedded controller. Any project that uses the special "Embedded" platform will receive the configuration map.
+
 
 {{{
 #!lua
