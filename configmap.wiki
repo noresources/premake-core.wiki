@@ -37,3 +37,25 @@ project "MyProject"
       ["Profile"] = "Release",
    }
 }}}
+
+It can be useful to specify a map globally for a solution, but only apply it if the target configuration is actually present in the project. In this example, host executables can be built for either Windows or Mac, while some projects build for an embedded controller. Any project that uses the special "Embedded" platform will receive the configuration map.
+
+{{{
+#!lua
+solution "MySolution"
+   configurations { "Debug", "Release" }
+   platforms { "Windows", "Mac" }
+
+   configuration { "Embedded" }
+      configmap {
+         ["Windows"] = "Embedded",
+         ["Mac"] = "Embedded"
+      }
+
+-- this project gets the configuration map, because it defines an "Embedded" platform      
+project "MyEmbeddedProject"
+   platforms { "Embedded" }
+
+-- this one does not
+project "MyHostProject"
+}}}
