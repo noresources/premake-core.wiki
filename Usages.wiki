@@ -1,3 +1,5 @@
+=== Note: this is //not// supported in Premake-dev currently, and the syntax of the final version may be different than described here. ===
+
 A usage project defines a group of requirements (includedirs, defines, libraries, etc) with no build action. To apply the usage to your project, use the "uses" keyword.
 
 Currently "usage" is only available on old build actions, next-gen support is in the premake-dev-rgeary fork (branch "all")
