@@ -37,6 +37,8 @@ These new project scripting APIs have been added to the premake-dev repository a
 * [[group]]
 * [[namespace]]
 * [[objdir Token Replacement|objdir]]
+* [[os.uuid]]
+* [[string.hash]]
 * [[Toolset Keyword|toolset]]
 
 === Extending Premake ===
