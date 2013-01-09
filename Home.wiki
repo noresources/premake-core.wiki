@@ -23,7 +23,6 @@ These new features have been added to the premake-dev repository and will be app
 * [[Per-File_Configurations|Per-File Configurations]]
 * [[Platforms]]
 * [[Removes]]
-* [[Startup Projects]]
 * [[Token_Replacement|Token Replacement]]
 * [[Usages]]
 
@@ -40,6 +39,7 @@ These new project scripting APIs have been added to the premake-dev repository a
 * [[namespace]]
 * [[objdir Token Replacement|objdir]]
 * [[os.uuid]]
+* [[startproject]]
 * [[string.hash]]
 * [[Toolset Keyword|toolset]]
 
