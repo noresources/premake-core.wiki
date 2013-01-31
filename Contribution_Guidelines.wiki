@@ -2,11 +2,12 @@ This is still very much a work in progress. If you would like to comment or offe
 
 == Some Examples ==
 
-Here are contribution guides from some other projects that we can use as examples.
+Here are contribution guides from some other projects that we can use as examples while writing this one.
 
 * [[http://www.ogre3d.org/docs/OGREDeveloperGuide/index.html|OGRE Developer Guide]]
 * [[http://wiki.qt-project.org/Main_Page|Qt Project Wiki]]
 * [[http://drupal.org/getting-involved-guide|Drupal Getting Involved Guide]]
+
 
 == Configuring Mercurial ==
 
@@ -21,21 +22,10 @@ At a minimum, you must set your user name and email address, to identify yoursel
 username = Susan Example <susan@example.com>
 }}}
 
-**Question:** Should we recommend the [[http://mercurial.selenic.com/wiki/EolExtension|EOL Extension]]?
 
-== One or Two Patches ==
-If you just have one or two patches you would like to submit you probably just want to clone our repository. 
-# Clone premake-dev repository
-{{{
-hg clone ssh://hg@bitbucket.org/premake/premake-dev
-}}}
-# Make any changes you like, commit them to your local repository and then run
-{{{
-hg export tip > description_of_patch.diff
-}}}
-Then create a patch request in the tracker and attach description_of_patch.diff to it.
 
 == Contributing to Premake ==
+
 If you would like to get more involved with Premake, and begin making contributions to our code on a longer term basis, you should take the following steps:
 
 # Create an account on BitBucket.
@@ -49,7 +39,20 @@ If you would like to get more involved with Premake, and begin making contributi
 
 While getting used to Mercurial there are several guides... You can also ask questions on IRC (#premake on freenode.net) or our mailing list. 
 
+
 == Recommendations ==
+
 # Don't mix unrelated changes in a single patch. In particular, don't change formatting of unrelated code even if you see it does not follow out coding style. If you intend to fix a bug, make sure your patch is minimal so it can be applied to stable branch without risk of introduction of new bugs.
 # If you develop new feature, prefer to submit it as a single commit. Ideally 1 commit = 1 independent feature or 1 bugfix.
+# Write tests. This isn't strictly required, but if you don't your contribution will be held up until someone does.
 # Don't break API compatibility with previous Premake versions when possible.
+# After submitting the pull request, ask for feedback on the forums
+
+
+== Coding Standards ==
+
+* The Lua standard for names is all lowercase, all one word: **dosomethingcool**. If you are creating a new project scripting API, or a function that will be visible to the project scripts, try to use this convention. Everywhere else, I'm switching to the much more readable pascal case: **doSomethingCool**; use this for symbols that will only be visible internally or to add-ons.
+
+* Use tabs for indentation, not spaces.
+
+* Use Unix (LF) style newlines.
