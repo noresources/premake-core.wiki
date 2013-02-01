@@ -10,7 +10,7 @@ Premake content is spread across BitBucket, SourceForge, and Industrious One (ad
 
 * Documentation. I'm leaning toward moving the documentation to the wiki (Premake-stable for officially released stuff, Premake-dev for works in progress). This has the added advantage of allowing other people to extend and correct it. We'd also like to start documenting the internal APIs to help us move toward better support for add-ons, which would be better handled by something like Doxygen. We could use someone to take charge of this effort and run with it.
 
-* Discussion Forms. No idea what we're going to do about this; open to suggestions.
+* Discussion Forums. No idea what we're going to do about this; open to suggestions.
 
 * Downloads. Right now, SourceForge is probably the best place for these, so we can just leave them where they are.
 
