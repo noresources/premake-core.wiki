@@ -11,6 +11,7 @@ If you are using Premake feel free to add your organization or project to the li
 * [[http://wildfiregames.com/0ad/|0 A.D.]]
 * [[http://box2d.org|Box2D]]
 * [[http://bulletphysics.org|Bullet Physics Library]]
+* [[https://github.com/unknownworlds/decoda|Decoda Lua IDE]]
 * [[https://picoforge.int-evry.fr/cgi-bin/twiki/view/Gpucv/Web/WebHome|GpuCV]]
 * [[http://code.google.com/p/oolua/|OOLua]]
 * [[http://www.ode.org/|Open Dynamics Engine]]
