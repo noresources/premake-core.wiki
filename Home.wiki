@@ -36,6 +36,7 @@ These project scripting APIs have been added or modified and will be appearing i
 * [[Filename|filename]]
 * [[flags]]
 * [[forceincludes]]
+* [[forceusings]]
 * [[group]]
 * [[namespace]]
 * [[objdir Token Replacement|objdir]]
