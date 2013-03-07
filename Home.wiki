@@ -39,6 +39,7 @@ These project scripting APIs have been added or modified and will be appearing i
 * [[forceusings]]
 * [[group]]
 * [[icon]]
+* [[links]]
 * [[namespace]]
 * [[objdir Token Replacement|objdir]]
 * [[os.uuid]]
