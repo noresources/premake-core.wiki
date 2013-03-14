@@ -1,4 +1,4 @@
-Some work has been done to make proper per-file configurations possible. It is now possible to specify any configuration value on a file or set of files. But right (15-Jul) only build rules are actually supported by any of the actions.
+Some work has been done to make proper per-file configurations possible. It is now possible to specify any configuration value on a file or set of files.
 
 {{{
 #!lua
@@ -20,3 +20,9 @@ configuration { "not **.cpp" }
 }}}
 
 This rule is to prevent terms like "not Debug" from matching against file names when building file configurations.
+
+Currently, only Visual Studio supports per-file configurations, and only for these values:
+
+* buildoptions
+* forceincludes
+* buildrules
