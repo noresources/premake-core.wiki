@@ -1,3 +1,5 @@
+//Note: this is a user **proposal**, and does not correspond to the actually implemented syntax.//
+
 {{{
 #!lua
 --
