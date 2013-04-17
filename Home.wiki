@@ -4,6 +4,8 @@ Welcome to the Premake-dev wiki on BitBucket. This is where new Premake features
 
 You might be looking for [[http://industriousone.com/premake|the Premake website instead]]?
 
+**In an effort to centralize the documentation** some of these links point to the Premake-stable wiki. I will be working on getting everything in one place as time allows.
+
 === Contributing ===
 
 Help us make Premake even better!
@@ -15,8 +17,9 @@ Help us make Premake even better!
 
 These new features have been added to the premake-dev repository and will be appearing in the next major release of Premake (expected to be 5.0).
 
-* [[Custom_Build_Commands|Custom Build Commands]]
+* [[/premake/premake-stable/wiki/Custom%20Build%20Commands|Custom Build Commands]]
 * [[External_Projects|External Projects]]
+* [[/premake/premake-stable/wiki/Makefile%20Projects|Makefile Projects]]
 * [[Next-Generation_Actions|Next-Generation Actions]]
 * [[Per-Configuration_File_Lists|Per-Configuration File Lists]]
 * [[Per-Project_Configurations|Per-Project Configurations]]
