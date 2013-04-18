@@ -12,6 +12,7 @@ Help us make Premake even better!
 
 * [[Help Wanted!]]
 * [[Contribution_Guidelines|Contribution Guidelines]]
+* [[Extending Premake]]
 
 === Major Features ===
 
