@@ -27,8 +27,6 @@ If you plan to expose functions for other extensions to use, create a namespace 
 include 'monodevelop'
 
 -- define a namespace
--- TODO: there should be a function for this
-premake.extensions = premake.extensions or {}
 premake.extensions.d = {}
 local d = premake.extensions.d
 
