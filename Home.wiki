@@ -18,6 +18,7 @@ Help us make Premake even better!
 
 These new features have been added to the premake-dev repository and will be appearing in the next major release of Premake (expected to be 5.0).
 
+* [[/premake/premake-stable/wiki/Using%20Premake|Visual Studio 2012 Support]]
 * [[/premake/premake-stable/wiki/Custom%20Build%20Commands|Custom Build Commands]]
 * [[External_Projects|External Projects]]
 * [[/premake/premake-stable/wiki/Makefile%20Projects|Makefile Projects]]
