@@ -44,6 +44,7 @@ These project scripting APIs have been added or modified and will be appearing i
 * [[forceusings]]
 * [[group]]
 * [[icon]]
+* [[/premake/premake-stable/wiki/kind|kind]]
 * [[links]]
 * [[namespace]]
 * [[objdir Token Replacement|objdir]]
