@@ -35,6 +35,7 @@ These new features have been added to the premake-dev repository and will be app
 
 These project scripting APIs have been added or modified and will be appearing in the next major release of Premake (expected to be 5.0).
 
+* [[/premake/premake-stable/wiki/buildaction|buildaction]]
 * [[configmap]]
 * [[configuration]]
 * [[dependson]]
