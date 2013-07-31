@@ -11,7 +11,7 @@ Extensions are simply Lua scripts. You enable them for your project by including
 include 'd'
 ```
 
-(But that raises questions like: were do I get the d.lua file(s)? Where do I put them? How does Premake find them?)
+But that raises questions like: were do I get the d.lua file(s)? Where do I put them? How does Premake find them? Some work has been done on searching a set of well-known system paths for includes; can someone dig up that code and document its behavior here?
 
 ## Writing Extensions ##
 
@@ -55,7 +55,7 @@ end)
 
 The first argument is the namespace of the function you would like to override. The second argument is the name of the function within that namespace, as a string (this is not ideal; I'm not sure how to specify it as a function and still have it work if someone else has previously overridden it. Suggestions welcome). The last argument is the replacement function.
 
-The replacement function will always receive the the previous implementation as the first argument, followed by the functions regular list of arguments.
+The replacement function will always receive the the previous implementation as the first argument, followed by the function's regular list of arguments.
 
 
 ## Tips ##
