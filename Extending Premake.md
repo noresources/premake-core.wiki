@@ -11,7 +11,7 @@ Extensions are simply Lua scripts. You enable them for your project by including
 include 'd'
 ```
 
-But that raises questions like: were do I get the d.lua file(s)? Where do I put them? How does Premake find them? Some work has been done on searching a set of well-known system paths for includes; can someone dig up that code and document its behavior here?
+But that raises questions like: were do I get the d.lua file(s)? Where do I put them? How does Premake find them? [Some work](/premake/premake-dev/pull-request/49/add-standard-package-paths-to-allow-for/diff) has been done on searching a set of well-known system paths for includes; can someone dig up that code and document its behavior here?
 
 ## Writing Extensions ##
 
