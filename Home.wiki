@@ -38,6 +38,7 @@ These project scripting APIs have been added or modified and will be appearing i
 * [[/premake/premake-stable/wiki/buildaction|buildaction]]
 * [[configmap]]
 * [[configuration]]
+* [[/premake/premake-stable/wiki/copylocal|copylocal]]
 * [[dependson]]
 * [[Filename|filename]]
 * [[flags]]
