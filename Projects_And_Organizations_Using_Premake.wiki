@@ -15,6 +15,7 @@ If you are using Premake feel free to add your organization or project to the li
 * [[https://picoforge.int-evry.fr/cgi-bin/twiki/view/Gpucv/Web/WebHome|GpuCV]]
 * [[http://code.google.com/p/oolua/|OOLua]]
 * [[http://www.ode.org/|Open Dynamics Engine]]
+* [[http://bitbucket.org/sdlu/sdlu/|The SDL Utility Library (SDLU)]]
 * [[http://code.google.com/p/ticpp/|TinyXML++]]
 * [[http://vdrift.net/|VDrift]]
 * [[http://glsdk.sourceforge.net/docs/html/index.html|The Unofficial OpenGL SDK]], and the companion [[http://www.arcsynthesis.org/gltut/|Learning Modern Graphics]] eBook.
