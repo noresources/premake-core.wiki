@@ -2,4 +2,7 @@
 
 After some good feedback from the initial extension proposal, I'm making some changes to the approach. Everything in the [Extending Premake][1] is still valid; now I'm going to integrate it with Lua's own modules and set some conventions about how to create, use, and share them.
 
-I am [in the process of developing a Ninja module](/starkos/premake-ninja) which you can check out as proof-of-concept.
+I am [in the process of developing a Ninja module][2] which you can check out as proof-of-concept.
+
+[1](https://bitbucket.org/premake/premake-dev/wiki/Extending%20Premake)
+[2](https://bitbucket.org/starkos/premake-ninja)
