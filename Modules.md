@@ -4,5 +4,5 @@ After some good feedback from the initial extension proposal, I'm making some ch
 
 I am [in the process of developing a Ninja module][2] which you can check out as proof-of-concept.
 
-[1](https://bitbucket.org/premake/premake-dev/wiki/Extending%20Premake)
-[2](https://bitbucket.org/starkos/premake-ninja)
+[1]: https://bitbucket.org/premake/premake-dev/wiki/Extending%20Premake
+[2]: https://bitbucket.org/starkos/premake-ninja
