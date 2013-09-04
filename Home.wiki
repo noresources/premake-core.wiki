@@ -22,6 +22,7 @@ These new features have been added to the premake-dev repository and will be app
 * [[/premake/premake-stable/wiki/Custom%20Build%20Commands|Custom Build Commands]]
 * [[External_Projects|External Projects]]
 * [[/premake/premake-stable/wiki/Makefile%20Projects|Makefile Projects]]
+* [[Modules]]
 * [[Next-Generation_Actions|Next-Generation Actions]]
 * [[Per-Configuration_File_Lists|Per-Configuration File Lists]]
 * [[Per-Project_Configurations|Per-Project Configurations]]
