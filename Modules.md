@@ -20,8 +20,8 @@ This allows a module to be delivered as multiple files, instead of cramming ever
 
 Fetch the module by pulling it from its source code repository.
 
-$ cd (somewhere)
-$ hg clone https://bitbucket.org/starkos/premake-ninja ninja
+	$ cd (somewhere)
+	$ hg clone https://bitbucket.org/starkos/premake-ninja ninja
 
 Modules need to be placed somewhere on the search path in order to be found. The built-in search paths are currently:
 
@@ -40,11 +40,43 @@ Modules generally should get their own source code repositories. This allows any
 The current Premake-ext team has two repositories named "codelite" and "d". This convention makes sense for "official" repositories. It shouldn't matter what other people want to call their extensions.
 
 
+### Core Modules ###
+
+I would like to carry this same architecture over to the main Premake distribution, splitting it up into a core that manages script parsing and configuration building, and a collection of modules which create outputs from those configurations.
+
+Once set up this way, any module that becomes popular and stable enough could be easily dropped into the official releases (once I figure out how to embed them in the executable easily).
+
+To support this, I will likely rearrange the Premake source code repositories into a "shell" repository that includes the core and all of the core modules as Mercurial subrepositories. Maybe something like:
+
+	premake-main
+		core
+		modules
+			vstudio
+			gmake
+			xcode
+
+Cloning premake-main will automatically clone all of the subrepositories as well, and Mercurial will take care of associating subrepository versions with changesets.
+
+Spinning the exporters out to their own modules in this way opens the door for also moving them into their own repositories, which would enable more people to have contributor priviledges.
+
 
 ### Open Questions ###
 
 * How do we reconcile documentation, issue tracking, and the like across multiple module repositories? How do people know where to look for information, or to file a bug report?
+	* I'm thinking that the main repository (see "Core Modules" above) would have the documentation and the issue tracker for everything in core. For third-party modules, I think it will be intuitive enough to look for documentation and issue tracking from the same repository where you downloaded the module in the first place.
 
+* How are modules unit tested?
+
+* How are core modules loaded in debug builds? How are they embedded into release builds?
+
+* How do people find modules?
+	* Could request inclusion in Premake-ext (rename to "Premake Modules") BitBucket team?
+	* Keep a wiki page somewhere?
+	
+* How to manage releases and track dependencies between modules?
+	* How to tracking compatibility between core and modules?
+	* How to manage tags and versions across modules?
+	* Suggest following Drupal convention of core\_version-module\_version, e.g. 5.x-1.0
 
 [1]: https://bitbucket.org/premake/premake-dev/wiki/Extending%20Premake
 [2]: https://bitbucket.org/starkos/premake-ninja
