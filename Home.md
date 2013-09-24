@@ -4,15 +4,15 @@ Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide
 
 ## Getting Started ##
 
-* [Using Premake](UsingPremake)
-* [What's New in 5.0](WhatsNew)
+* [Using Premake](Using Premake)
+* [What's New in 5.0](Whats New)
 
 ## Learning Premake ##
 
-* [Using Precompiled Headers](UsingPrecompiledHeaders)
-* [Custom Build Commands](CustomBuildCommands)
-* [Makefile Projects](MakefileProjects)
-* [Project API Index](ProjectAPI)
+* [Using Precompiled Headers](Using Precompiled Headers)
+* [Custom Build Commands](Custom Build Commands)
+* [Makefile Projects](Makefile Projects)
+* [Project API Index](Project API)
 
 ## Extending Premake ##
 
@@ -22,4 +22,4 @@ Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide
 
 ## More Information ##
 
-* [About This Wiki](AboutThisWiki)
+* [About This Wiki](About This Wiki)
