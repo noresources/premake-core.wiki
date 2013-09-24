@@ -9,7 +9,7 @@ Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide
 
 ## Learning Premake ##
 
-* [Using Precompiled Headers](Using Precompiled Headers)
+* [Precompiled Headers](Precompiled Headers)
 * [Custom Build Commands](Custom Build Commands)
 * [Makefile Projects](Makefile Projects)
 * [Project API Index](Project API)
