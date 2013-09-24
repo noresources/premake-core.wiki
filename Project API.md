@@ -2,3 +2,4 @@ I'm just getting started on this new documentation. In the meantime, check out t
 
 * [configuration](configuration)
 * [external](external)
+* [files](files)
