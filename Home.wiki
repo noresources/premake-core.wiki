@@ -1,70 +1,25 @@
-== Welcome ==
+## Welcome ##
 
-Welcome to the Premake-dev wiki on BitBucket. This is where new Premake features get developed and documented, before appearing in an official release.
+Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide**. We're still getting things set up here; in the meantime, you can find all of the Premake documentation, downloads, and discussions on [the main site at Industrious One](http://industriousone.com/premake).
 
-You might be looking for [[http://industriousone.com/premake|the Premake website instead]]?
+## Getting Started ##
 
-**In an effort to centralize the documentation** some of these links point to the Premake-stable wiki. I will be working on getting everything in one place as time allows.
+* [Using Premake](UsingPremake)
+* [What's New in 5.0](WhatsNew)
 
-=== Contributing ===
+## Learning Premake ##
 
-Help us make Premake even better!
+* [Using Precompiled Headers](UsingPrecompiledHeaders)
+* [Custom Build Commands](CustomBuildCommands)
+* [Makefile Projects](MakefileProjects)
+* [Project API Index](ProjectAPI)
 
-* [[Help Wanted!]]
-* [[Contribution_Guidelines|Contribution Guidelines]]
-* [[Extending Premake]]
+## Extending Premake ##
 
-=== Major Features ===
+* [Extending Premake](Extending Premake)
+* [Help Wanted](Help Wanted!)
+* [Contribution Guidelines](Contribution_Guidelines)
 
-These new features have been added to the premake-dev repository and will be appearing in the next major release of Premake (expected to be 5.0).
+## More Information ##
 
-* [[/premake/premake-stable/wiki/Using%20Premake|Visual Studio 2012 Support]]
-* [[/premake/premake-stable/wiki/Custom%20Build%20Commands|Custom Build Commands]]
-* [[External_Projects|External Projects]]
-* [[/premake/premake-stable/wiki/Makefile%20Projects|Makefile Projects]]
-* [[Modules]]
-* [[Next-Generation_Actions|Next-Generation Actions]]
-* [[Per-Configuration_File_Lists|Per-Configuration File Lists]]
-* [[Per-Project_Configurations|Per-Project Configurations]]
-* [[Per-File_Configurations|Per-File Configurations]]
-* [[Platforms]]
-* [[Removes]]
-* [[Token_Replacement|Token Replacement]]
-* [[Usages]]
-
-=== New or Modified API calls ===
-
-These project scripting APIs have been added or modified and will be appearing in the next major release of Premake (expected to be 5.0).
-
-* [[/premake/premake-stable/wiki/buildaction|buildaction]]
-* [[configmap]]
-* [[configuration]]
-* [[/premake/premake-stable/wiki/copylocal|copylocal]]
-* [[dependson]]
-* [[Filename|filename]]
-* [[flags]]
-* [[forceincludes]]
-* [[forceusings]]
-* [[group]]
-* [[icon]]
-* [[/premake/premake-stable/wiki/kind|kind]]
-* [[links]]
-* [[namespace]]
-* [[objdir Token Replacement|objdir]]
-* [[os.uuid]]
-* [[startproject]]
-* [[string.hash]]
-* [[Toolset Keyword|toolset]]
-
-=== Extending Premake ===
-
-* [[Coding_style|Coding style]]
-* [[Lua tips]]
-* [[Extending_API|Extending API]]
-
-=== Qt add-on ===
-* [[Getting_started_with_Qt_and_Premake|Getting started with Qt and Premake]]
-* [[Qt_add-on_reference_manual|Qt add-on reference manual]]
-
-== Other information ==
-* [[Projects_And_Organizations_Using_Premake|Projects And Organizations Using Premake]]
+* [About This Wiki](AboutThisWiki)
