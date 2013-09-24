@@ -4,7 +4,7 @@
 * [Modules](Modules)
 * [Per-Configuration File Lists](files)
 * [Per-File Configurations](configuration)
-* [Per-Project Configurations](configurations)
+* [Per-Project Configurations](Configurations_and_Platforms)
 
 ## New or Modified API calls ##
 
