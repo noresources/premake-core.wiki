@@ -7,6 +7,7 @@
 * [Per-Project Configurations](Configurations_and_Platforms)
 * [Platforms](Configurations_and_Platforms)
 * [Removes](Removing_Values)
+* [Tokens](Tokens)
 
 ## New or Modified API calls ##
 
