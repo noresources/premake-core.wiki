@@ -11,15 +11,15 @@ Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide
 
 * [Precompiled Headers](Precompiled_Headers)
 * [Custom Build Commands](Custom_Build_Commands)
-* [Makefile Projects](Makefile Projects)
-* [Project API Index](Project API)
+* [Makefile Projects](Makefile_Projects)
+* [Project API Index](Project_API)
 
 ## Extending Premake ##
 
-* [Extending Premake](Extending Premake)
-* [Help Wanted](Help Wanted!)
+* [Extending Premake](Extending_Premake)
+* [Help Wanted](Help_Wanted!)
 * [Contribution Guidelines](Contribution_Guidelines)
 
 ## More Information ##
 
-* [About This Wiki](About This Wiki)
+* [About This Wiki](About_This_Wiki)
