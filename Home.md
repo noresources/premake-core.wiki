@@ -10,6 +10,7 @@ Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide
 ## Learning Premake ##
 
 * [Configurations and Platforms](Configurations_and_Platforms)
+* [Removing Values](Removing_Values)
 * [Precompiled Headers](Precompiled_Headers)
 * [Custom Build Commands](Custom_Build_Commands)
 * [Makefile Projects](Makefile_Projects)
