@@ -1,6 +1,9 @@
-## New or Modified API calls ##
+## Major Features ##
 
-These project scripting APIs have been added or modified.
+* [Makefile Projects](Makefile_Projects)
+* [Modules](Modules)
+
+## New or Modified API calls ##
 
 * [external](external)
 
