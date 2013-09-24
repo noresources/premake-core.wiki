@@ -11,10 +11,14 @@ Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide
 
 * [Configurations and Platforms](Configurations_and_Platforms)
 * [Removing Values](Removing_Values)
+* [Tokens](Tokens)
 * [Precompiled Headers](Precompiled_Headers)
 * [Custom Build Commands](Custom_Build_Commands)
 * [Makefile Projects](Makefile_Projects)
-* [Project API Index](Project_API)
+
+## API Reference ##
+
+* [Project API](Project_API)
 
 ## Extending Premake ##
 
