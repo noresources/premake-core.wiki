@@ -23,7 +23,7 @@ kind ("kind")
 
 ### Applies To ###
 
-Makefile projects and per-file custom build commands.
+Solutions, projects, and project configurations.
 
 ### Availability ###
 
