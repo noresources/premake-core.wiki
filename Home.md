@@ -29,4 +29,5 @@ Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide
 
 ## More Information ##
 
+* [Projects And Organizations Using Premake](Projects_And_Organizations_Using_Premake)
 * [About This Wiki](About_This_Wiki)
