@@ -12,4 +12,11 @@
 ## New or Modified API calls ##
 
 * [buildaction](buildaction)
+* [buildcommands](buildcommands)
+* [buildmessage](buildmessage)
+* [buildoutputs](buildoutputs)
+* [cleancommands](cleancommands)
 * [external](external)
+* [flags](flags)
+* [kind](kind)
+* [rebuildcommands](rebuildcommands)
