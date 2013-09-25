@@ -11,12 +11,12 @@
 
 ## New or Modified API calls ##
 
-* [buildaction](buildaction)
-* [buildcommands](buildcommands)
-* [buildmessage](buildmessage)
-* [buildoutputs](buildoutputs)
-* [cleancommands](cleancommands)
-* [external](external)
-* [flags](flags)
-* [kind](kind)
-* [rebuildcommands](rebuildcommands)
+* [buildaction](buildaction) (new)
+* [buildcommands](buildcommands) (new)
+* [buildmessage](buildmessage) (new)
+* [buildoutputs](buildoutputs) (new)
+* [cleancommands](cleancommands) (new)
+* [external](external) (new)
+* [flags](flags) (ExcludeFromBuild, LinkTimeOptimization, MultiProcessorCompile, NoBufferSecurityChecks, NoCopyLocal, NoImplicitLink, NoRuntimeChecks)
+* [kind](kind) (Makefile, None)
+* [rebuildcommands](rebuildcommands) (new)
