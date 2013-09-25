@@ -1,9 +1,0 @@
-== Coding style ==
-
-(To be completed)
-
-===Indentation===
-* Tabs, no spaces
-
-=== Declarations ===
-* Declare functions and variables as local or inside module-specific namespace
