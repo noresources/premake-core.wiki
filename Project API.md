@@ -12,4 +12,4 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [kind](kind)
 * [pchheader](pchheader)
 * [pchsource](pchsource)
-* [rebuildcommands](rebuild commands)
+* [rebuildcommands](rebuildcommands)
