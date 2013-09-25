@@ -19,6 +19,7 @@ Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide
 ## API Reference ##
 
 * [Project API](Project_API)
+* [Lua Library Additions](Lua_Library_Additions)
 
 ## Extending Premake ##
 
