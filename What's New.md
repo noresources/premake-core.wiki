@@ -33,3 +33,9 @@
 * [rebuildcommands](rebuildcommands) (new)
 * [startproject](startproject) (new)
 * [toolset](toolset) (new)
+
+## New or Modified Lua library calls ##
+
+* [os.uuid](os.uuid) (can now generated deterministic name-based UUIDs)
+
+* [string.hash](string.hash) (new)
