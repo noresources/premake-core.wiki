@@ -5,7 +5,7 @@ The **pchheader** function specifies the #include form of the precompiled header
 pchheader ("name.h")
 ```
 
-See [Using Precompiled Headers][1] for more information.
+See [Precompiled Headers](Precompiled_Headers) for more information.
 
 ### Parameters ###
 
@@ -33,9 +33,6 @@ Premake 4.0 and up.
 
 ## See Also ##
 
-* [Using Precompiled Headers][1]
+* [Precompiled Headers](Precompiled_Headers)
 
-* [pchsource][2]
-
-[1]: /premake/premake-stable/wiki/Using%20Precompiled%20Headers
-[2]: /premake/premake-stable/wiki/pchsource
+* [pchsource](pchsource)
