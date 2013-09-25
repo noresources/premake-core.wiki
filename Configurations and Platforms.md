@@ -27,7 +27,7 @@ configuration { "Win32" }
     system "Windows"
     architecture "x32"
 
-configuration { "Win32" }
+configuration { "Win64" }
     system "Windows"
     architecture "x64"
 
