@@ -33,6 +33,7 @@
 * [rebuildcommands](rebuildcommands) (new)
 * [startproject](startproject) (new)
 * [toolset](toolset) (new)
+* [vectorextensions](vectorextensions) (new)
 
 ## New or Modified Lua library calls ##
 
