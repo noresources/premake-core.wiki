@@ -26,3 +26,4 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [rebuildcommands](rebuildcommands)
 * [startproject](startproject)
 * [toolset](toolset)
+* [vectorextensions](vectorextensions)
