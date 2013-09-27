@@ -31,6 +31,7 @@
 * [kind](kind) (Makefile, None)
 * [links](links)
 * [namespace](namespace) (new)
+* [nativewchar](nativewchar) (new)
 * [rebuildcommands](rebuildcommands) (new)
 * [startproject](startproject) (new)
 * [toolset](toolset) (new)
