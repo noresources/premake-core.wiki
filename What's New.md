@@ -21,6 +21,7 @@
 * [copylocal](copylocal) (new)
 * [dependson](dependson) (new)
 * [filename](filename) (new)
+* [floatingpoint](floatingpoint) (new)
 * [forceincludes](forceincludes) (new)
 * [forceusings](forceusings) (new)
 * [external](external) (new)
