@@ -21,6 +21,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [kind](kind)
 * [links](links)
 * [namespace](namespace)
+* [nativewchar](nativewchar)
 * [objdir](objdir)
 * [pchheader](pchheader)
 * [pchsource](pchsource)
