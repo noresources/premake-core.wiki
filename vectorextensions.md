@@ -32,3 +32,7 @@ Premake 5.0.
 -- Enable SSE2 vector processing
 vectorextensions "SSE2"
 ```
+
+## See Also ##
+
+* [floatingpoint](floatingpoint)
