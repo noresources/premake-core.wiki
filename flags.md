@@ -13,13 +13,9 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 
 | Flag              | Description                                                         |
 |-------------------|---------------------------------------------------------------------|
-| EnableSSE         | Use the SSE instruction set for floating point math.                |
-| EnableSSE2        | Use the SSE2 instruction set for floating point math.               |
 | ExcludeFromBuild  | Exclude a source code file from the build, for the current configuration. |
 | ExtraWarnings     | Sets the compiler's maximum warning level.                          |
 | FatalWarnings     | Treat warnings as errors.                                           |
-| FloatFast         | Enable floating point optimizations at the expense of accuracy.     |
-| FloatStrict       | Improve floating point consistency at the expense of performance.   |
 | LinkTimeOptimization | Enable link-time (i.e. whole program) optimizations.             |
 | Managed           | Enable Managed C++ (.NET) features.                                 |
 | MFC               | Enable support for Microsoft Foundation Classes.                    |
