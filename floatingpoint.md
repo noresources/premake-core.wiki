@@ -1,0 +1,37 @@
+The **floatingpoint** function specifies the style of floating point math which should be used.
+
+```
+#!lua
+floatingpoint "value"
+```
+
+If no value is set for a configuration, the toolset's default floating point settings will be used.
+
+### Parameters ###
+
+*value* specifies the desired style of floating point math:
+
+| Value       | Description                                                       |
+|-------------|-------------------------------------------------------------------|
+| Default     | Use the toolset's floating point settings.                        |
+| Fast        | Enable floating point optimizations at the expense of accuracy.   |
+| Strict      | Improve floating point consistency at the expense of performance. |
+
+### Applies To ###
+
+Solutions, projects, and project configurations.
+
+### Availability ###
+
+Premake 5.0.
+
+## Examples ##
+
+```
+#!lua
+floatingpoint "Fast"
+```
+
+## See Also ##
+
+* [vectorextensions](vectorextensions)
