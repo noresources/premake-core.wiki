@@ -23,6 +23,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [namespace](namespace)
 * [nativewchar](nativewchar)
 * [objdir](objdir)
+* [optimize](optimize)
 * [pchheader](pchheader)
 * [pchsource](pchsource)
 * [rebuildcommands](rebuildcommands)
