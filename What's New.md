@@ -32,6 +32,7 @@
 * [links](links)
 * [namespace](namespace) (new)
 * [nativewchar](nativewchar) (new)
+* [optimize](optimize) (new)
 * [rebuildcommands](rebuildcommands) (new)
 * [startproject](startproject) (new)
 * [toolset](toolset) (new)
