@@ -14,7 +14,6 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 | Flag              | Description                                                         |
 |-------------------|---------------------------------------------------------------------|
 | ExcludeFromBuild  | Exclude a source code file from the build, for the current configuration. |
-| ExtraWarnings     | Sets the compiler's maximum warning level.                          |
 | FatalWarnings     | Treat warnings as errors.                                           |
 | LinkTimeOptimization | Enable link-time (i.e. whole program) optimizations.             |
 | Managed           | Enable Managed C++ (.NET) features.                                 |
