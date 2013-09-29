@@ -37,6 +37,7 @@
 * [startproject](startproject) (new)
 * [toolset](toolset) (new)
 * [vectorextensions](vectorextensions) (new)
+* [warnings](warnings) (new)
 
 ## New or Modified Lua library calls ##
 
