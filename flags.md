@@ -34,9 +34,6 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 | NoPCH             | Disable precompiled header support. If not specified, the toolset default behavior will be used. |
 | NoRTTI            | Disable C++ runtime type information.                               |
 | NoRuntimeChecks   | Disable Visual Studio's [default stack frame and uninitialized variable checks][2]  on debug builds. |
-| Optimize          | Perform a balanced set of optimizations.                            |
-| OptimizeSize      | Optimize for the smallest file size.                                |
-| OptimizeSpeed     | Optimize for the best performance.                                  |
 | SEH               | Enable [structured exception handling][3].                          |
 | StaticRuntime     | Perform a static link against the standard runtime libraries.       |
 | Symbols           | Generate debugging information.                                     |
