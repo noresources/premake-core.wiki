@@ -10,7 +10,7 @@
 
 ```
 #!lua
-configuration { "Debug", "Release" }
+configurations { "Debug", "Release" }
 platforms { "Win32", "Win64", "Xbox360" }
 ```
 
@@ -41,7 +41,7 @@ Platforms are just another form of build configuration. You can use all of the s
 
 ```
 #!lua
-configuration { "Debug", "Release" }
+configurations { "Debug", "Release" }
 platforms { "Static", "DLL" }
 
 configuration { "Static" }
