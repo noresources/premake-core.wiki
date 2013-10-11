@@ -1,5 +1,7 @@
 Here is the quick five minute version to get things started. I (or we) will refine it as we go.
 
+Update: I [started writing up more information about the new approach](Modules), which I now calling "Modules". I will work on cleaning up and consolidating the information as I go, using that page for the user facing "how do I use a module" and this page for "how to I create a module".
+
 Currently, Premake extensions don't exist, really. I'm trying to change that. I would like to get to the point where major new features can be developed as extensions and shared with the community easily, without the need to involve the core developers and modify core code. Mature or popular extensions can then be integrated into the core distribution easily, as everything will be well-tested and self-contained.
 
 ## Introducing Extensions ##
