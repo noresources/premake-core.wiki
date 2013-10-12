@@ -45,4 +45,6 @@
 
 * [os.uuid](os.uuid) (can now generated deterministic name-based UUIDs)
 
+* [path.getabsolute](path.getabsolute) (new "relative to" argument)
+
 * [string.hash](string.hash) (new)
