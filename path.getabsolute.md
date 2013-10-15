@@ -1,4 +1,4 @@
-The **os.uuid** function function converts a relative path an absolute path.
+The **path.getabsolute** function function converts a relative path an absolute path.
 
 
 ```
