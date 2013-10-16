@@ -15,8 +15,10 @@ If no value is set for a configuration, the toolsets default optimization (usual
 |-------------|--------------------------------------------------------|
 | Off         | No optimization will be performed.                     |
 | On          | Perform a balanced set of optimizations.               |
+| Debug       | Optimization with some debugger step-through support.  |
 | Size        | Optimize for the smallest file size.                   |
 | Speed       | Optimize for the best performance.                     |
+| Full        | Full optimization.                                     |
 
 ### Applies To ###
 
