@@ -30,6 +30,6 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [rebuildcommands](rebuild commands)
 * [solution](solution)
 * [startproject](startproject)
-* [toolset](toolset)
+* [toolset](Toolset Keyword)
 * [vectorextensions](vectorextensions)
 * [warnings](warnings)
