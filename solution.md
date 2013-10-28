@@ -13,6 +13,8 @@ Solutions are the top-level objects in a Premake build script, and are synonymou
 
 If no name is given, the current solution scope is returned, and also made active.
 
+If "*" is used, the "root" configuration scope, which applies to all solutions, is selected and nil is returned.
+
 By default, the project name will be used as the file name of the generated project file; be careful with spaces and special characters. You can override this default with the [filename](filename) call.
 
 ### Examples ###
