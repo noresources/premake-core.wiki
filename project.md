@@ -15,6 +15,8 @@ Every project belongs to a solution.
 
 If no name is given, the current project scope is returned, and also made active.
 
+If "*" is used, the containing solution, which applies to all solutions, is made active and nil is returned.
+
 By default, the project name will be used as the file name of the generated project file; be careful with spaces and special characters. You can override this default with the [filename](filename) call.
 
 ### Examples ###
