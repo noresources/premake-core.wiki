@@ -39,6 +39,7 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 | Unicode           | Enable Unicode strings. If not specified, the default toolset behavior is used. |
 | Unsafe            | Enable the use of unsafe code in .NET applications.                 |
 | WinMain | Use **WinMain()** as entry point for Windows applications, rather than the default **main()**. |
+| OmitDefaultLibrary | Omit the specification of a runtime library in object files.       |
 
 ### Applies To ###
 
