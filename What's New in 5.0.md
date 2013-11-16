@@ -17,7 +17,7 @@
 
 ## New or Modified API calls ##
 
-* [buildaction](buildaction) (new)
+* [buildaction](buildaction) (new values)
 * [buildcommands](buildcommands) (new)
 * [buildmessage](buildmessage) (new)
 * [buildoutputs](buildoutputs) (new)
@@ -27,6 +27,7 @@
 * [copylocal](copylocal) (new)
 * [dependson](dependson) (new)
 * [filename](filename) (new)
+* [flags](flags) (new values)
 * [floatingpoint](floatingpoint) (new)
 * [forceincludes](forceincludes) (new)
 * [forceusings](forceusings) (new)
