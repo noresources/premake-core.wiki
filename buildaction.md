@@ -13,12 +13,14 @@ Build actions are currently only supported for C# projects, and will be ignored 
 
 | Action      | Description                                                           |
 |-------------|-----------------------------------------------------------------------|
+| Application | Mark the file as the application definition XAML for WPF.             |
 | Compile     | Treat the file as source code; compile and link it.                   |
 | Component   | Treat the source file as [a component][1], usually a visual control.  |
 | Copy        | Copy the file to the target directory.                                |
 | Embed       | Embed the file into the target binary as a resource.                  |
 | Form        | Treat the source file as visual (Windows) form.                       |
 | None        | Do nothing with this file.                                            |
+| Resource    | Copy/embed the file with the project resources.                       |
 | UserControl | Treat the source file as [visual user control][2].                    |
 
 The descriptive actions such as **Component**, **Form*, and **UserControl** are only recognized by Visual Studio, and may be considered optional as Visual Studio will automatically deduce the types when it first examines the project. You only need to specify these actions to avoid unnecessary modifications to the project files on save.
