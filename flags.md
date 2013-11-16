@@ -33,13 +33,14 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 | NoPCH             | Disable precompiled header support. If not specified, the toolset default behavior will be used. |
 | NoRTTI            | Disable C++ runtime type information.                               |
 | NoRuntimeChecks   | Disable Visual Studio's [default stack frame and uninitialized variable checks][2]  on debug builds. |
+| OmitDefaultLibrary | Omit the specification of a runtime library in object files.       |
 | SEH               | Enable [structured exception handling][3].                          |
 | StaticRuntime     | Perform a static link against the standard runtime libraries.       |
 | Symbols           | Generate debugging information.                                     |
 | Unicode           | Enable Unicode strings. If not specified, the default toolset behavior is used. |
 | Unsafe            | Enable the use of unsafe code in .NET applications.                 |
 | WinMain | Use **WinMain()** as entry point for Windows applications, rather than the default **main()**. |
-| OmitDefaultLibrary | Omit the specification of a runtime library in object files.       |
+| WPF               | Mark the project as using Windows Presentation Framework, rather than WinForms. |
 
 ### Applies To ###
 
