@@ -17,6 +17,8 @@ The available sources for keywords. Keywords are not case-sensitive.
 
 * **Action names** such as **vs2010** or **gmake**. See the [Quick Start](http://industriousone.com/premake/quick-start) for a complete list.
 
+* **Command line options**.
+
 * **System names** such as **windows**, **macosx**, or **xbox360**.
 
 * **Architectures** such as **x32** or **x64**.
@@ -65,6 +67,19 @@ configuration { "Debug", "SharedLib or StaticLib" }
 -- ...or...
 configuration { "Debug", "*Lib" }
   targetsuffix "_d"
+```
+
+Apply settings based on the presence of a [custom command line option](Command_Line_Options).
+
+```
+#!lua
+-- Using an option like --localized
+configuration { "localized" }
+   files { "src/localizations/**" }
+
+-- Using an option like --renderer=opengl
+configuration { "renderer=opengl" }
+   files { "src/opengl/**.cpp" }
 ```
 
 Although support is currently quite limited, you may also apply settings to a particular file or set of files. This example sets the build action for all PNG image files.
