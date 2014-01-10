@@ -2,11 +2,11 @@ Here is the quick five minute version to get things started. I (or we) will refi
 
 Update: I [started writing up more information about the new approach](Modules), which I now calling "Modules". I will work on cleaning up and consolidating the information as I go, using that page for the user facing "how do I use a module" and this page for "how to I create a module".
 
-Currently, Premake extensions don't exist, really. I'm trying to change that. I would like to get to the point where major new features can be developed as extensions and shared with the community easily, without the need to involve the core developers and modify core code. Mature or popular extensions can then be integrated into the core distribution easily, as everything will be well-tested and self-contained.
+Currently, Premake modules don't exist, really. I'm trying to change that. I would like to get to the point where major new features can be developed as modules and shared with the community easily, without the need to involve the core developers and modify core code. Mature or popular modules can then be integrated into the core distribution easily, as everything will be well-tested and self-contained.
 
-## Introducing Extensions ##
+## Introducing Modules ##
 
-Extensions are simply Lua scripts. You enable them for your project by including them at the top of your script. For instance, you could use Andrew Gough's excellent D language extension (which doesn't exist yet) by simply adding this line to the top of your script:
+Modules are simply Lua scripts. You enable them for your project by including them at the top of your script. For instance, you could use Andrew Gough's excellent D language extension (which doesn't exist yet) by simply adding this line to the top of your script:
 
 ```
 #!lua
@@ -15,13 +15,13 @@ include 'd'
 
 But that raises questions like: were do I get the d.lua file(s)? Where do I put them? How does Premake find them? [Some work](/premake/premake-dev/pull-request/49/add-standard-package-paths-to-allow-for/diff) has been done on searching a set of well-known system paths for includes; can someone dig up that code and document its behavior here?
 
-## Writing Extensions ##
+## Writing Modules ##
 
 Create a new Lua file for your extension.
 
-If your extension depends on other extensions, include those at the top of the file.
+If your module depends on other modules, include those at the top of the file.
 
-If you plan to expose functions for other extensions to use, create a namespace for them.
+If you plan to expose functions for other modules to use, create a namespace for them.
 
 ```
 #!lua
@@ -29,8 +29,8 @@ If you plan to expose functions for other extensions to use, create a namespace 
 include 'monodevelop'
 
 -- define a namespace
-premake.extensions.d = {}
-local d = premake.extensions.d
+premake.modules.d = {}
+local d = premake.modules.d
 
 -- define a function for other extensions to use
 function d.doSomethingCool()
