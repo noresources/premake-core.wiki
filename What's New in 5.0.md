@@ -37,6 +37,7 @@
 * [icon](icon) (new)
 * [kind](kind) (Makefile, None)
 * [links](links)
+* [locale](locale) (new)
 * [namespace](namespace) (new)
 * [nativewchar](nativewchar) (new)
 * [optimize](optimize) (new)
