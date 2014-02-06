@@ -20,6 +20,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [icon](icon)
 * [kind](kind)
 * [links](links)
+* [locale](locale)
 * [namespace](namespace)
 * [nativewchar](nativewchar)
 * [objdir](objdir)
