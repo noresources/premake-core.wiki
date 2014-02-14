@@ -14,7 +14,9 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 | Flag              | Description                                                         |
 |-------------------|---------------------------------------------------------------------|
 | ExcludeFromBuild  | Exclude a source code file from the build, for the current configuration. |
-| FatalWarnings     | Treat warnings as errors.                                           |
+| FatalCompileWarnings | Treat compiler warnings as errors.                               |
+| FatalLinkWarnings | Treat linker warnings as errors.                                    |
+| FatalWarnings     | Treat all warnings as errors; equivalent to FatalCompileWarnings, FatalLinkWarnings |
 | LinkTimeOptimization | Enable link-time (i.e. whole program) optimizations.             |
 | Managed           | Enable Managed C++ (.NET) features.                                 |
 | MFC               | Enable support for Microsoft Foundation Classes.                    |
