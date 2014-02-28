@@ -27,6 +27,8 @@ The available sources for keywords. Keywords are not case-sensitive.
 
 * **Target kinds** like **ConsoleApp** or **SharedLib**.
 
+* **Languages** like **C++** or **C#**.
+
 * **File names** can be used to apply settings to a specific set of source code files; this feature is currently very limited.
 
 In addition to the terms listed above, you may use the **\*** and **\*\*** wildcards to match more than one term or file. You may also use the modifiers **not** and **or** to build more complex conditions. See the examples below for more information.
