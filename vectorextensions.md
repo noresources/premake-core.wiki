@@ -14,6 +14,7 @@ If no value is set for a configuration, the toolset's default vector extension s
 | Value       | Description                                            |
 |-------------|--------------------------------------------------------|
 | Default     | Use the toolset's default vector extension settings.   |
+| AVX         | Use Advanced Vector Extensions.                        |
 | SSE         | Use the basic SSE instruction set.                     |
 | SSE2        | Use the SSE2 instruction set.                          |
 
