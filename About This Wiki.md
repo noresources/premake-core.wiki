@@ -9,7 +9,7 @@ The wiki itself is actually a hg repository, which means you can clone it, edit 
 Go ahead and try:
 
 ```
-$ hg clone http://bitbucket.org/premake/premake-stable/wiki/
+$ hg clone http://bitbucket.org/premake/premake-dev/wiki/
 ```
 
 Wiki pages are normal files, with the .wiki extension. You can edit them locally, as well as creating new ones.
