@@ -4,11 +4,11 @@ Custom build commands provide the ability to compile or process new types of fil
 
 ## Example Usage ##
 
-Here is an example configuration to compile all Lua files in a project to C:
- 
+Compile all Lua files in a project to C:
+
 ```
 #!lua
-configuration '**.lua'
+filter 'files:**.lua'
    -- A message to display while this build step is running (optional)
    buildmessage 'Compiling %{file.relpath}'
 
@@ -37,8 +37,8 @@ Custom build commands currently have a few shortcomings. Help fixing these issue
   made project relative. Custom tokens, or paths hardcoded inline with the
   commands, must be specified relative to the generated project location.
 
-* Commands that output C/C++ source files are not fed into the build 
-  process yet (but commands that output object files are fed to the 
+* Commands that output C/C++ source files are not fed into the build
+  process yet (but commands that output object files are fed to the
   linker).
 
 * The generated makefile rule only takes the first output into account

@@ -24,10 +24,10 @@ solution "MyApplication"
             "src/**.ui",
             "src/**.qrc"
         }
-        configuration "Debug"
+        filter "Debug"
             flags { "Symbols" }
 
-        configuration "Release"
+        filter "Release"
             flags { "Optimize" }
 }}}
 

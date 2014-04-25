@@ -21,10 +21,10 @@ Premake 5.0 or later.
 ## Examples ##
 
 Use [per-file custom build commands](Custom_Build_Commands) to compile all Lua files in a project to C:
- 
+
 ```
 #!lua
-configuration '**.lua'
+filter 'files:**.lua'
    -- A message to display while this build step is running (optional)
    buildmessage 'Compiling %{file.relpath}'
 
@@ -49,7 +49,7 @@ solution "MySolution"
 project "MyProject"
    kind "Makefile"
 
-   buildcommands { 
+   buildcommands {
       "make %{cfg.buildcfg}"
    }
 

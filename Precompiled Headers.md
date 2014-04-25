@@ -58,11 +58,11 @@ Premake does its best to make all of this just work transparently across all of 
 
 If, for whatever reason, you can't follow the Visual Studio convention on your other platforms, you can always nest the header description in the appropriate configuration blocks.
 
-    configuration "vs*"  -- for Visual Studio actions
+    filter "action:vs*"  -- for Visual Studio actions
         pchheader "stdafx.h"
         pchsource "stdafx.cpp"
 
-    configuration "not vs*"  -- for everything else
+    filter "action:not vs*"  -- for everything else
         pchheader "includes/std.afx.h"
 
 For reference, here is the [Clang Compiler User's Manual section on precompiled headers](http://clang.llvm.org/docs/UsersManual.html#usersmanual-precompiled-headers).

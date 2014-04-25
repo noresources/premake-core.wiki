@@ -58,10 +58,10 @@ A common configuration: enable debugging symbols in the Debug configuration, and
 
 ```
 #!lua
-configuration "Debug"
+filter "Debug"
    flags { "Symbols" }
 
-configuration "Release"
+filter "Release"
    flags { "Optimize" }
 ```
 

@@ -13,6 +13,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [external](external)
 * [filename](filename)
 * [files](files)
+* [filter](filter)
 * [flags](flags)
 * [floatingpoint](floatingpoint)
 * [forceincludes](forceincludes)

@@ -16,7 +16,7 @@ kind ("kind")
   * **SharedLib**: A shared library or DLL.
   * **StaticLib**: A static library.
   * **Makefile**: A special configuration type which calls out to one or more external
-    commands. The actual type of binary created is unspecified. See 
+    commands. The actual type of binary created is unspecified. See
     [Makefile Projects](Makefile_Projects) for more information.
   * **None**: A configuration which is not included in the build. Useful for projects
     containing only web pages, header files, or support documentation.
@@ -32,7 +32,7 @@ The **Makefile** and **None** kinds are only available in Premake 5.0 and later,
 ## Examples ##
 
 Set the project to build a command-line executable.
- 
+
 ```
 #!lua
 kind "ConsoleApp"
@@ -54,10 +54,10 @@ solution "MySolution"
 
 project "MyProject"
 
-   configuration "*Lib"
+   filter "*Lib"
       kind "StaticLib"
 
-   configuration "*DLL"
+   filter "*DLL"
       kind "SharedLib"
 ```
 

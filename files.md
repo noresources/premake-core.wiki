@@ -4,13 +4,11 @@ Some work has been done to make proper per-file configurations possible. It is n
 
 ```
 #!lua
-configuration "**.x"
+filter "files:**.x"
   -- configuration for .x files
 ```
 
-These improvements are available in all of the "next-gen" actions, and just waiting on support for specific configuration values to be written into the exporters.
-
-One caveat: in order to apply configuration values you must use a *positive* filter match.
+When using the old-style [configuration()](configuration) filter, you must use a *positive* filter match.
 
 ```
 #!lua

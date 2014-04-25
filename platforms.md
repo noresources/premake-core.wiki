@@ -29,19 +29,19 @@ solution "MySolution"
   configurations { "Debug", "Release" }
   platforms { "Static32", "Shared32", "Static64", "Shared64" }
 
-  configuration "Static32"
+  filter "platforms:Static32"
     kind "StaticLib"
     architecture "x32"
 
-  configuration "Static64"
+  filter "platforms:Static64"
     kind "StaticLib"
     architecture "x64"
 
-  configuration "Shared32"
+  filter "platforms:Shared32"
     kind "SharedLib"
     architecture "x32"
 
-  configuration "Shared64"
+  filter "platforms:Shared64"
     kind "SharedLib"
     architecture "x64"
 ```

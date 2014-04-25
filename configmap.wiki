@@ -48,13 +48,13 @@ solution "MySolution"
    configurations { "Debug", "Release" }
    platforms { "Windows", "Mac" }
 
-   configuration { "Embedded" }
+   filter { "platforms:Embedded" }
       configmap {
          ["Windows"] = "Embedded",
          ["Mac"] = "Embedded"
       }
 
--- this project gets the configuration map, because it defines an "Embedded" platform      
+-- this project gets the configuration map, because it defines an "Embedded" platform
 project "MyEmbeddedProject"
    platforms { "Embedded" }
 

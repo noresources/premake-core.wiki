@@ -5,7 +5,7 @@ The **configuration** function limits the subsequent build settings to a particu
 configuration { "keywords" }
 ```
 
-The **configuration** function acts as a filter. Any settings that appear after this function in the script will be applied only to those contexts that match all of the listed keywords. See below for some usage examples.
+**This function will soon be deprecated and its use is discouraged.** Use the new [filter()](filter) function instead; you will get more granular matching and much better performance.
 
 ### Parameters ###
 
@@ -23,7 +23,7 @@ The available sources for keywords. Keywords are not case-sensitive.
 
 * **Architectures** such as **x32** or **x64**.
 
-* ** Toolsets** such as **gcc**.
+* **Toolsets** such as **gcc**.
 
 * **Target kinds** like **ConsoleApp** or **SharedLib**.
 

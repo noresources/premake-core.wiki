@@ -16,38 +16,38 @@ platforms { "Win32", "Win64", "Xbox360" }
 
 Once set, your listed platforms will appear in the Platforms list of your IDE. So you can choose a "Debug Win32" build, or a "Release Xbox360" build, or any combination of the two lists.
 
-Just like the build configurations, the platform names have no meaning on their own. You provide meaning by applying settings using the [configuration](configuration) function.
+Just like the build configurations, the platform names have no meaning on their own. You provide meaning by applying settings using the [filter](filter) function.
 
 ```
 #!lua
 configurations { "Debug", "Release" }
 platforms { "Win32", "Win64", "Xbox360" }
 
-configuration { "Win32" }
+filter { "platforms:Win32" }
     system "Windows"
     architecture "x32"
 
-configuration { "Win64" }
+filter { "platforms:Win64" }
     system "Windows"
     architecture "x64"
 
-configuration { "Xbox360" }
+filter { "platforms:Xbox360" }
     system "Xbox360"
 ```
 
 Unlike build configurations, platforms are completely optional. If you don't need them, just don't call the platforms function at all and the toolset's default behavior will be used.
 
-Platforms are just another form of build configuration. You can use all of the same settings, and the same scoping rules apply. You can use the [system()](system) and [architecture()](architecture) settings without platforms, and you can use otherwise non-platform settings in a platform configuration. If you've ever done build configurations like "Debug Static", "Debug DLL", "Release Static", and "Release DLL", platforms can really simplify things. 
+Platforms are just another form of build configuration. You can use all of the same settings, and the same scoping rules apply. You can use the [system()](system) and [architecture()](architecture) settings without platforms, and you can use otherwise non-platform settings in a platform configuration. If you've ever done build configurations like "Debug Static", "Debug DLL", "Release Static", and "Release DLL", platforms can really simplify things.
 
 ```
 #!lua
 configurations { "Debug", "Release" }
 platforms { "Static", "DLL" }
 
-configuration { "Static" }
+filter { "platforms:Static" }
     kind "StaticLib"
 
-configuration { "DLL" }
+filter { "platforms:DLL" }
     kind "SharedLib"
     defines { "DLL_EXPORTS" }
 ```
