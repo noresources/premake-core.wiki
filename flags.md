@@ -19,6 +19,7 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 | FatalWarnings     | Treat all warnings as errors; equivalent to FatalCompileWarnings, FatalLinkWarnings |
 | LinkTimeOptimization | Enable link-time (i.e. whole program) optimizations.             |
 | Managed           | Enable Managed C++ (.NET) features.                                 |
+| Maps              | Enable Generate Map File for Visual Studio                          |
 | MFC               | Enable support for Microsoft Foundation Classes.                    |
 | MultiProcessorCompile | Enable Visual Studio to use multiple compiler processes when building. |
 | No64BitChecks     | Disable 64-bit portability warnings.                                |
