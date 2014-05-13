@@ -57,6 +57,8 @@
 
 ## New or Modified Lua library calls ##
 
+* [debug.prompt](debug.prompt) (new)
+
 * [os.uuid](os.uuid) (can now generated deterministic name-based UUIDs)
 
 * [path.getabsolute](path.getabsolute) (new "relative to" argument)
