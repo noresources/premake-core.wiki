@@ -3,6 +3,10 @@
 * The executable is now named **premake5**
 * The default project script is now **premake5.lua**; premake4.lua remains as a fallback.
 
+## Flags and Actions ##
+
+* --interactive (open an interactive command prompt)
+
 ## Major Features ##
 
 * [Makefile Projects](Makefile_Projects)
