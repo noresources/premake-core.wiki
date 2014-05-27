@@ -64,6 +64,7 @@
 * [debug.prompt](debug.prompt) (new)
 
 * [os.chmod](os.chmod) (new)
+* [os.realpath](os.realpath) (new)
 * [os.uuid](os.uuid) (can now generated deterministic name-based UUIDs)
 
 * [path.getabsolute](path.getabsolute) (new "relative to" argument)
