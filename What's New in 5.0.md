@@ -26,6 +26,7 @@
 * [buildmessage](buildmessage) (new)
 * [buildoutputs](buildoutputs) (new)
 * [cleancommands](cleancommands) (new)
+* [cleanExtensions](cleanExtensions) (new)
 * [configmap](configmap) (new)
 * [configuration](configuration) (retired)
 * [configurations](configurations) (modified)
