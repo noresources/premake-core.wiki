@@ -47,6 +47,7 @@
 * [locale](locale) (new)
 * [namespace](namespace) (new)
 * [nativewchar](nativewchar) (new)
+* [objdir](objdir) (modified)
 * [optimize](optimize) (new)
 * [platforms](platforms) (modified)
 * [postbuildmessage](postbuildmessage) (new)
