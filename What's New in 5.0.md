@@ -19,6 +19,10 @@
 * [System Scripts](System_Scripts)
 * [Tokens](Tokens)
 
+## New or Modified Globals ##
+
+* [_MAIN_SCRIPT](_MAIN_SCRIPT)
+
 ## New or Modified API calls ##
 
 * [buildaction](buildaction) (new values)
