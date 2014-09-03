@@ -22,6 +22,8 @@
 ## New or Modified Globals ##
 
 * [_MAIN_SCRIPT](_MAIN_SCRIPT)
+* [_MAIN_SCRIPT_DIR](_MAIN_SCRIPT_DIR)
+* [_PREMAKE_DIR](_PREMAKE_DIR)
 
 ## New or Modified API calls ##
 
