@@ -37,9 +37,15 @@ Having a public-facing continuous integration environment will be important as w
 
 Everyone who said "we need more releases" please step forward.
 
+## Improve Makefiles ##
+
+A lot of new features have been added to Premake 5.0. The Visual Studio support for these features is quite good, but not everything has found its way into the Makefiles yet. Volunteers would be much appreciated to help find and fix those gaps.
+
 ## Develop Modules ##
 
-This is the biggest remaining task on the 5.0 roadmap: we need exercise the module system, work out any issues, and finish the cleanup of the internal APIs. I have a module in the works but it may be some months yet before I'm allowed to share it. I've approached a few other people about working with me but no one has the time. I need volunteers who *do* have time to either take the [existing code](https://bitbucket.org/premakeext) that's [already out there](https://bitbucket.org/neo2buha/premake-dev-xcode), or spin up something of their own, and work with me on finding the gaps, finishing this stuff up, and getting it documented for other people to use.
+This is the biggest remaining task on the 5.0 roadmap: we need to exercise the module system, work out any issues, and finish the cleanup of the internal APIs. I have a module in the works but it may be some months yet before I'm allowed to share it. I've approached a few other people about working with me but no one has the time. I need volunteers who *do* have time to either take [the existing code](https://bitbucket.org/premakeext) that's [already out there](https://bitbucket.org/neo2buha/premake-dev-xcode), or spin up something of their own, and work with me on finding the gaps, finishing this stuff up, and getting it documented for other people to use.
+
+In particular, we will need to get [the Xcode module](https://bitbucket.org/neo2buha/premake-dev-xcode) up and running before a 5.0 release.
 
 ## In Summary ##
 
@@ -52,4 +58,4 @@ This is the biggest remaining task on the 5.0 roadmap: we need exercise the modu
 * Build modules
 * [Donate time](/contact)
 
-Thanks everyone, in advance, for your help! Please [comment, question, compliment and criticize over on the Premake forums](http://industriousone.com/forums/premake).
+Thanks everyone, in advance, for your help! Please [comment, question, compliment and criticize over on the Premake forums](http://industriousone.com/forums/premake)!
