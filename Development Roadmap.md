@@ -12,7 +12,7 @@ The biggest need is volunteers to help maintain the 4.x branch going forward. We
 
 * Rename premake-stable as premake-4.x
 * Spin up an issue tracker for 4.x bug reports
-* Migrate the [4.x documentation from Industrious One](http://industriousone.com/what-premake) to the [BitBucket wiki](https://bitbucket.org/premake/premake-stable/wiki/Home)
+* Migrate the [4.x documentation from Industrious One](http://industriousone.com/what-premake) to the [BitBucket wiki](https://bitbucket.org/premake/premake-stable/wiki/Home)* — in progress, h/t [mba105](https://bitbucket.org/mba105)*
 * Find contributors to help maintain the 4.x branch
 * Fix bugs on the 4.x branch
 
@@ -20,16 +20,18 @@ The biggest need is volunteers to help maintain the 4.x branch going forward. We
 
 This should be done before the release so there is a canonical place to point people for documentation and support. The documentation and discussions should be hosted somewhere the community can contribute.
 
-* Evaluate [Confluence](https://www.atlassian.com/software/confluence) and request an [open source project license](https://www.atlassian.com/software/views/open-source-license-request) (can we get [Confluence Questions](https://www.atlassian.com/software/confluence/questions) too?)
-* Move discussions to Confluence or Google Groups (developers) and Stack Overflow (questions)
-* Move documentation to Confluence or [BitBucket wiki](https://bitbucket.org/premake/premake-dev/wiki/Home)
-* Evaluate [JIRA](https://www.atlassian.com/software/jira/) for better issue tracking
+* ~~Evaluate [Confluence](https://www.atlassian.com/software/confluence)~~
+* ~~Evaluate [JIRA](https://www.atlassian.com/software/jira/) for better issue tracking~~
+* Move discussions to ~~Confluence or~~ Google Groups (developers) and Stack Overflow (questions)
+* Move documentation to ~~Confluence or~~ [BitBucket wiki](https://bitbucket.org/premake/premake-dev/wiki/Home)
+
+**Update:** I spent a weekend with Confluence. It is excellent, but I don't think it would really add enough benefit to this project to justify the extra moving parts. Deciding to keep it all here on BitBucket, which is working well so far. Same with JIRA. That just leaves discussions to figure out.
 
 ## Automate Releases and Testing ##
 
 Having a public-facing continuous integration environment will be important as we move toward modules and a more open development approach. I would also like to considering moving to a fixed release cycle, every [n] weeks for an n between 8 and 12 (I'm leaning toward 12). I can do it manually, but it would be better/easier if it were automated.
 
-[Bamboo](https://www.atlassian.com/software/bamboo) from Atlasssian can do all of this, and works great with Confluence, JIRA, and BitBucket (all also from Atlasssian).
+[Bamboo](https://www.atlassian.com/software/bamboo) from Atlasssian can do all of this, works with BitBucket (also from Atlasssian), and has an [open source project license](https://www.atlassian.com/software/views/open-source-license-request)
 
 * [Request an open source project license](https://www.atlassian.com/software/views/open-source-license-request) for [Bamboo](https://www.atlassian.com/software/bamboo)
 * Set up automated CI (see [this forum thread](http://industriousone.com/topic/public-facing-ci-system)).
@@ -43,16 +45,18 @@ A lot of new features have been added to Premake 5.0. The Visual Studio support 
 
 ## Develop Modules ##
 
-This is the biggest remaining task on the 5.0 roadmap: we need to exercise the module system, work out any issues, and finish the cleanup of the internal APIs. I have a module in the works but it may be some months yet before I'm allowed to share it. I've approached a few other people about working with me but no one has the time. I need volunteers who *do* have time to either take [the existing code](https://bitbucket.org/premakeext) that's [already out there](https://bitbucket.org/neo2buha/premake-dev-xcode), or spin up something of their own, and work with me on finding the gaps, finishing this stuff up, and getting it documented for other people to use.
+This is the biggest remaining task on the 5.0 roadmap: we need to exercise the module system, work out any issues, and finish the cleanup of the internal APIs. I have a module in the works but it may be some months yet before I'm allowed to share it. I've approached a few other people about working with me but no one has the time. I need volunteers who *do* have time to either take [the existing code](https://bitbucket.org/premakeext) that's [already out there](https://bitbucket.org/premake/premake-xcode), or spin up something of their own, and work with me on finding the gaps, finishing this stuff up, and getting it documented for other people to use.
 
-In particular, we will need to get [the Xcode module](https://bitbucket.org/neo2buha/premake-dev-xcode) up and running before a 5.0 release.
+In particular, we will need to get [the Xcode module](https://bitbucket.org/premake/premake-xcode) up and running before a 5.0 release.
+
+**Update:** The Xcode module has been moved to into the Premake team space and I'm starting on the integration work. Still looking for volunteers to help move this and the other modules ahead.
 
 ## In Summary ##
 
 * Rename premake-stable as premake-4.x and spin up an issue tracker
 * Find volunteers to help maintain 4.x
-* Move Premake discussions to Confluence or Google Groups
-* Move Premake documentation to Confluence or BitBucket
+* Move Premake discussions to ~~Confluence or~~ Google Groups
+* Move Premake documentation to ~~Confluence or~~ BitBucket
 * Set up Bamboo CI
 * Automate fixed cycle releases
 * Build modules
