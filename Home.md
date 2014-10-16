@@ -4,8 +4,9 @@ Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide
 
 ## Getting Started ##
 
-* [Using Premake](Using_Premake)
 * [What's New in 5.0](What's_New_in_5.0)
+* [Using Premake](Using_Premake)
+* [Building Premake](Building_Premake)
 
 ## Learning Premake ##
 
