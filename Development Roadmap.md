@@ -10,9 +10,9 @@ The [premake-stable](https://bitbucket.org/premake/premake-stable) repository is
 
 The biggest need is volunteers to help maintain the 4.x branch going forward. We can talk about where it goes from here—I had been thinking just bug fixes and support for the next version(s) of Visual Studio and Xcode—but maintainers would get a say about it. Ideally people working at a company with an existing investment in supporting 4.x projects (I know you're out there). Company logo on the website. Showers of praise.
 
-* Rename premake-stable as premake-4.x
+* ~~Rename premake-stable as premake-4.x~~
 * Spin up an issue tracker for 4.x bug reports
-* Migrate the [4.x documentation from Industrious One](http://industriousone.com/what-premake) to the [BitBucket wiki](https://bitbucket.org/premake/premake-stable/wiki/Home)* — in progress, h/t [mba105](https://bitbucket.org/mba105)*
+* ~~Migrate the [4.x documentation from Industrious One](http://industriousone.com/what-premake) to the [BitBucket wiki](https://bitbucket.org/premake/premake-stable/wiki/Home)~~ *(done, h/t [mba105](https://bitbucket.org/mba105); will retire old docs in upcoming website upgrade)*
 * Find contributors to help maintain the 4.x branch
 * Fix bugs on the 4.x branch
 
@@ -42,6 +42,8 @@ Everyone who said "we need more releases" please step forward.
 ## Improve Makefiles ##
 
 A lot of new features have been added to Premake 5.0. The Visual Studio support for these features is quite good, but not everything has found its way into the Makefiles yet. Volunteers would be much appreciated to help find and fix those gaps.
+
+(As a start, it would great to have a matrix on the wiki that lists the new 5.0 features from the What's New page, and shows which actions support which features.)
 
 ## Develop Modules ##
 
