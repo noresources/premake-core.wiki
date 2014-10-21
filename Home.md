@@ -29,6 +29,7 @@ Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide
 * [Help Wanted](Help_Wanted!)
 * [Contribution Guidelines](Contribution_Guidelines)
 * [Development Roadmap](Development_Roadmap)
+* [Modules](Modules)
 
 ## More Information ##
 
