@@ -1,0 +1,4 @@
+Here is a list of modules' repositories. If you're a module developper and would like your module to be known, feel free to add a link in the following list. Please don't forget a small description next to your link.
+
+* [premakeext](https://bitbucket.org/premakeext) : A collection of modules, among which modules that add support for D language, Android platform, Netbeans, Monodevelop, etc.
+* [dcourtois/premake-addons](https://bitbucket.org/dcourtois/premake-addons) : An addon which adds support for Qt to generators (Visual Studio, gmake, etc.) and another one that adds support for single compilation unit.
