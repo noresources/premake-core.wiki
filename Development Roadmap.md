@@ -57,8 +57,8 @@ In particular, we will need to get [the Xcode module](https://bitbucket.org/prem
 
 * Rename premake-stable as premake-4.x and spin up an issue tracker
 * Find volunteers to help maintain 4.x
-* Move Premake discussions to ~~Confluence or~~ Google Groups
-* Move Premake documentation to ~~Confluence or~~ BitBucket
+* ~~Move Premake discussions to Google Groups~~
+* Move Premake documentation to BitBucket
 * Set up Bamboo CI
 * Automate fixed cycle releases
 * Build modules
