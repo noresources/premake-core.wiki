@@ -22,10 +22,10 @@ This should be done before the release so there is a canonical place to point pe
 
 * ~~Evaluate [Confluence](https://www.atlassian.com/software/confluence)~~
 * ~~Evaluate [JIRA](https://www.atlassian.com/software/jira/) for better issue tracking~~
-* Move discussions to ~~Confluence or~~ Google Groups (developers) and Stack Overflow (questions)
-* Move documentation to ~~Confluence or~~ [BitBucket wiki](https://bitbucket.org/premake/premake-dev/wiki/Home)
+* ~~Move discussions Google Groups (developers) and Stack Overflow (questions)~~
+* Move documentation to [BitBucket wiki](https://bitbucket.org/premake/premake-dev/wiki/Home)
 
-**Update:** I spent a weekend with Confluence. It is excellent, but I don't think it would really add enough benefit to this project to justify the extra moving parts. Deciding to keep it all here on BitBucket, which is working well so far. Same with JIRA. That just leaves discussions to figure out.
+**Update:** I spent a weekend with Confluence. It is excellent, but I don't think it would really add enough benefit to this project to justify the extra moving parts. Deciding to keep it all here on BitBucket, which is working well so far. Same with JIRA.
 
 ## Automate Releases and Testing ##
 
