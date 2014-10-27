@@ -9,6 +9,7 @@
 
 ## Major Features ##
 
+* [Custom Rules](Custom_Rules) (still experimental)
 * [Makefile Projects](Makefile_Projects)
 * [Modules](Modules)
 * [Per-Configuration File Lists](files)
@@ -38,6 +39,8 @@
 * [configurations](configurations) (modified)
 * [copylocal](copylocal) (new)
 * [dependson](dependson) (new)
+* [external](external) (new)
+* [externalRule](externalRule) (new)
 * [filename](filename) (new)
 * [filter](filter) (new)
 * [flags](flags) (new values)
@@ -60,7 +63,10 @@
 * [prebuildmessage](prebuildmessage) (new)
 * [prelinkmessage](prelinkmessage) (new)
 * [project](project) (modified)
+* [propertyDefinition](propertyDefinition) (new)
 * [rebuildcommands](rebuildcommands) (new)
+* [rule](rule) (new)
+* [rules](rules) (new)
 * [solution](solution) (modified)
 * [startproject](startproject) (new)
 * [toolset](toolset) (new)

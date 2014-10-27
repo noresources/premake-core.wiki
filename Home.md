@@ -17,6 +17,7 @@ Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide
 * [Custom Build Commands](Custom_Build_Commands)
 * [Makefile Projects](Makefile_Projects)
 * [System Scripts](System_Scripts)
+* [Custom Rules](Custom_Rules)
 
 ## API Reference ##
 
