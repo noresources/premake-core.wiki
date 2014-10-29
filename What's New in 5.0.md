@@ -51,6 +51,7 @@
 * [flags](flags) (ExcludeFromBuild, LinkTimeOptimization, MultiProcessorCompile, NoBufferSecurityChecks, NoCopyLocal, NoImplicitLink, NoRuntimeChecks)
 * [group](group) (new)
 * [icon](icon) (new)
+* [includeExternal](includeExternal) (new)
 * [kind](kind) (Makefile, None)
 * [links](links)
 * [locale](locale) (new)

@@ -26,6 +26,8 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [forceusings](forceusings)
 * [group](group)
 * [icon](icon)
+* [include](include)
+* [includeExternal](includeExternal)
 * [kind](kind)
 * [links](links)
 * [locale](locale)
