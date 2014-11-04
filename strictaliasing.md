@@ -1,0 +1,34 @@
+The **strictaliasing** function sets the level of allowed pointer aliasing.
+
+```
+#!lua
+strictaliasing "value"
+```
+
+If no value is set for a configuration, the toolsets settings will be used.
+
+### Parameters ###
+
+*value* specifies the desired level of optimization:
+
+| Value       | Description                                            |
+|-------------|--------------------------------------------------------|
+| Off         | No strict aliasing tests will be performed.            |
+| Level1      |                                                        |
+| Level2      |                                                        |
+| Level3      |                                                        |
+
+### Applies To ###
+
+Solutions, projects, and project configurations.
+
+### Availability ###
+
+Premake 5.0.
+
+## Examples ##
+
+```
+#!lua
+strictaliasing "Level1"
+```

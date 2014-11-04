@@ -70,6 +70,7 @@
 * [rules](rules) (new)
 * [solution](solution) (modified)
 * [startproject](startproject) (new)
+* [strictaliasing](strictaliasing) (new)
 * [toolset](toolset) (new)
 * [vectorextensions](vectorextensions) (new)
 * [warnings](warnings) (new)

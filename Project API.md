@@ -48,6 +48,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [rules](rules)
 * [solution](solution)
 * [startproject](startproject)
+* [strictaliasing](strictaliasing)
 * [toolset](Toolset Keyword)
 * [vectorextensions](vectorextensions)
 * [warnings](warnings)
