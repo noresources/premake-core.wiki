@@ -25,7 +25,7 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 | No64BitChecks     | Disable 64-bit portability warnings.                                |
 | NoBufferSecurityCheck | Turn off stack protection checks.                               |
 | NoCopyLocal       | Prevent referenced assemblies from being copied to the target directory (C#) |
-| NoEditAndContinue | Disable support for Visual Studio's Edit-and-Continue feature.      |
+| NoEditAndContinue | Deprecated, see [editAndContinue](editAndContinue).                 |
 | NoExceptions      | Disable C++ exception support.                                      |
 | NoFramePointer    | Disable the generation of stack frame pointers.                     |
 | NoImplicitLink | Disable Visual Studio's default behavior of automatically linking dependent projects. |
@@ -59,19 +59,9 @@ A common configuration: enable debugging symbols in the Debug configuration, and
 
 ```
 #!lua
-filter "Debug"
-   flags { "Symbols" }
+-- Turn off C++ features
+flags { "NoExceptions", "NoRTTI" }
 
-filter "Release"
-   flags { "Optimize" }
-```
-
-Enable the maximum warning level, and treat warnings as errors.
-
-
-```
-#!lua
-flags { "ExtraWarnings", "FatalWarnings" }
 ```
 
 [1]: http://msdn.microsoft.com/en-us/library/kfz8ad09(VS.80).aspx

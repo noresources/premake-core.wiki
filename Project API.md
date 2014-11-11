@@ -15,6 +15,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [configmap](configmap)
 * [copylocal](copylocal)
 * [dependson](dependson)
+* [editAndContinue](editAndContinue)
 * [external](external)
 * [externalRule](externalRule)
 * [filename](filename)

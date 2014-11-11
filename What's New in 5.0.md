@@ -39,6 +39,7 @@
 * [configurations](configurations) (modified)
 * [copylocal](copylocal) (new)
 * [dependson](dependson) (new)
+* [editAndContinue](editAndContinue) (new)
 * [external](external) (new)
 * [externalRule](externalRule) (new)
 * [filename](filename) (new)
@@ -87,3 +88,7 @@
 * [path.getabsolute](path.getabsolute) (new "relative to" argument)
 
 * [string.hash](string.hash) (new)
+
+## Deprecated Values and Functions ##
+
+* [flags](flags): NoEditAndContinue
