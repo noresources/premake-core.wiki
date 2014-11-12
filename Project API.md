@@ -10,6 +10,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [buildoutputs](buildoutputs)
 * [cleancommands](cleancommands)
 * [cleanExtensions](cleanExtensions)
+* [clr](clr)
 * [configuration](configuration)
 * [configurations](configurations)
 * [configmap](configmap)

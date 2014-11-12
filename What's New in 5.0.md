@@ -34,6 +34,7 @@
 * [buildoutputs](buildoutputs) (new)
 * [cleancommands](cleancommands) (new)
 * [cleanExtensions](cleanExtensions) (new)
+* [clr](clr) (new)
 * [configmap](configmap) (new)
 * [configuration](configuration) (retired)
 * [configurations](configurations) (modified)
