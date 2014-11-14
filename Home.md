@@ -1,6 +1,6 @@
 ## Welcome ##
 
-Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide**. We're still getting things set up here; in the meantime, you can find all of the Premake documentation, downloads, and discussions on [the main site at Industrious One](http://industriousone.com/premake).
+Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide**. We're still getting things set up here; in the meantime, you can find all of the Premake documentation, downloads, and discussions on [the premake-development google groups](https://groups.google.com/forum/#!forum/premake-development).
 
 ## Getting Started ##
 
