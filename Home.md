@@ -1,38 +1,45 @@
-## Welcome ##
-
-Welcome to the Premake-dev wiki, the future home of the **Premake 5.x User Guide**. We're still getting things set up here; in the meantime, you can find all of the Premake documentation, and downloads on  [the main site at Industrious One](http://industriousone.com/premake), and discussions on [the premake-development google groups](https://groups.google.com/forum/#!forum/premake-development).
+Welcome to the **Premake 5  User Guide**! Hold tight while we finish getting things set up here—in the meantime, you can find the old documentation and downloads on the [main site at Industrious One](http://industriousone.com/premake), and discussions on [the premake-development Google group](https://groups.google.com/forum/#!forum/premake-development).
 
 ## Getting Started ##
 
-* [What's New in 5.0](What's_New_in_5.0)
+* [What Is Premake?](What_Is_Premake)
+* [Getting Premake](Getting_Premake)
 * [Using Premake](Using_Premake)
 * [Building Premake](Building_Premake)
+* [Getting Help](Getting_Help)
+* [Who Uses Premake?](Who_Uses_Premake)
+* [About This Wiki](About_This_Wiki)
 
-## Learning Premake ##
+## Writing Premake Scripts ##
 
+* [Your First Script](Your_First_Script)
+* [Solutions and Projects](Solutions_and_Projects)
+* [Adding Source Files](Adding_Source_Files)
+* [Linking](Linking)
 * [Configurations and Platforms](Configurations_and_Platforms)
-* [Removing Values](Removing_Values)
+* [Build Settings](Build_Settings)
 * [Tokens](Tokens)
-* [Precompiled Headers](Precompiled_Headers)
-* [Custom Build Commands](Custom_Build_Commands)
-* [Makefile Projects](Makefile_Projects)
-* [System Scripts](System_Scripts)
-* [Custom Rules](Custom_Rules)
+* [Command Line Arguments](Command_Line_Arguments)
+* [Using Modules](Using_Modules)
+* [More Topics…](Topics)
 
-## API Reference ##
+## Writing Premake Modules ##
+
+* [Your First Module](Your_First_Module)
+* [Adding Unit Tests](Adding_Unit_Tests)
+* [Sharing Your Module](Sharing_Your_Module)
+
+## Premake Reference ##
 
 * [Project API](Project_API)
 * [Lua Library Additions](Lua_Library_Additions)
+* [Available Modules](Available_Modules)
+* [Supported Feature Matrix](Feature_Matrix)
+* [What's New in 5.0](What's_New_in_5.0)
+* [Migrating From 4.x](Migrating From 4.x)
 
-## Extending Premake ##
+## Contributing to Premake ##
 
-* [Help Wanted](Help_Wanted!)
-* [Contribution Guidelines](Contribution_Guidelines)
+* [How You Can Help](How_To_Help)
 * [Development Roadmap](Development_Roadmap)
-* [Creating Modules](Extending_Premake)
-* [Modules Repositories](Modules_Repositories)
-
-## More Information ##
-
-* [Projects And Organizations Using Premake](Projects_And_Organizations_Using_Premake)
-* [About This Wiki](About_This_Wiki)
+* [How To Submit Changes](How_To_Submit)
