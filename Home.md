@@ -33,7 +33,7 @@ Welcome to the **Premake 5  User Guide**! Hold tight while we finish getting thi
 
 * [Project API](Project_API)
 * [Lua Library Additions](Lua_Library_Additions)
-* [Available Modules](Available_Modules)
+* [Available Modules](Modules)
 * [Supported Feature Matrix](Feature_Matrix)
 * [What's New in 5.0](What's_New_in_5.0)
 * [Migrating From 4.x](Migrating From 4.x)
@@ -42,4 +42,4 @@ Welcome to the **Premake 5  User Guide**! Hold tight while we finish getting thi
 
 * [How You Can Help](How_To_Help)
 * [Development Roadmap](Development_Roadmap)
-* [How To Submit Changes](How_To_Submit)
+* [How To Submit Changes](Contribution_Guidelines)
