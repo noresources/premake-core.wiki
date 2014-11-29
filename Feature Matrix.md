@@ -1,5 +1,13 @@
+I am filling this in as I discover missing functionality in the various exporters. So it is not (yet) a comprehensive list.
+
 | Feature                        | vcproj | vcxproj | csproj | make(C) | make(C#) | xcode |
 |--------------------------------|--------|---------|--------|---------|----------|-------|
 | Command tokens                 | Yes    | Yes     | Yes    | Yes     | No       | Yes   |
+| Configuration maps             | Yes    | Yes     | Yes    | Yes     | No       | No    |
+| Custom Rules                   | No     | Yes     | No     | No      | No       | No    |
 | Extensible (call arrays)       | Yes    | No      | No     | No      | No       | No    |
-
+| Makefile projects              | Yes    | Yes     | No     | No      | No       | No    |
+| Per-config file lists          | Yes    | Yes     | No     | No      | No       | No    |
+| Per-file configurations        | Yes    | Yes     | No     | No      | No       | No    |
+| Per-project configurations     | Yes    | Yes     | Yes    | Yes     | No       | No    |
+| New platform support           | Yes    | Yes     | Yes    | Yes     | No       | No    |
