@@ -1,4 +1,14 @@
-*(This page is a work in progress; the [official documentation is here][1]).*
+*New to Premake? You might want to start with [What is Premake?](What_Is_Premake)*
+
+
+### Getting Premake ###
+
+If you don't have Premake already, see [Getting Premake](Getting_Premake) to learn how.
+
+Premake is a small (around 200K) command line executable, delivered as a single file. Just unpack the download and place the executable on your system search path, or anywhere else convenient.
+
+
+### Using Premake to Generate Project Files ###
 
 The simplest Premake command is:
 
@@ -6,18 +16,44 @@ The simplest Premake command is:
 
 Premake defines the following list of actions out of the box; projects may also add their own custom actions.
 
-| Action     | Description                                                         |
-|------------|---------------------------------------------------------------------|
-| vs2012     | Generate Visual Studio 2012 project files                           |
-| vs2010     | Generate Visual Studio 2010 project files                           |
-| vs2008     | Generate Visual Studio 2008 project files                           |
-| vs2005     | Generate Visual Studio 2005 project files                           |
-| gmake      | Generate GNU Makefiles (including [Cygwin][2] and [MinGW][3])       |
+| Action   | Description                                       |
+|----------|---------------------------------------------------|
+| vs2013   | Generate Visual Studio 2013 project files         |
+| vs2012   | Generate Visual Studio 2012 project files         |
+| vs2010   | Generate Visual Studio 2010 project files         |
+| vs2008   | Generate Visual Studio 2008 project files         |
+| vs2005   | Generate Visual Studio 2005 project files         |
+| gmake    | Generate GNU Makefiles (including [Cygwin][1] and [MinGW][2])|
+
+(Premake4 supported some additional actions that haven't yet been ported to this new version; see the [Available Feature Matrix](Feature_Matrix) for the whole list.)
+
+To generate Visual Studio 2012 project files, use the command:
+
+    premake5 vs2012
 
 You can see a complete list of the actions and other options supported by a project with the command:
 
     premake5 --help
 
-[1]: http://industriousone.com/premake-quick-start
-[2]: http://www.cygwin.com/
-[3]: http://www.mingw.org/
+
+### Using the Generated Projects ###
+
+For toolsets like Visual Studio and Xcode, you can simply load the generated solution or workspace into you IDE and build as you normally would.
+
+If you have generated makefiles, running **make** with no options will build all targets using the default configuration, as set by the project author. To see the list of available configurations, type:
+
+    make help
+
+To build a different configuration, add the **config** argument:
+
+    make config=release
+
+To remove all generated binaries and intermediate files:
+
+    make clean                 # to clean the default target
+    make config=release clean  # to clean a different target
+
+Premake generated makefiles do not (currently) support a **make install** step. Instead, project owners are encouraged to [add an install action](Command_Line_Arguments) to their Premake scripts, which has the advantage of working with any toolset on any platform. You can check for the existence of an install action by viewing the help (run premake5 --help in the project directory).
+
+[1]: http://www.cygwin.com/
+[2]: http://www.mingw.org/
