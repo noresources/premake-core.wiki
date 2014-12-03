@@ -1,4 +1,4 @@
-**Makefile projects are a new feature coming in Premake 5.0,** and is still incomplete. Give it a try, and post your feedback to [the Premake forums](http://industriousone.com/forums/premake).
+**Makefile projects are a new feature coming in Premake 5.0,** and still incomplete. Give it a try, and post your feedback to [the Developer Forums](https://groups.google.com/forum/#!forum/premake-development).
 
 Makefile projects give you the ability to completely specify the build and clean commands for a project, and are useful when you would like to shell out to an existing Makefile or other command line process.
 
@@ -13,11 +13,11 @@ solution "MySolution"
 project "MyProject"
    kind "Makefile"
 
-   buildcommands { 
+   buildcommands {
       "make %{cfg.buildcfg}"
    }
 
-   rebuildcommands { 
+   rebuildcommands {
       "make %{cfg.buildcfg} rebuild"
    }
 
@@ -50,7 +50,8 @@ Makefile projects currently have a few shortcomings. Help fixing these issues, o
 
 ## See Also ##
 
-* [Custom Build Commands](Custom Build Commands)
+* [Custom Build Commands](Custom_Build_Commands)
+* [Custom Rules](Custom_Rules)
 * [buildcommands](buildcommands)
 * [buildoutputs](buildoutputs)
 * [cleancommands](cleancommands)

@@ -1,6 +1,10 @@
-Real quick explanation, more details to come: you can now include "tokens" in almost all project settings (TODO: list any exceptions). Tokens are expressions wrapped in a %{} sequence.
+Tokens provide the ability to substitute computed values into a configuration setting. Using tokens, you can specify a single value that automatically adjusts itself to different platforms and configurations.
 
-Tokens have access to one or more context objects, depending on their scope within the project: sln, prj, cfg, and file. You can access all of the fields of these context objects within the token.
+Tokens come in two varieties: *value tokens*, and *command tokens*.
+
+## Value Tokens ##
+
+Value tokens are expressions wrapped in a %{} sequence. Tokens have access to one or more context objects, depending on their scope within the project: sln, prj, cfg, and file. You can access all of the fields of these context objects within the token.
 
 ```
 #!lua
@@ -55,3 +59,41 @@ target.prefix
 target.relpath
 target.suffix
 ```
+
+## Command Tokens ##
+
+Command tokens represent a system level command in a platform-neutral way.
+
+```
+#!lua
+postbuildcommands {
+	"{COPY} file1.txt file2.txt"
+}
+```
+
+
+You can use command tokens anywhere you specify a command line, including:
+
+* [buildcommands](buildcommands)
+* [cleancommands](buildcommands)
+* [os.execute](os.execute)
+* [os.executef](os.executef)
+* [postbuildcommands](postbuildcommands)
+* [prebuildcommands](prebuildcommands)
+* [prelinkcommands](prelinkcommands)
+* [rebuildcommands](rebuildcommands)
+
+Command tokens are replaced with an appropriate command for the target platform. For Windows, path separators in the commmand arguments are converted to backslashes.
+
+The available tokens, and their replacements:
+
+| Token    | DOS                                         | Posix           |
+|----------|---------------------------------------------|-----------------|
+| {CHDIR}  | chdir {args}                                | cd {args}       |
+| {COPY}   | xcopy /Q /E /Y /I {args}                    | cp -rf {args}   |
+| {DELETE} | del {args}                                  | rm -rf {args}   |
+| {ECHO}   | echo {args}                                 | echo {args}     |
+| {MKDIR}  | mkdir {args}                                | mkdir -p {args} |
+| {MOVE}   | move /Y {args}                              | mv -f {args}    |
+| {RMDIR}  | rmdir /S /Q {args}                          | rm -rf {args}   |
+| {TOUCH}  | type nul >> {arg} && copy /b {arg}+,, {arg} | touch {args}    |

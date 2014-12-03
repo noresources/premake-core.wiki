@@ -10,8 +10,8 @@ To define a build rule, use the [rule](rule) and [fileExtension](fileExtension) 
 
 ```
 #!lua
-rule “luac”
-  fileExtension “.lua”
+rule "luac"
+  fileExtension ".lua"
 
   -- (TODO: add command lines and outputs)
 ```
@@ -20,8 +20,8 @@ To use this rule in a project:
 
 ```
 #!lua
-project “MyProject”
-  rules { “luac” }
+project "MyProject"
+  rules { "luac" }
 ```
 
 
@@ -31,12 +31,12 @@ You can define properties for the rule with [propertyDefinition](propertyDefinit
 
 ```
 #!lua
-rule “luac”
-  fileExtension “.lua”
+rule "luac"
+  fileExtension ".lua"
 
   propertyDefinition {
-    name = “StripDebugInfo”,
-    kind = “boolean”,
+    name = "StripDebugInfo",
+    kind = "boolean",
     value = false,
     -- (TODO: show additional files like displayName, etc.)
   }
@@ -46,10 +46,10 @@ To set this variable for a specific configuration, Premake will create a setter 
 
 ```
 #!lua
-project “MyProject”
-  rules { “luac” }
+project "MyProject"
+  rules { "luac" }
 
-  filter { “configurations:Release” }
+  filter { "configurations:Release" }
     luacVars {
       StripDebugInfo = true
     }

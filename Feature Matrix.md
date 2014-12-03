@@ -1,9 +1,11 @@
-I am filling this in as I discover missing functionality in the various exporters. So it is not (yet) a comprehensive list.
+I am filling this in as I discover missing functionality in the various exporters. So it is not (yet) a comprehensive list. Porting of Xcode is just getting started; CodeBlocks and CodeLite have not yet begun.
+
 
 | Feature                        | vcproj | vcxproj | csproj | make(C) | make(C#) | xcode |
 |--------------------------------|--------|---------|--------|---------|----------|-------|
 | Command tokens                 | Yes    | Yes     | Yes    | Yes     | No       | Yes   |
 | Configuration maps             | Yes    | Yes     | Yes    | Yes     | No       | No    |
+| Custom Build Commands          | Yes    | Yes     | Yes    | Yes     | No       | No    |
 | Custom Rules                   | No     | Yes     | No     | No      | No       | No    |
 | Extensible (call arrays)       | Yes    | No      | No     | No      | No       | No    |
 | Makefile projects              | Yes    | Yes     | No     | No      | No       | No    |

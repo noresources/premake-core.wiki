@@ -18,7 +18,6 @@ Welcome to the **Premake 5  User Guide**! Hold tight while we finish getting thi
 * [Linking](Linking)
 * [Configurations and Platforms](Configurations_and_Platforms)
 * [Build Settings](Build_Settings)
-* [Tokens](Tokens)
 * [Command Line Arguments](Command_Line_Arguments)
 * [Using Modules](Using_Modules)
 * [More Topics…](Topics)
