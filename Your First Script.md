@@ -146,3 +146,13 @@ If you ever wish to remove a previously set value, all list functions define a c
 defines { "DEBUG", "TRACE" }  -- value is now { "DEBUG", "TRACE" }
 removedefines { "TRACE" }     -- value is now { "DEBUG" }
 ```
+
+
+### Paths ###
+
+You'll be specifying lots of paths in your Premake scripts. There are two rules to remember:
+
+* Always specify paths relative to the script file in which they appear.
+
+* Always use forward slashes ("/") as a path separator. Premake will translate to the appropriate separator when generating the output files.
+
