@@ -14,6 +14,7 @@ Welcome to the **Premake 5  User Guide**! Hold tight while we finish getting thi
 
 * [Your First Script](Your_First_Script)
 * [Solutions and Projects](Solutions_and_Projects)
+* [Scopes and Inheritance](Scopes_and_Inheritance)
 * [Adding Source Files](Adding_Source_Files)
 * [Linking](Linking)
 * [Configurations and Platforms](Configurations_and_Platforms)
