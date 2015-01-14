@@ -1,8 +1,49 @@
-*Lots of information missing here; see the [old 4.x documentation](http://industriousone.com/configurations-0) for some of the missing details.*
+A *configuration* is a collection of settings to apply to a build, including flags and switches, header file and library search directories, and more. Each solution defines its own list of configuration names; the default provided by most IDEs is "Debug" and "Release".
 
 ## Build Configurations ##
 
-(Coming soon.)
+The [previous examples](Your_First_Script) showed how to specify build configurations.
+
+```
+#!lua
+solution "MySolution"
+   configurations { "Debug", "Release" }
+```
+
+You are not limited to these names, but can use whatever makes sense to your software project and build environment. For instance, if your project can be built as both as both static or shared libraries, you might use this instead:
+
+```
+#!lua
+solution "MySolution"
+   configurations { "Debug", "DebugDLL", "Release", "ReleaseDLL" }
+```
+
+It is important to note that these names have no meaning in and of themselves, and that you can use whatever names you like.
+
+```
+#!lua
+solution "MySolution"
+   configurations { "Froobniz", "Fozbat", "Cthulhu" }
+```
+
+The meaning of the build configuration depends on the settings you apply to it, as shown in [the earlier examples](Your_First_Script).
+
+```
+#!lua
+solution "HelloWorld"
+   configurations { "Debug", "Release" }
+
+   filter "configurations:Debug"
+      defines { "DEBUG" }
+      flags { "Symbols" }
+
+   filter "configurations:Release"
+      defines { "NDEBUG" }
+      optimize "On"
+```
+
+The [Filters](Filters) section will cover this in more detail.
+
 
 ## Platforms ##
 
@@ -75,7 +116,7 @@ project "UnitTest"
 
 ```
 
-To reuse that test project in a solution which contains a more complex set of configurations, create a mapping between the two sets of configurations.
+To reuse that test project in a solution which contains a more complex set of configurations, create a mapping from the solution's configurations to the corresponding project configuration.
 
 ```
 #!lua
