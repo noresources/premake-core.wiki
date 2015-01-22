@@ -18,6 +18,7 @@ Welcome to the **Premake 5  User Guide**! Hold tight while we finish getting thi
 * [Adding Source Files](Adding_Source_Files)
 * [Linking](Linking)
 * [Configurations and Platforms](Configurations_and_Platforms)
+* [Filters](Filters)
 * [Build Settings](Build_Settings)
 * [Command Line Arguments](Command_Line_Arguments)
 * [Using Modules](Using_Modules)
