@@ -1,0 +1,3 @@
+If you haven't already, add your new module to the [Available Modules](Modules) page.
+
+More coming soon…
