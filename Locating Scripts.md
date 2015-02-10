@@ -1,4 +1,4 @@
-When Premake needs to load a script file, via a call to **dofile()** or **include()**, or a module via a call to **require()**, it will check the following locations, in the specified order, to find it:
+When Premake needs to load a script file, via a call to **dofile()** or **include()**, or a module via a call to **require()**, it uses the `premake.path` variable to locate it. This is a semicolon-delimited string which, by default, includes the following locations, in the specified order:
 
 * Relative to the currently executing script
 
@@ -17,3 +17,5 @@ When Premake needs to load a script file, via a call to **dofile()** or **includ
 * In the directory containing the currently running Premake executable.
 
 Note that these search paths also work for modules (e.g. `~/.premake/monodevelop`) and [system scripts](System_Scripts).
+
+You are free to add or remove paths from `premake.path`, in either your project or system scripts. Any requests to load scripts after the change will use your modified path.
