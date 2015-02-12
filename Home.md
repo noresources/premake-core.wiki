@@ -1,4 +1,6 @@
-Welcome to the **Premake 5  User Guide**! Hold tight while we finish getting things set up here—in the meantime, you can find the old documentation and downloads on the [main site at Industrious One](http://industriousone.com/premake), and discussions on [the premake-development Google group](https://groups.google.com/forum/#!forum/premake-development).
+Welcome to the **Premake 5  User Guide**!
+
+We're almost done setting things up here, but in the meantime you can still find the older documentation on [the main site at Industrious One](http://industriousone.com/premake).
 
 ## Getting Started ##
 

@@ -13,9 +13,9 @@ Skip ahead to the next section to learn more about using the source version of P
 
 Premake 5's source code is housed [right here on BitBucket](/premake/premake-dev/overview). To get the source code, find the "Clone" option in the sidebar to the left and follow the instructions there.
 
-Once you have the sources, you will need to embed the scripts into a C source file so they may be built into the executable, and also generate the project files for your chosen toolset. In order do either of these things, you will need a working Premake executable.
+We use Premake to help us build Premake, both to generate the project files for our tools of choice, and also to embed the scripts into a C source file that can be built into the final executable. To do either of these things, you will need to have a working Premake executable on your system.
 
-The easiest way to get an executable is by [downloading a Premake 4.3 or 4.4 binary package](http://sourceforge.net/projects/premake/files/Premake/), or a [Premake 5 nightly build](http://sourceforge.net/projects/premake/files/Premake/nightlies/). If that isn't possible, or if not binary is provided for your platform, you can build from a source package as described above; they include pre-generated project files and so can skip this bootstrapping step.
+The easiest way to get one is by [downloading prebuilt binary package](http://premake.sourceforge.net/download.html). If that isn't possible, or if not binary is provided for your platform, you can build from a Premake 4.x source package as described above; they include pre-generated project files, allowing you to skip this bootstrapping step.
 
 Once you have a working Premake available, you can generate the project files for your toolset by running a command like the following in the top-level Premake directory:
 
@@ -34,7 +34,7 @@ You should now have a solution/makefile/workspace in the top-level folder, which
 
 ## Running the Tests ##
 
-Once you have built an executable, you can verify it by running Premake's  unit test suites. From the top-level Premake folder, run:
+Once you have built an executable, you can verify it by running Premake's unit test suites. From the top-level Premake folder, run:
 
     $ bin/debug/premake5 test    # or...
     $ bin/release/premake5 test
@@ -44,7 +44,7 @@ Once you have built an executable, you can verify it by running Premake's  unit 
 
 If you are modifying or extending Premake, you can skip the embedding and compilation steps and run the scripts directly from the disk. This removes the build from the change-build-test cycle and really speeds up development.
 
-If you are running Premake from the top of its own source tree (where its  premake5.lua is located) you will get this behavior automatically. If you  are running Premake from some other location, use the --scripts option to  provide the path to that top-level folder:
+If you are running Premake from the top of its own source tree (where its  premake5.lua is located) you will get this behavior automatically. If you are running Premake from some other location, use the --scripts option to provide the path to that top-level folder:
 
     $ bin/release/premake5 --scripts=../path/to/premake test
 
