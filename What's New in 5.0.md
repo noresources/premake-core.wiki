@@ -6,6 +6,8 @@
 ## Flags and Actions ##
 
 * --interactive (open an interactive command prompt)
+* vs2012 (Visual Studio 2012)
+* vs2013 (Visual Studio 2013)
 
 ## Major Features ##
 
@@ -50,7 +52,7 @@
 * [forceincludes](forceincludes) (new)
 * [forceusings](forceusings) (new)
 * [external](external) (new)
-* [flags](flags) (ExcludeFromBuild, LinkTimeOptimization, MultiProcessorCompile, NoBufferSecurityChecks, NoCopyLocal, NoImplicitLink, NoRuntimeChecks)
+* [flags](flags) (ExcludeFromBuild, LinkTimeOptimization, MultiProcessorCompile, NoBufferSecurityChecks, NoCopyLocal, NoImplicitLink, NoRuntimeChecks, ReleaseRuntime)
 * [group](group) (new)
 * [icon](icon) (new)
 * [includeExternal](includeExternal) (new)
@@ -92,4 +94,5 @@
 
 ## Deprecated Values and Functions ##
 
-* [flags](flags): NoEditAndContinue
+* [buildrule](buildrule)
+* [flags](flags): Component, EnableSSE, ExtraWarnings, FloatFast, FloatStrict, Managed, NativeWChar, NoEditAndContinue, NoWarnings, Optimize, Unsafe
