@@ -2,16 +2,14 @@ If you downloaded a prebuilt binary package you can skip this page, which discus
 
 ## Using a Source Code Package ##
 
-We haven't started making official source code packages for Premake 5 yet. Skip ahead to the next section for instructions on building from the Mercurial source code repository.
-
-If we *did* have source code packages, you would find that the project files have already been generated for you in the **build/** folder. Find the right set for your platform and toolset and build as you normally would (i.e. run `make`). The resulting binaries will be placed in the top-level **bin/** folder.
+If you have one of the [official source code packages](http://premake.bitbucket.org/download.html), you'll find that project files for a variety of toolsets have already been generated for you in the `build/` folder. Find the right set for your platform and toolset and build as you normally would  (i.e. run `make`). The resulting binaries will be placed in the top-level `bin/` folder.
 
 Skip ahead to the next section to learn more about using the source version of Premake.
 
 
 ## Using the Mercurial Code Repository ##
 
-Premake 5's source code is housed [right here on BitBucket](/premake/premake-dev/overview). To get the source code, find the "Clone" option in the sidebar to the left and follow the instructions there.
+If you are planning to make changes or contribute to Premake, working directly against the source code repository is the way to go. Premake 5's source code is housed [right here on BitBucket](/premake/premake-dev/overview). To get the source code, find the "Clone" option in the sidebar to the left and follow the instructions there.
 
 We use Premake to help us build Premake, both to generate the project files for our tools of choice, and also to embed the scripts into a C source file that can be built into the final executable. To do either of these things, you will need to have a working Premake executable on your system.
 
