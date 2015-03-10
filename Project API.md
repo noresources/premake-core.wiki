@@ -1,7 +1,11 @@
 I'm just getting started on this new documentation. In the meantime, check out the [Premake documentation at Industrious One](http://industriousone.com/premake).
 
+* [_ACTION](_ACTION)
+* [_ARGS](_ARGS)
 * [_MAIN_SCRIPT](_MAIN_SCRIPT)
 * [_MAIN_SCRIPT_DIR](_MAIN_SCRIPT_DIR)
+* [_OPTIONS](_OPTIONS)
+* [_PREMAKE_COMMAND](_PREMAKE_COMMAND)
 * [_PREMAKE_DIR](_PREMAKE_DIR)
 * [_WORKING_DIR](_WORKING_DIR)
 * [buildaction](buildaction)
@@ -51,6 +55,6 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [solution](solution)
 * [startproject](startproject)
 * [strictaliasing](strictaliasing)
-* [toolset](Toolset Keyword)
+* [toolset](toolset)
 * [vectorextensions](vectorextensions)
 * [warnings](warnings)
