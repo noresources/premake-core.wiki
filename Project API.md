@@ -26,6 +26,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [debugsearchpaths](debugsearchpaths)
 * [debugstartupcommands](debugstartupcommands)
 * [dependson](dependson)
+* [defines](defines)
 * [disablewarnings](disablewarnings)
 * [editAndContinue](editAndContinue)
 * [enablewarnings](enablewarnings)
