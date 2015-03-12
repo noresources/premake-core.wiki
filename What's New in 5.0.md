@@ -60,7 +60,7 @@
 * [floatingpoint](floatingpoint) (new)
 * [forceincludes](forceincludes) (new)
 * [forceusings](forceusings) (new)
-* [external](external) (new)
+* [gccprefix](gccprefix) (new)
 * [flags](flags) (ExcludeFromBuild, LinkTimeOptimization, MultiProcessorCompile, NoBufferSecurityChecks, NoCopyLocal, NoImplicitLink, NoRuntimeChecks, ReleaseRuntime)
 * [group](group) (new)
 * [icon](icon) (new)
