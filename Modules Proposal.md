@@ -2,7 +2,7 @@
 
 After some good feedback from the initial extension proposal, I'm making some changes to the approach. Everything in the [Extending Premake][1] is still valid; now I'm going to integrate it with Lua's own modules and set some conventions about how to create, use, and share them.
 
-I am [in the process of developing a Ninja module][2] which you can check out as proof-of-concept.
+I am [in the process of developing an XCode module][2] which you can check out as proof-of-concept.
 
 
 ### Introducing Modules ###
@@ -11,7 +11,7 @@ Use Lua modules as the basis. Folks you know Lua will be familiar with them, and
 
 A Premake module will be packaged as a folder named after the module, and containing a Lua script of the same name.
 
-	ninja/ninja.lua
+	xcode/xcode.lua
 
 This allows a module to be delivered as multiple files, instead of cramming everything into one script.
 
@@ -21,7 +21,7 @@ This allows a module to be delivered as multiple files, instead of cramming ever
 Fetch the module by pulling it from its source code repository.
 
 	$ cd (somewhere)
-	$ hg clone https://bitbucket.org/starkos/premake-ninja ninja
+	$ git clone https://github.com/premake/premake-xcode.git xcode
 
 Modules need to be placed somewhere on the search path in order to be found. The built-in search paths are currently:
 
@@ -46,7 +46,7 @@ I would like to carry this same architecture over to the main Premake distributi
 
 Once set up this way, any module that becomes popular and stable enough could be easily dropped into the official releases (once I figure out how to embed them in the executable easily).
 
-To support this, I will likely rearrange the Premake source code repositories into a "shell" repository that includes the core and all of the core modules as Mercurial subrepositories. Maybe something like:
+To support this, I will likely rearrange the Premake source code repositories into a "shell" repository that includes the core and all of the core modules as Git submodules. Maybe something like:
 
 	premake-main
 		core
@@ -55,7 +55,7 @@ To support this, I will likely rearrange the Premake source code repositories in
 			gmake
 			xcode
 
-Cloning premake-main will automatically clone all of the subrepositories as well, and Mercurial will take care of associating subrepository versions with changesets.
+Cloning premake-main will automatically clone all of the submodules as well, and Git will take care of associating submodule versions with changesets.
 
 Spinning the exporters out to their own modules in this way opens the door for also moving them into their own repositories, which would enable more people to have contributor priviledges.
 
@@ -70,7 +70,7 @@ Spinning the exporters out to their own modules in this way opens the door for a
 * How are core modules loaded in debug builds? How are they embedded into release builds?
 
 * How do people find modules?
-	* Could request inclusion in Premake-ext (rename to "Premake Modules") BitBucket team?
+	* Could request inclusion in premake-ext (rename to "Premake Modules") GitHub organisation?
 	* Keep a wiki page somewhere?
 	
 * How to manage releases and track dependencies between modules?
@@ -78,5 +78,5 @@ Spinning the exporters out to their own modules in this way opens the door for a
 	* How to manage tags and versions across modules?
 	* Suggest following Drupal convention of core\_version-module\_version, e.g. 5.x-1.0
 
-[1]: https://bitbucket.org/premake/premake-dev/wiki/Extending%20Premake
-[2]: https://bitbucket.org/starkos/premake-ninja
+[1]: https://github.com/premake/premake-core/wiki/Extending-Premake
+[2]: https://github.com/premake/premake-xcode

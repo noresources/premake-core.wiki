@@ -13,21 +13,21 @@ I am (currently, at least) very short on time which is making it next to impossi
 This should be done before the release so there is one canonical place to point people for documentation and support. The documentation and discussions should be hosted somewhere the community can contribute.
 
 * ~~Evaluate [Confluence](https://www.atlassian.com/software/confluence)~~ *(tried it, liked it, but didn't think it would add enough benefit to justify the extra moving parts)*
-* ~~Evaluate [JIRA](https://www.atlassian.com/software/jira/) for better issue tracking~~ *(same as above; what's here on BitBucket is good enough)*
+* ~~Evaluate [JIRA](https://www.atlassian.com/software/jira/) for better issue tracking~~ *(same as above; what's here on GitHub is good enough)*
 * ~~Move discussions Google Groups (developers) and Stack Overflow (questions)~~
-* Move documentation to [the BitBucket wiki](https://bitbucket.org/premake/premake-dev/wiki/Home) *(in progress)*
+* Move documentation to [the GitHub wiki](https://github.com/premake/premake-core/wiki) *(in progress)*
 * Redirect everything from old site to the wiki
 
 
 ## Automate Releases and Testing ##
 
-This is somewhat a nice to have, but I believe that putting releases on a regular automated cycle will encourage and formalize development. In addition, I would like to have a public-facing CI server in place, which will make it easier to open up the repository to new contributors.  [Bamboo](https://www.atlassian.com/software/bamboo) from Atlasssian can do all of this, works with BitBucket (also from Atlasssian), and has an [open source project license](https://www.atlassian.com/software/views/open-source-license-request)
+This is somewhat a nice to have, but I believe that putting releases on a regular automated cycle will encourage and formalize development. In addition, I would like to have a public-facing CI server in place, which will make it easier to open up the repository to new contributors.  [Travis CI](https://travis-ci.org) can do all of this and works well with GitHub.
 
 Everyone who said "we need more releases" please step forward.
 
 * [Request an open source project license](https://www.atlassian.com/software/views/open-source-license-request) for [Bamboo](https://www.atlassian.com/software/bamboo)
 * Set up automated CI (see [this forum thread](http://industriousone.com/topic/public-facing-ci-system)).
-* Set up automated release builds (if not through Bamboo, then scripted and reproducible)
+* Set up automated release builds (if not through Travis CI, then scripted and reproducible)
 * Make the first alpha release
 
 
@@ -48,7 +48,6 @@ Everyone who said "we need more releases" please step forward.
 
 Modules are likely to be the most important feature in the 5.0 release. We need to exercise the module system, work out any issues, and finish the cleanup of the internal APIs.
 
-* Convert [the existing code](https://bitbucket.org/premakeext) to modules and bring them up to date with the latest Premake APIs
 * Identify any modules that are ready to be shipped as part of the official releases and merge in
 * Review and clean up the Premake APIs to get them ready for public usage
 * Identify and fill in any missing documentation on the Premake APIs

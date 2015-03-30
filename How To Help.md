@@ -4,9 +4,9 @@ Here are some other ways you can help:
 
 * We could use one or more moderators/managers for the [discussion forum on Google Groups](https://groups.google.com/forum/m/#!forum/premake-development). Right now I am the sole admin; we could use some redundancy.
 
-* Review and try out incoming [pull requests](https://bitbucket.org/premake/premake-dev/pull-requests)
+* Review and try out incoming [pull requests](https://github.com/premake/premake-core/pulls)
 
-* Review and fix [issues](https://bitbucket.org/premake/premake-dev/issues?status=new&status=open)
+* Review and fix [issues](https://github.com/premake/premake-core/issues)
 
 * Help create a New Contributor's Guide (like [this]((http://drupal.org/contribute) and [this](http://www.ogre3d.org/developers))
 

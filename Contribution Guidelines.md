@@ -9,34 +9,35 @@ Here are contribution guides from some other projects that we can use as example
 * [Drupal Getting Involved Guide](http://drupal.org/getting-involved-guide)
 
 
-## Configuring Mercurial ##
+## Configuring Git ##
 
-Premake uses [Mercurial](http://mercurial.selenic.com/) as its source control system, hosted by [BitBucket](http://bitbucket.org). If you are unfamiliar with Mercurial, Joel Spolsky has written [an excellent introduction](http://hginit.com/), and there are [official tutorials](http://mercurial.selenic.com/wiki/Tutorial) and [a Red Book](http://hgbook.red-bean.com) to help you get started.
+Premake uses [Git](http://www.git-scm.com) as its source control system, hosted by [GitHub](https://github.com). If you are unfamiliar with Git, there is a collection of [guides, videos, and the official documentation](http://git-scm.com/documentation) to help you get started.
 
-We recommend the following configuration, which can be made globally by editing **~~/.hgrc** on Mac OS X and Linux, or **C:\Users\<your user name>\mercurial.ini** on Windows.
+We recommend the following configuration, which can be made globally by editing `~/.gitconfig` on Mac OS X and Linux, or `C:\Users\<your user name>\.gitconfig` on Windows.
 
 At a minimum, you must set your user name and email address, to identify yourself as the author of any commits you make.
 
-    [ui]
-    username = Susan Example <susan@example.com>
+    [user]
+        name = Susan Example
+        email = susan@example.com
 
 
 ## Contributing to Premake ##
 
 If you would like to get more involved with Premake, and begin making contributions to our code on a longer term basis, you should take the following steps:
 
-1. Create an account on BitBucket.
-1. Go to the premake-dev repository and click on the fork button.
+1. Create an account on GitHub.
+1. Go to the `premake-core` repository and click on the fork button.
 1. Clone your forked repository to your local machine.
 1. Make a topic branch for individual features or fixes 
-{{{hg branch newfeaturebranch}}}
+{{{git branch newfeaturebranch}}}
 1. Make the necessary changes. staying focused on a single feature or fix. Do not mix multiple features or fixes in the same branch; instead create a new branch for each.
-1. Commit your changes and hg push
-1. Make a pull request to premake-stable if your patch fixes a bug and does not introduce any new features or API changes, or to premake-dev otherwise.
+1. Commit your changes and `git push`
+1. Make a pull request to `premake-stable` if your patch fixes a bug and does not introduce any new features or API changes, or to `premake-core` otherwise.
 
-For more information, see [Fork a Repo, Compare Code, and Create a Pull Request](https://confluence.atlassian.com/display/BITBUCKET/Fork+a+Repo,+Compare+Code,+and+Create+a+Pull+Request) and [Work with pull requests](https://confluence.atlassian.com/display/BITBUCKET/Work+with+pull+requests).
+For more information, see [GitHub Bootcamp](https://help.github.com/categories/bootcamp/).
 
-While getting used to Mercurial there are several guides... You can also ask questions on IRC (#premake on freenode.net) or our mailing list. 
+While getting used to Git there are several guides... You can also ask questions on IRC (#premake on freenode.net) or our mailing list. 
 
 
 ## Recommendations ##
