@@ -1,7 +1,5 @@
 Welcome to the **Premake 5  User Guide**!
 
-We're almost done setting things up here, but in the meantime you can still find the [older user guide at Industrious One](http://industriousone.com/premake/userguide).
-
 ## Getting Started ##
 
 * [What Is Premake?](What_Is_Premake)
