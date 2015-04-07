@@ -1,7 +1,6 @@
 Let's start by configuring a build for the traditional ["Hello, world!" program](https://en.wikipedia.org/wiki/%22Hello,_world!%22_program), as written in C:
 
-```
-#!c
+```c
 /* hello.c */
 #include <stdio.h>
 
@@ -13,8 +12,7 @@ int main(void) {
 
 The Premake script for a typical C program, such as this example, would be:
 
-```
-#!lua
+```lua
 -- premake5.lua
 solution "HelloWorld"
    configurations { "Debug", "Release" }
@@ -37,8 +35,7 @@ project "HelloWorld"
 
 If you save this script as a file named **premake5.lua**, and place it in the same directory as **hello.c** above, you can then generate project files by running a command like this one:
 
-```
-#!bash
+```bash
 $ premake5 vs2013
 ```
 
@@ -46,8 +43,7 @@ This particular command will generate **HelloWorld.sln** and **HelloWorld.vcxpro
 
 If you happened to be on Linux, you could generate and build a makefile like so:
 
-```
-#!bash
+```bash
 $ premake5 gmake
 $ make                # build default (Debug) configuration
 $ make config=release # build release configuration
@@ -56,8 +52,7 @@ $ make help           # show available configurations
 
 If you'd like to use a name for your script other than the default "premake5.lua", use Premake's --file argument to tell it which file it should load.
 
-```
-#!bash
+```bash
 $ premake5 --file=MyProjectScript.lua vs2013
 ```
 
@@ -88,16 +83,14 @@ You can [learn more about Lua here](http://www.lua.org/about.html) or from their
 
 Each line in the sample script is actually a function call. When you call a Lua function with a simple string or table argument you may omit the usual parenthesis for readability. So the first two lines of the sample could also be written as:
 
-```
-#!lua
+```lua
 solution("HelloWorld")
 configurations({ "Debug", "Release" })
 ```
 
 If you use anything *other* than a simple string or table, the parenthesis become mandatory.
 
-```
-#!lua
+```lua
 local lang = "C++"
 language (lang)  -- using a variable, needs parenthesis
 
@@ -109,23 +102,20 @@ solution("HelloWorld" .. _ACTION) -- using string concatonation, needs parenthes
 
 Most of Premake's functions accept either a single string or a list of strings as arguments. Single string arguments are easy to use and understand.
 
-```
-#!lua
+```lua
 language "C++"
 ```
 
 If multiple values are encountered for a simple value, the last one seen wins.
 
-```
-#!lua
+```lua
 language "C++"   -- the value is now "C++"
 language "C"     -- the value is now "C"
 ```
 
 For functions that accept a list of values, you may supply a list using Lua's curly brace syntax, or a single string value.
 
-```
-#!lua
+```lua
 defines { "DEBUG", "TRACE" }  -- defines multiple values using list syntax
 defines { "NEBUG" }           -- defines a single value using list syntax
 defines "NDEBUG"              -- defines a single value as a simple string
@@ -133,16 +123,14 @@ defines "NDEBUG"              -- defines a single value as a simple string
 
 If multiple values are encountered for a list, they are concatonated.
 
-```
-#!lua
+```lua
 defines { "DEBUG", "TRACE" }  -- value is now { "DEBUG", "TRACE" }
 defines { "WINDOWS" }         -- value is now { "DEBUG", "TRACE", "WINDOWS" }
 ```
 
 If you ever wish to remove a previously set value, all list functions define a corresponding remove...() call.
 
-```
-#!lua
+```lua
 defines { "DEBUG", "TRACE" }  -- value is now { "DEBUG", "TRACE" }
 removedefines { "TRACE" }     -- value is now { "DEBUG" }
 ```
