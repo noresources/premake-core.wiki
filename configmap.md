@@ -1,34 +1,32 @@
 Map solution level configuration and platforms to a different project configuration or platform.
 
-{{{
-#!lua
+```lua
 configmap {
    [{ sln_cfg }] = { prj_cfg },
-}}}
+```
 
 You may map multiple configurations in a single configuration map.
 
-== Applies To ==
+### Applies To ###
 
 Projects.
 
-== Parameters ==
+### Parameters ###
 
-//sln_cfg// is the solution configuration being mapped. It can be a string representing a build configuration or a platform, or a table holding a build configuration/platform pair.
+_sln_cfg_ is the solution configuration being mapped. It can be a string representing a build configuration or a platform, or a table holding a build configuration/platform pair.
 
-//prj_cfg// is the project configuration to which the solution configuration should be mapped. It may also be a string or a build configuration/platform pair.
+_prj_cfg_ is the project configuration to which the solution configuration should be mapped. It may also be a string or a build configuration/platform pair.
 
-== Availability ==
+### Availability ###
 
 5.0 or later.
 
-== Examples ==
+## Examples ##
 
 The solution contains four build configurations, while the project contains only the standard Debug and Release. Map the extra solution configurations to Debug and Release.
 
 
-{{{
-#!lua
+```lua
 solution "MySolution"
    configurations { "Debug", "Development", "Profile", "Release" }
 
@@ -37,13 +35,12 @@ project "MyProject"
       ["Development"] = "Debug",
       ["Profile"] = "Release",
    }
-}}}
+```
 
 It can be useful to specify a map globally for a solution, but only apply it if the target configuration is actually present in the project. In this example, host executables can be built for either Windows or Mac, while some projects build for an embedded controller. Any project that uses the special "Embedded" platform will receive the configuration map.
 
 
-{{{
-#!lua
+```lua
 solution "MySolution"
    configurations { "Debug", "Release" }
    platforms { "Windows", "Mac" }
@@ -60,4 +57,4 @@ project "MyEmbeddedProject"
 
 -- this one does not
 project "MyHostProject"
-}}}
+```
