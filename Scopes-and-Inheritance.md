@@ -2,8 +2,7 @@ As you may have noticed from the previous samples, Premake uses a pseudo-declara
 
 Scopes have a hierarchy: a *global* scope containing solutions, which in turn contains projects. Values placed into the outer scopes are inherited by the inner ones, so solutions inherit the values stored at the global scope, and projects inherit values stored in solutions.
 
-```
-#!lua
+```lua
 -- global scope, all solutions will receive these values
 defines { "GLOBAL" }
 
@@ -20,8 +19,7 @@ project "MyProject"
 
 Sometimes it can be helpful to go back and add values to a previously declared scope. You can do this the same way you declared it in the first place: by calling **solution()** or **project()**, using the same name.
 
-```
-#!lua
+```lua
 -- declare my solution
 solution "MySolution"
   defines { "SOLUTION1" }
@@ -38,8 +36,7 @@ solution "MySolution"
 
 You can also select the parent or container of the current scope without having to know its name by using the special "*" name.
 
-```
-#!lua
+```lua
 -- declare my solution
 solution "MySolution"
   defines { "SOLUTION1" }
