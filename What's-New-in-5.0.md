@@ -6,8 +6,7 @@
 ## Flags and Actions ##
 
 * --interactive (open an interactive command prompt)
-* vs2012 (Visual Studio 2012)
-* vs2013 (Visual Studio 2013)
+* vs2012, vs2013, vs2015 (Visual Studio 2012, 2013, 2015)
 
 ## Major Features ##
 
@@ -51,17 +50,19 @@
 * [disablewarnings](disablewarnings) (new)
 * [editAndContinue](editAndContinue) (new)
 * [enablewarnings](enablewarnings) (new)
+* [endian](endian) (new)
 * [external](external) (new)
 * [externalRule](externalRule) (new)
 * [fatalwarnings](fatalwarnings) (new)
 * [filename](filename) (new)
 * [filter](filter) (new)
 * [flags](flags) (new values)
+* [flags](flags) (ExcludeFromBuild, LinkTimeOptimization, MultiProcessorCompile, NoBufferSecurityChecks, NoCopyLocal, NoImplicitLink, NoRuntimeChecks, ReleaseRuntime)
 * [floatingpoint](floatingpoint) (new)
 * [forceincludes](forceincludes) (new)
 * [forceusings](forceusings) (new)
+* [fpu](fpu) (new)
 * [gccprefix](gccprefix) (new)
-* [flags](flags) (ExcludeFromBuild, LinkTimeOptimization, MultiProcessorCompile, NoBufferSecurityChecks, NoCopyLocal, NoImplicitLink, NoRuntimeChecks, ReleaseRuntime)
 * [group](group) (new)
 * [icon](icon) (new)
 * [includeExternal](includeExternal) (new)
@@ -72,6 +73,7 @@
 * [nativewchar](nativewchar) (new)
 * [objdir](objdir) (modified)
 * [optimize](optimize) (new)
+* [pic](pic) (new)
 * [platforms](platforms) (modified)
 * [postbuildmessage](postbuildmessage) (new)
 * [prebuildmessage](prebuildmessage) (new)
