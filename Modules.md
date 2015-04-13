@@ -1,4 +1,6 @@
-Here is a list of modules' repositories. If you're a module developper and would like your module to be known, feel free to add a link in the following list. Please don't forget a small description next to your link.
+## Third-Party Modules ##
+
+These add-on modules are available from other developers; follow the links for more information. If you've developed a module you would like to share with others, feel free to add a link to the list!
 
 * [Android](https://github.com/TurkeyMan/premake-android) : Android NDK project support
 * [CodeLite](https://github.com/premake/premake-codelite) : CodeLite support
@@ -11,4 +13,9 @@ Here is a list of modules' repositories. If you're a module developper and would
 * [NetBeans](https://github.com/TurkeyMan/premake-netbeans) : NetBeans support
 * [Qt](https://bitbucket.org/dcourtois/premake-addons) : Qt support
 * [VS-Tool](https://github.com/TurkeyMan/premake-vstool) : GCC and Clang toolset Visual Studio support via [vs-tool](https://github.com/juj/vs-tool)
+
+## Built-In Modules ##
+
+These modules are shipped as part of Premake, and may be used out of the box with any source or binary package.
+
 * [XCode](https://github.com/premake/premake-xcode) : XCode support
