@@ -1,7 +1,7 @@
 The **filter** function limits the subsequent build settings to a particular environment.
 
 ```
-#!lua
+
 filter { "prefix:keywords" }
 ```
 
@@ -31,7 +31,7 @@ Keywords may use the **\*** and **\*\*** wildcards to match more than one term o
 Define a new symbol which applies only to debug builds.
 
 ```
-#!lua
+
 solution "MySolution"
   configurations { "Debug", "Release" }
 
@@ -42,7 +42,7 @@ filter "configurations:Debug"
 If no field prefix is specified in the keyword, "configurations" is used as a default.
 
 ```
-#!lua
+
 filter "Debug"
   defines { "_DEBUG" }
 ```
@@ -50,7 +50,7 @@ filter "Debug"
 Define a symbol only when targeting Visual Studio 2010.
 
 ```
-#!lua
+
 filter "action:vs2010"
   defines { "VISUAL_STUDIO_2005" }
 ```
@@ -58,7 +58,7 @@ filter "action:vs2010"
 Wildcards can be used to match multiple terms. Define a symbol for all versions of Visual Studio.
 
 ```
-#!lua
+
 filter "action:vs*"
   defines { "VISUAL_STUDIO" }
 ```
@@ -66,7 +66,7 @@ filter "action:vs*"
 The **or** modifier may be used when several values are possible. Define a value just for library targets.
 
 ```
-#!lua
+
 filter "kind:SharedLib or StaticLib"
   defines { "LIBRARY_TARGET" }
 ```
@@ -76,7 +76,7 @@ When multiple keywords are listed, an implicit **and** is assumed between them. 
 Add a suffix to the debug versions of libraries.
 
 ```
-#!lua
+
 -- (configurations == "Debug") and (kind == SharedLib or kind == "StaticLib")
 filter { "Debug", "kind:SharedLib or StaticLib" }
   targetsuffix "_d"
@@ -89,7 +89,7 @@ filter { "Debug", "kind:*Lib" }
 Apply settings based on the presence of a [custom command line option](Command_Line_Options).
 
 ```
-#!lua
+
 -- Using an option like --localized
 filter "options:localized"
   files { "src/localizations/**" }
@@ -102,7 +102,7 @@ filter "options:renderer=opengl"
 Although support is currently limited, you may also apply settings to a particular file or set of files. This example sets the build action for all PNG image files.
 
 ```
-#!lua
+
 filter "files:*.png"
   buildaction "Embed"
 ```
@@ -110,7 +110,7 @@ filter "files:*.png"
 In the case of files you may also use the **\*\*** wildcard, which will recurse into subdirectories.
 
 ```
-#!lua
+
 filter "files:**.png"
   buildaction "Embed"
 ```
@@ -118,7 +118,7 @@ filter "files:**.png"
 You can also use **not** to apply the settings to all environments where the identifier is not set.
 
 ```
-#!lua
+
 filter "system:not windows"
   defines { "NOT_WINDOWS" }
 ```
@@ -126,13 +126,13 @@ filter "system:not windows"
 You can combine different prefixes within a single keyword.
 
 ```
-#!lua
+
 filter "system:windows or language:C#"
 ```
 
 Finally, you can reset the filter and remove all active keywords by passing the function an empty table.
 
 ```
-#!lua
+
 filter {}
 ```

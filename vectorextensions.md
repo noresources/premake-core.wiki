@@ -1,7 +1,7 @@
 The **vectorextensions** function specifies the level of vector processing extensions to enable while compiling the target configuration.
 
 ```
-#!lua
+
 vectorextensions "level"
 ```
 
@@ -29,7 +29,7 @@ Premake 5.0.
 ## Examples ##
 
 ```
-#!lua
+
 -- Enable SSE2 vector processing
 vectorextensions "SSE2"
 ```

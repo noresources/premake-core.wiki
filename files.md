@@ -3,7 +3,7 @@
 Some work has been done to make proper per-file configurations possible. It is now possible to specify any configuration value on a file or set of files.
 
 ```
-#!lua
+
 filter "files:**.x"
   -- configuration for .x files
 ```
@@ -11,7 +11,7 @@ filter "files:**.x"
 When using the old-style [configuration()](configuration) filter, you must use a *positive* filter match.
 
 ```
-#!lua
+
 -- this will work
 configuration { "**.lua or **.x or **.png" }
 

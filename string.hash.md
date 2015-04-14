@@ -2,7 +2,7 @@ The **string.hash** function returns a [DBJ2 hash](http://www.cse.yorku.ca/~oz/h
 
 
 ```
-#!lua
+
 
 string.hash("value")
 ```

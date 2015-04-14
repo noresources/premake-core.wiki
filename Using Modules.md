@@ -5,7 +5,7 @@ Premake can be extended through the use of third-party modules. Modules can add 
 To use a module, download or clone the module's repository, making sure that the destination folder has the same name as the module's main script, e.g. **monodevelop/monodevelop.lua**. Then simply call require() from your project or [system script](System_Scripts) to include it.
 
 ```
-#!lua
+
 require "monodevelop"
 ```
 
@@ -14,7 +14,7 @@ require "monodevelop"
 For convenience, you may wish to keep a copy of the modules you require in your project's source tree. In that case you may place them anywhere you wish, and provide the relative path when requiring it. For instance, if your main **premake5.lua** is located at the root of your project tree, and your modules are in a folder named **build**, you may load it like:
 
 ```
-#!lua
+
 require "build/monodevelop"
 ```
 
@@ -23,7 +23,7 @@ require "build/monodevelop"
 You may also put your modules anywhere on [Premake's search paths](Locating_Scripts), for example in **~/.premake** or **~/.premake**. In this case no path information is needed, and you can simple call:
 
 ```
-#!lua
+
 require "monodevelop"
 ```
 

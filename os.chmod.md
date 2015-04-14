@@ -2,7 +2,7 @@ The **os.chmod** function changes the file system permissions of a file.
 
 
 ```
-#!lua
+
 ok, err = os.chmod(path, mask)
 ```
 

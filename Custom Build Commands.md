@@ -8,7 +8,6 @@ These are the simplest to setup and use: pass one or more command lines to the [
 
 
 ```
-#!lua
 -- copy a file from the objects directory to the target directory
 postbuildcommands {
   "{COPY} %{cfg.objdir}/output.map %{cfg.targetdir}"
@@ -24,7 +23,6 @@ Custom build commands provide the ability to compile or process new types of fil
 Here is an example which compiles all Lua files in a project to C:
 
 ```
-#!lua
 filter 'files:**.lua'
    -- A message to display while this build step is running (optional)
    buildmessage 'Compiling %{file.relpath}'

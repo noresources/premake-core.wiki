@@ -9,7 +9,6 @@ The documentation for this feature is still very incomplete. Feel free to ask qu
 To define a build rule, use the [rule](rule) and [fileExtension](fileExtension) functions:
 
 ```
-#!lua
 rule "luac"
   fileExtension ".lua"
 
@@ -19,7 +18,6 @@ rule "luac"
 To use this rule in a project:
 
 ```
-#!lua
 project "MyProject"
   rules { "luac" }
 ```
@@ -30,7 +28,6 @@ project "MyProject"
 You can define properties for the rule with [propertyDefinition](propertyDefinition), including default values which can be overridden by specific project configurations.
 
 ```
-#!lua
 rule "luac"
   fileExtension ".lua"
 
@@ -45,7 +42,6 @@ rule "luac"
 To set this variable for a specific configuration, Premake will create a setter function of the format *ruleName*Vars().
 
 ```
-#!lua
 project "MyProject"
   rules { "luac" }
 

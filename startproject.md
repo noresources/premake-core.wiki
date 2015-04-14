@@ -1,7 +1,7 @@
 Specify the startup project for a solution.
 
 ```
-#!lua
+
 
 startproject "name"
 ```
@@ -23,7 +23,7 @@ Solutions.
 ## Examples ##
 
 ```
-#!lua
+
 
 solution "MySolution"
     configurations { "Debug", "Release" }

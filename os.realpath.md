@@ -1,7 +1,7 @@
 The **os.realpath** function returns the canonical absolute path of a filename.
 
 ```
-#!lua
+
 ok, err = os.realpath(path)
 ```
 

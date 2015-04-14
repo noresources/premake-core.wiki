@@ -1,7 +1,7 @@
 The remove...() set of functions remove one or more values from a list of configuration values. Every configuration list in the Premake API has a corresponding remove function: [flags()](flags) has removeflags(), [defines()](defines) has removedefines(), and so on.
 
 ```
-#!lua
+
 removes... { "values_to_remove" }
 ```
 
@@ -18,14 +18,14 @@ One or more values to remove. If multiple values are specified, use the Lua tabl
 Remove the NoExceptions flag from a previous configuration.
 
 ```
-#!lua
+
 removeflags "NoExceptions"
 ```
 
 You can use wildcards in removes. This example will remove both WIN32 and WIN64 from the defines.
 
 ```
-#!lua
+
 defines { "WIN32", "WIN64", "LINUX", "MACOSX" }
 removedefines "WIN*"
 ```

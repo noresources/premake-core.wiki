@@ -1,8 +1,6 @@
 The **buildcommands** function specifies one or more shell commands to be executed to build a project or file.
 
 ```
-#!lua
-
 buildcommands { "commands" }
 ```
 
@@ -23,7 +21,6 @@ Premake 5.0 or later.
 Use [per-file custom build commands](Custom_Build_Commands) to compile all Lua files in a project to C:
 
 ```
-#!lua
 filter 'files:**.lua'
    -- A message to display while this build step is running (optional)
    buildmessage 'Compiling %{file.relpath}'
@@ -41,8 +38,6 @@ filter 'files:**.lua'
 Use a [Makefile project](Makefile_Projects) to execute an external makefile.
 
 ```
-#!lua
-
 solution "MySolution"
    configurations { "Debug", "Release" }
 

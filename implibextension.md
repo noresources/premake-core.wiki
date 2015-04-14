@@ -7,7 +7,7 @@
 The **implibextension** function specifies the import library file extension. Import libraries are generated for Windows DLL projects.
 
 ```
-#!lua
+
 implibextension ("ext")
 ```
 
@@ -31,6 +31,6 @@ Solutions, projects, and configurations.
 ## Examples ##
 
 ```
-#!lua
+
 implibextension ".mpi"
 ```

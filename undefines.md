@@ -7,7 +7,7 @@
 The **undefines** function removes preprocessor or compiler symbols from a project.
 
 ```
-#!lua
+
 undefines { "symbols" }
 ```
 
@@ -26,6 +26,6 @@ Solutions, projects, and configurations.
 Undefine two symbols in the current project.
 
 ```
-#!lua
+
 undefines { "DEBUG", "TRACE" }
 ```

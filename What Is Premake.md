@@ -4,7 +4,6 @@ Premake is a command line utility which reads a scripted definition of a softwar
 -----------------------------------------
 
 ```
-#!lua
 solution "MySolution"
    configurations { "Debug", "Release" }
 
@@ -32,6 +31,7 @@ Generating MyProject.vcxproj...
 Generating MyProject.vcxproj.user...
 Done.
 ```
+
 *Premake reads the script and generates project scripts.*
 
 -----------------------------------------

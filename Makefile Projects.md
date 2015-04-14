@@ -5,7 +5,7 @@ Makefile projects give you the ability to completely specify the build and clean
 ## Example Usage ##
 
 ```
-#!lua
+
 
 solution "MySolution"
    configurations { "Debug", "Release" }

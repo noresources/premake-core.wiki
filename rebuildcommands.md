@@ -1,7 +1,7 @@
 The **rebuildcommands** function specifies one or more shell commands to be executed to rebuild a [Makefile project](Makefile_Projects).
 
 ```
-#!lua
+
 
 rebuildcommands { "commands" }
 ```
@@ -23,7 +23,7 @@ Premake 5.0 or later.
 Use a [Makefile project](Makefile_Projects) to execute an external makefile.
 
 ```
-#!lua
+
 
 solution "MySolution"
    configurations { "Debug", "Release" }
@@ -31,11 +31,11 @@ solution "MySolution"
 project "MyProject"
    kind "Makefile"
 
-   buildcommands { 
+   buildcommands {
       "make %{cfg.buildcfg}"
    }
 
-   rebuildcommands { 
+   rebuildcommands {
       "make %{cfg.buildcfg} rebuild"
    }
 

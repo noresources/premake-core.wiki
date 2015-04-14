@@ -10,7 +10,7 @@ Solutions define a common set of [build configurations and platforms](Configurat
 Solutions are defined using the [solution](solution) function. Most builds will need only a single solution, but you are free to create more if needed. Build configurations are specified using the [configurations](configurations) function and are required; see [Configurations and Platforms](Configurations_and_Platforms) for more information.
 
 ```
-#!lua
+
 solution "HelloWorld"
    configurations { "Debug", "Release" }
 ```
@@ -18,7 +18,7 @@ solution "HelloWorld"
 The solution name, provided as a parameter to the function, is used as the default file name of the generated solution file, so it is best to avoid special characters (spaces are okay). If you wish to use a different name use the [filename](filename) function to specify it.
 
 ```
-#!lua
+
 solution "Hello World"
    filename "Hello"
    configurations { "Debug", "Release" }
@@ -34,7 +34,7 @@ The primary purpose of a solution is to act as a container for projects. A *proj
 Projects are defined using the [project](project) function. You must create the containing solution first.
 
 ```
-#!lua
+
 solution "MySolution"
   configurations { "Debug", "Release" }
 
@@ -48,7 +48,7 @@ Each project specifies a *kind* which determines what kind of output is generate
 Each project also specifies which programming language it uses, such as C++ or C#. The [language](language) function is used to set this value.
 
 ```
-#!lua
+
 project "MyProject"
   kind "ConsoleApp"
   language "C++"
@@ -62,7 +62,7 @@ By default, Premake will place generated solution and project files in the same 
 You can change the output location using the [location](location) function.
 
 ```
-#!lua
+
 solution "MySolution"
   configurations { "Debug", "Release" }
   location "build"

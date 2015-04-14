@@ -11,7 +11,6 @@ An _option_ modifies the behavior of the action. For instance, the **dotnet** op
 From within your script, you can identify the current action with the [\_ACTION](_ACTION) global variable, a string value. You can check for an option using the [\_OPTIONS](_OPTIONS) table, which contains a list of key-value pairs. The key is the option identifier ("dotnet"), which references the command line value ("mono") or an empty string for valueless options.
 
 ```
-#!lua
 -- delete a file if the clean action is running
 if _ACTION == "clean" then
    -- do something
@@ -28,7 +27,6 @@ New command-line options are created using the [newoption](newoption) function, 
 Here is an option intended to force the use of OpenGL in a 3D application. It serves as a simple flag, and does not take any value.
 
 ```
-#!lua
 newoption {
    trigger     = "with-opengl",
    description = "Force the use of OpenGL for rendering, regardless of platform"
@@ -38,7 +36,6 @@ newoption {
 Note the commas after each key-value pair; this is required Lua syntax for a table. Once added to your script, the option will appear in the help text, and you may use the trigger as a keyword in your configuration blocks.
 
 ```
-#!lua
 configuration "with-opengl"
    links { "opengldrv" }
 
@@ -49,7 +46,6 @@ configuration "not with-opengl"
 The next example shows an option with a fixed set of allowed values. Like the example above, it is intended to allow the user to specify a 3D API.
 
 ```
-#!lua
 newoption {
    trigger     = "gfxapi",
    value       = "API",
@@ -72,7 +68,6 @@ As before, this new option will be integrated into the help text, along with a d
 Unlike the example above, you now use the _value_ as a keyword in your configuration blocks.
 
 ```
-#!lua
 configuration "opengl"
    links { "opengldrv" }
 
@@ -86,15 +81,12 @@ configuration "software"
 Or you could be more clever.
 
 ```
-#!lua
 links { _OPTIONS["gfxapi"] .. "drv" }
 ```
 
 In this example, you would also want to provide a default behavior for the case where no option is specified. You could place a bit of code like this anywhere in your script.
 
 ```
-#!lua
-
 if not _OPTIONS["gfxapi"] then
    _OPTIONS["gfxapi"] = "opengl"
 end
@@ -103,7 +95,6 @@ end
 As a last example of options, you may want to specify an option that accepts an unconstrained value, such as an output path. Just leave off the list of allowed values.
 
 ```
-#!lua
 newoption {
    trigger     = "outdir",
    value       = "path",
@@ -117,7 +108,6 @@ newoption {
 Actions are defined in much the same way as options, and can be as simple as this:
 
 ```
-#!lua
 newaction {
    trigger     = "install",
    description = "Install the software",

@@ -2,10 +2,10 @@ Managed C++ projects can now link against managed assemblies by explicitly speci
 
 
 ```
-#!lua
+
 
 links {
-   "System.dll", 
+   "System.dll",
    "../Libs/nunit.framework.dll",
    "gdi32"
 }

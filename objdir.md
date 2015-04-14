@@ -1,7 +1,7 @@
 The **objdir** function sets the directory where object and other intermediate files should be placed when building a project.
 
 ```
-#!lua
+
 objdir ("path")
 ```
 
@@ -25,7 +25,7 @@ Solutions, projects, and configurations.
 Use a directory named "obj" (the default) for intermediate files. Actual directories will be **obj/Debug** and **obj/Release**.
 
 ```
-#!lua
+
 solution "MySolution"
    configurations { "Debug", "Release" }
 
@@ -36,7 +36,7 @@ project "MyProject"
 Use a directory named "obj" (the default) for intermediate files. Actual directories will be **obj/Debug/x32**, **obj/Debug/x64**, **obj/Release/x32**, and**obj/Release/x64**.
 
 ```
-#!lua
+
 solution "MySolution"
    configurations { "Debug", "Release" }
    platforms { "x32", "x64" }
@@ -48,7 +48,7 @@ project "MyProject"
 Use tokens to reformat the path. Since the end result is unique, Premake will not append any extra directories. Actual directories will be **obj/x32_Debug**, **obj/x64_Debug**, **obj/x32_Release**, and**obj/x64_Release**.
 
 ```
-#!lua
+
 solution "MySolution"
    configurations { "Debug", "Release" }
    platforms { "x32", "x64" }
@@ -60,7 +60,7 @@ project "MyProject"
 Use the "!" prefix to force a specific directory using Visual Studio's provided environment variables instead of Premake tokens.
 
 ```
-#!lua
+
 solution "MySolution"
    configurations { "Debug", "Release" }
    platforms { "x32", "x64" }

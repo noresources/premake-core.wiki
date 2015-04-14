@@ -1,7 +1,7 @@
 Starts a "solution group", a virtual folder to contain one or more projects.
 
 {{{
-#!lua
+
 
 group "name"
 }}}
@@ -23,7 +23,7 @@ Solutions.
 == Examples ==
 
 {{{
-#!lua
+
 
 solution "MySolution"
 
