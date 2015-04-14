@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > linkoptions
-
----
-
-# linkoptions #
-
 The **linkoptions** function passes arguments directly to the linker command line without translation.
 
 ```lua

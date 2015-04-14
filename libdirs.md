@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > libdirs
-
----
-
-# libdirs #
-
 The **libdirs** function specifies the library search paths.
 
 ```lua

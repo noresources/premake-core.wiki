@@ -1,9 +1,3 @@
-[Home](Home) > [Scripting Reference](Scripting Reference) > defines
-
----
-
-# defines #
-
 The **defines** function adds preprocessor or compiler symbols to a project.
 
 ```lua

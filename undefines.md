@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > undefines
-
----
-
-# undefines #
-
 The **undefines** function removes preprocessor or compiler symbols from a project.
 
 ```lua

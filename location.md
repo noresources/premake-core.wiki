@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > location
-
----
-
-# location #
-
 The **location** function sets the destination directory for a generated solution or project file.
 
 ```lua

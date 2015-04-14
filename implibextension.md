@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > implibextension
-
----
-
-# implibextension #
-
 The **implibextension** function specifies the import library file extension. Import libraries are generated for Windows DLL projects.
 
 ```lua

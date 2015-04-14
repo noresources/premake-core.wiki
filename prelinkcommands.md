@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > prelinkcommands
-
----
-
-# prelinkcommands #
-
 The **prelinkcommands** function specifies shell commands to run after the source files have been compiled, but before the link step.
 
 ```lua

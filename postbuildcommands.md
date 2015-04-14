@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > postbuildcommands
-
----
-
-# postbuildcommands #
-
 The **postbuildcommands** function specifies shell commands to run after build is finished.
 
 ```lua

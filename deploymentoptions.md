@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > deploymentoptions
-
----
-
-# deploymentoptions #
-
 The **deploymentoptions** function passes arguments directly to the deployment tool command line without translation.
 
 ```lua

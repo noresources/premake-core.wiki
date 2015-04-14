@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > language
-
----
-
-# language #
-
 The **language** function sets the programming language used by a project.
 
 ```lua

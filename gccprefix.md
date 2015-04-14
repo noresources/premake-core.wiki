@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > gccprefix
-
----
-
-# gccprefix #
-
 The **gccprefix** function sets a prefix to be prepended to commands used by the GCC toolchain.
 
 ```lua

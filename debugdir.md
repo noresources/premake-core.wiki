@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > debugdir
-
----
-
-# debugdir #
-
 The **debugdir** function sets the working directory for the integrated debugger.
 
 ```lua

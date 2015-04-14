@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > imageoptions
-
----
-
-# imageoptions #
-
 The **imageoptions** function passes arguments directly to the image tool command line without translation.
 
 ```lua

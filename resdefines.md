@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > resdefines
-
----
-
-# resdefines #
-
 The **resdefines** function specifies preprocessor symbols for the resource compiler.
 
 ```lua

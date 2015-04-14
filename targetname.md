@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > targetname
-
----
-
-# targetname #
-
 The **targetname** function specifies the base file name for the compiled binary target.
 
 ```lua

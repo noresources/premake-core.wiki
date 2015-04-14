@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > targetprefix
-
----
-
-# targetprefix #
-
 The **targetprefix** function specifies the file name prefix for the compiled binary target.
 
 ```lua

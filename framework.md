@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > framework
-
----
-
-# framework #
-
 The **framework** function selects a .NET framework version.
 
 ```lua

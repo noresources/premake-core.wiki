@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > buildoptions
-
----
-
-# buildoptions #
-
 The **buildoptions** function passes arguments directly to the compiler command line without translation.
 
 ```lua

@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > resincludedirs
-
----
-
-# resincludedirs #
-
 The **resincludedirs** function specifies the include file search paths for the resource compiler.
 
 ```lua

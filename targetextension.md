@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > targetextension
-
----
-
-# targetextension #
-
 The **targetextension** function specifies the file extension for the compiled binary target.
 
 ```lua

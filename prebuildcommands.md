@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > prebuildcommands
-
----
-
-# prebuildcommands #
-
 The **prebuildcommands** function specifies shell commands to run before each build.
 
 ```lua

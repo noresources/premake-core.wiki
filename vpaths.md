@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > vpaths
-
----
-
-# vpaths #
-
 The **vpaths** function places files into groups or "virtual paths", rather than the default behavior of mirroring the filesystem in IDE-based projects. So you could, for instance, put all header files in a group called "Headers", no matter where they appeared in the source tree.
 
 ```lua

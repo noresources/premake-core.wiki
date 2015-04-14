@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > includedirs
-
----
-
-# includedirs #
-
 The **includedirs** function specifies the include file search paths.
 
 ```lua

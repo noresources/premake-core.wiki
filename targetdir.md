@@ -1,9 +1,3 @@
-[Home](Home) > [Project API](Project API) > targetdir
-
----
-
-# targetdir #
-
 The **targetdir** function sets the destination directory for the compiled binary target.
 
 ```lua
