@@ -1,7 +1,7 @@
 The **include** function looks for an executes another script file, if it hasn't been run previously.
 
 ```
-
+#!lua
 include("path")
 ```
 
@@ -19,7 +19,7 @@ Any values returned by the included script are passed through to the caller.
 ## Examples ##
 
 ```
-
+#!lua
 -- runs "src/MyApplication/premake5.lua"
 include "src/MyApplication"
 

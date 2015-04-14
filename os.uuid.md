@@ -2,7 +2,7 @@ The **os.uuid** function returns a [Universally Unique Identifier](http://en.wik
 
 
 ```
-
+#!lua
 
 id = os.uuid(name)
 ```

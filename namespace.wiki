@@ -1,7 +1,7 @@
-The **namespace** function sets the root namespace of a project.
+The **namespace** function sets the root namespace of a project. 
 
 {{{
-
+#!lua
 namespace ("name")
 }}}
 
@@ -20,7 +20,7 @@ Projects.
 === Examples ===
 
 {{{
-
+#!lua
 project "MyProject"
    namespace "MyCompany.MyProject"
 }}}

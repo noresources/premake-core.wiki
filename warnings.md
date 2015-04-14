@@ -1,7 +1,7 @@
 The **warnings** function controls the number of warnings that are shown by the compiler.
 
 ```
-
+#!lua
 warnings "value"
 ```
 
@@ -28,6 +28,6 @@ Premake 5.0.
 ## Examples ##
 
 ```
-
+#!lua
 warnings "Extra"
 ```

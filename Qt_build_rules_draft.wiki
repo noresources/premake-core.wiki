@@ -1,7 +1,7 @@
 //Note: this is a user **proposal**, and does not correspond to the actually implemented syntax.//
 
 {{{
-
+#!lua
 --
 -- Header files which contain Q_OBJECT macro are "compiled" to moc_*.cpp files which
 -- are just plain C++ sources containing some meta-object code and all needed includes
@@ -12,7 +12,7 @@ buildrule {
     filematcher = premake.qt.ismocableheader, -- function defined in qt-support.lua
     dependencies = {},
     commands = {
-        -- cfg.mocflags = cxxflags
+        -- cfg.mocflags = cxxflags 
         -- + "-D__APPLE__ -D__GNUC__" on Mac
         -- + "-nw" if need to silence warnings (e.g. about empty output files)
         '%(cfg.qtbin)/moc %(cfg.mocflags) -o %(rule.outputs[1]) %(file.fullpath)'

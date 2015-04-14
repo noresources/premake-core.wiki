@@ -1,6 +1,7 @@
 The **debug.prompt** function opens a REPL (replace-eval-print loop) prompt where you can enter and evaluate Lua commands against the current script environment.
 
 ```
+#!lua
 debug.prompt()
 ```
 

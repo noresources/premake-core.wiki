@@ -1,6 +1,7 @@
 The **configurations** function specifies the set of build configurations, such as "Debug" and "Release", for a solution or project
 
 ```
+#!lua
 configurations { "names" }
 ```
 
@@ -25,6 +26,7 @@ Premake 4.0 or later.
 Specify debug and release configurations for a solution.
 
 ```
+#!lua
 solution "MySolution"
   configurations { "Debug", "Release" }
 ```
@@ -32,6 +34,7 @@ solution "MySolution"
 Add additional configurations for a dynamic link library version.
 
 ```
+#!lua
 configurations { "Debug", "Release", "DebugDLL", "ReleaseDLL" }
 ```
 

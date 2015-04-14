@@ -1,7 +1,7 @@
 The **pchheader** function specifies the #include form of the precompiled header file name.
 
 ```
-
+#!lua
 pchheader ("name.h")
 ```
 
@@ -19,7 +19,7 @@ See [Precompiled Headers](Precompiled_Headers) for more information.
 ...specify the header in your script like this, even if the file itself is located on a different path relative to the project (and presumably found at compile time via the include file search paths):
 
 ```
-
+#!lua
 pchheader "myproject.h"
 ```
 

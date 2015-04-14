@@ -2,7 +2,7 @@ The **filename** function sets the name of the generated solution or project fil
 function to completely control the generated file destination.
 
 {{{
-
+#!lua
 filename ("name")
 }}}
 
@@ -21,7 +21,7 @@ Solutions and projects.
 Change the solution name to "Master".
 
 {{{
-
+#!lua
 solution "MySolution"
   filename "Master"
 }}}
@@ -29,7 +29,7 @@ solution "MySolution"
 If you plan to build with multiple tools from the same source tree you might want to split up the project files by toolset. The _ACTION global variable contains the current toolset identifier, as specified on the command line.
 
 {{{
-
+#!lua
 solution "MySolution"
    filename "MySolution_%{_ACTION or ''}"
 }}}

@@ -5,6 +5,7 @@ A *configuration* is a collection of settings to apply to a build, including fla
 The [previous examples](Your_First_Script) showed how to specify build configurations.
 
 ```
+#!lua
 solution "MySolution"
    configurations { "Debug", "Release" }
 ```
@@ -12,6 +13,7 @@ solution "MySolution"
 You are not limited to these names, but can use whatever makes sense to your software project and build environment. For instance, if your project can be built as both as both static or shared libraries, you might use this instead:
 
 ```
+#!lua
 solution "MySolution"
    configurations { "Debug", "DebugDLL", "Release", "ReleaseDLL" }
 ```
@@ -19,6 +21,7 @@ solution "MySolution"
 It is important to note that these names have no meaning in and of themselves, and that you can use whatever names you like.
 
 ```
+#!lua
 solution "MySolution"
    configurations { "Froobniz", "Fozbat", "Cthulhu" }
 ```
@@ -26,6 +29,7 @@ solution "MySolution"
 The meaning of the build configuration depends on the settings you apply to it, as shown in [the earlier examples](Your_First_Script).
 
 ```
+#!lua
 solution "HelloWorld"
    configurations { "Debug", "Release" }
 
@@ -46,6 +50,7 @@ The [Filters](Filters) section will cover this in more detail.
 "Platforms" is a bit of a misnomer here; once again I am following the Visual Studio nomenclature. Really, platforms are just another set of build configuration names, providing another axis on which to configure your project.
 
 ```
+#!lua
 configurations { "Debug", "Release" }
 platforms { "Win32", "Win64", "Xbox360" }
 ```
@@ -55,6 +60,7 @@ Once set, your listed platforms will appear in the Platforms list of your IDE. S
 Just like the build configurations, the platform names have no meaning on their own. You provide meaning by applying settings using the [filter](filter) function.
 
 ```
+#!lua
 configurations { "Debug", "Release" }
 platforms { "Win32", "Win64", "Xbox360" }
 
@@ -75,6 +81,7 @@ Unlike build configurations, platforms are completely optional. If you don't nee
 Platforms are just another form of build configuration. You can use all of the same settings, and the same scoping rules apply. You can use the [system()](system) and [architecture()](architecture) settings without platforms, and you can use otherwise non-platform settings in a platform configuration. If you've ever done build configurations like "Debug Static", "Debug DLL", "Release Static", and "Release DLL", platforms can really simplify things.
 
 ```
+#!lua
 configurations { "Debug", "Release" }
 platforms { "Static", "DLL" }
 
@@ -91,6 +98,7 @@ filter { "platforms:DLL" }
 Configurations and platform lists may now be specified per-project. As an example, a project that should build for Windows, but not for a game console, can remove that platform:
 
 ```
+#!lua
 solution "MySolution"
     configurations { "Debug", "Release" }
     platforms { "Windows", "PS3" }
@@ -102,6 +110,7 @@ project "MyProject"
 A related feature, configuration maps, translate a solution-level configuration to project-level values, allowing projects with different configuration and platform lists to be combined in a single solution. For example, a unit test library might be configured with the generic debug and release configurations.
 
 ```
+#!lua
 project "UnitTest"
     configurations { "Debug", "Release" }
 
@@ -110,6 +119,7 @@ project "UnitTest"
 To reuse that test project in a solution which contains a more complex set of configurations, create a mapping from the solution's configurations to the corresponding project configuration.
 
 ```
+#!lua
 solution "MySolution"
     configurations { "Debug", "Development", "Profile", "Release" }
 

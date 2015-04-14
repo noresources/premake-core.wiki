@@ -1,7 +1,7 @@
 The `toolset` function choose the compiler, linker, etc. whicha re used to build a project or configuration.
 
 ```
-
+#!lua
 toolset ("identifier")
 ```
 

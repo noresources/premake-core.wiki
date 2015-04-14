@@ -8,7 +8,7 @@ I assume you've already read [[http://industriousone.com/premake-quick-start|Pre
 
 === Simple Qt project ===
 {{{
-
+#!lua
 require "qt-support"
 
 solution "MyApplication"
@@ -35,7 +35,7 @@ solution "MyApplication"
 
 * Keyword **uses** allows you to add Qt modules to your project. It works almost like "QT" variable in QMake:  dependent modules are loaded automatically, e.g. in this example you don't need to explicitly add QtCore, because QtXml requires it. On the other hand, kind of project is "WindowedApp", so QtGui is also added automatically. If you don't need anything except QtCore (and QtGui for WindowedApp), just type
 {{{
-
+#!lua
 uses "Qt"
 }}}
 * You place your *.ui and *.qrc files into **files**, like your C++ sources and headers. Everything else will be done automagically (moc will be called for headers with "Q_OBJECT" inside and source files including "sourcename.moc", ui and qrc files will be processed with uic and rcc, respectively)

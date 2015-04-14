@@ -26,29 +26,29 @@ Additional APIs you can use in your Qt solutions and projects.
 ==== uses ====
 Function **uses** specifies a list of Qt modules to use. Module dependencies are satisfied automatically.
 {{{
-
+#!lua
 uses { "QtNetwork", "QtXml" }
 }}}
 
 Available modules:
 * **Qt** - special module: expands to { "QtCore", "QtGui" } if project **kind** is "WindowedApp", "QtCore" otherwise.
-* **QtCore**
-* **QtGui**
-* **QtDeclarative**
-* **QtHelp**
-* **QtMultimedia**
-* **QtNetwork**
-* **QtOpenGL**
-* **QtOpenVG**
-* **QtScript**
-* **QtScriptTools**
-* **QtSql**
-* **QtSvg**
-* **QtTest**
-* **QtUiTools**
-* **QtXml**
-* **QtXmlPatterns**
-* **QtWebKit**
+* **QtCore** 
+* **QtGui** 
+* **QtDeclarative** 
+* **QtHelp** 
+* **QtMultimedia** 
+* **QtNetwork** 
+* **QtOpenGL** 
+* **QtOpenVG** 
+* **QtScript** 
+* **QtScriptTools** 
+* **QtSql** 
+* **QtSvg** 
+* **QtTest** 
+* **QtUiTools** 
+* **QtXml** 
+* **QtXmlPatterns** 
+* **QtWebKit** 
 * **Qt3Support**
 
 **Applies To**: Solutions, projects, and configurations.
@@ -89,7 +89,7 @@ List of used Qt plugins: keys should be names of plugin directories, and values 
 
 Example:
 {{{
-
+#!lua
 qtplugins {
     imageformats = { "qgif", "qjpeg", "qmng" }
 }

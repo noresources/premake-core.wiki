@@ -1,7 +1,7 @@
 The **flags** function specifies build flags to modify the compiling or linking process.
 
 ```
-
+#!lua
 flags { "flag_list" }
 ```
 
@@ -74,7 +74,7 @@ Unless otherwise noted, Premake 4.0 or later.
 A common configuration: enable debugging symbols in the Debug configuration, and optimize the Release configuration.
 
 ```
-
+#!lua
 -- Turn off C++ features
 flags { "NoExceptions", "NoRTTI" }
 

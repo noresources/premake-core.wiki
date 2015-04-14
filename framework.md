@@ -7,7 +7,7 @@
 The **framework** function selects a .NET framework version.
 
 ```
-
+#!lua
 framework ("version")
 ```
 
@@ -33,6 +33,6 @@ Solutions and projects.
 Use the .NET 3.0 Framework.
 
 ```
-
+#!lua
 framework "3.0"
 ```

@@ -1,7 +1,7 @@
 The **locale** function specifies the target locale for the resources in a particular configuration.
 
 ```
-
+#!lua
 locale "code"
 ```
 
@@ -22,6 +22,6 @@ Premake 5.0.
 ## Examples ##
 
 ```
-
+#!lua
 locale "en-GB"
 ```

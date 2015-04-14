@@ -1,6 +1,8 @@
 The **cleancommands** function specifies one or more shell commands to be executed to clean a [Makefile project](Makefile_Projects).
 
 ```
+#!lua
+
 cleancommands { "commands" }
 ```
 
@@ -21,17 +23,19 @@ Premake 5.0 or later.
 Use a [Makefile project](Makefile_Projects) to execute an external makefile.
 
 ```
+#!lua
+
 solution "MySolution"
    configurations { "Debug", "Release" }
 
 project "MyProject"
    kind "Makefile"
 
-   buildcommands {
+   buildcommands { 
       "make %{cfg.buildcfg}"
    }
 
-   rebuildcommands {
+   rebuildcommands { 
       "make %{cfg.buildcfg} rebuild"
    }
 

@@ -1,7 +1,7 @@
 The **forceusings** function applies one or more "forced using" files to the project; these includes behave as it they had been injected into the first line of each source file in the project.
 
 {{{
-
+#!lua
 forceusings  { "files" }
 }}}
 
@@ -16,6 +16,6 @@ Solutions, projects, and configurations.
 === Examples ===
 
 {{{
-
+#!lua
 forceusings { "stdafx.h" }
 }}}

@@ -1,7 +1,7 @@
 The **nativewchar** function enables or disables native wchar (wide character) support by the compiler.
 
 ```
-
+#!lua
 nativewchar "value"
 ```
 
@@ -28,6 +28,6 @@ Premake 5.0.
 ## Examples ##
 
 ```
-
+#!lua
 nativewchar "Off"
 ```

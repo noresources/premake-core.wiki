@@ -1,7 +1,7 @@
 The **pchsource** function specifies the C/C++ source code file which controls the compilation of the header.
 
 ```
-
+#!lua
 pchsource ("sourcefile.cpp")
 ```
 
