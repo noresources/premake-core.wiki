@@ -6,8 +6,7 @@
 
 The **resoptions** function passes arguments directly to the resource compiler command line without translation.
 
-```
-#!lua
+```lua
 resoptions { "options" }
 ```
 
@@ -25,8 +24,7 @@ Solutions, projects, configurations
 
 Use `pkg-config` style configuration when building on Linux with GCC. Build options are always compiler specific and should be targeted to a particular toolset.
 
-```
-#!lua
+```lua
 configuration { "linux", "gmake" }
   resoptions { "`wx-config --cxxflags`", "-ansi", "-pedantic" }
 ```

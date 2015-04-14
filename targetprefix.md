@@ -6,8 +6,7 @@
 
 The **targetprefix** function specifies the file name prefix for the compiled binary target.
 
-```
-#!lua
+```lua
 targetprefix ("prefix")
 ```
 
@@ -30,14 +29,12 @@ Solutions, projects, and configurations.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 targetprefix "plugin"
 ```
 
 The prefix may also be set to an empty string for no prefix.
 
-```
-#!lua
+```lua
 targetprefix ""
 ```

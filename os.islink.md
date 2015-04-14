@@ -1,8 +1,7 @@
 The **os.islink** function determines if the given path is a symlink or reparse point.
 
 
-```
-#!lua
+```lua
 os.islink(path)
 ```
 

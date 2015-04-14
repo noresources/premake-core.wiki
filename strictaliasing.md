@@ -1,7 +1,6 @@
 The **strictaliasing** function sets the level of allowed pointer aliasing.
 
-```
-#!lua
+```lua
 strictaliasing "value"
 ```
 
@@ -28,7 +27,6 @@ Premake 5.0.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 strictaliasing "Level1"
 ```

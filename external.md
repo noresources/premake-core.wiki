@@ -1,7 +1,6 @@
 The **external** function provides a way to reference projects that were created manually, or outside of Premake.
 
-```
-#!lua
+```lua
 external ("project")
 ```
 The external() function behaves the same as project(), taking a name argument that is used as the project's file name.
@@ -16,8 +15,7 @@ Premake 5.0 or later; currently Visual Studio only.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 external "MyExternalProject"
    location "build/MyExternalProject"
    uuid "57940020-8E99-AEB6-271F-61E0F7F6B73B"

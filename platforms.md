@@ -1,7 +1,6 @@
 The **platforms** function specifies a set of build platforms, which act as another configuration axis when building.
 
-```
-#!lua
+```lua
 platforms { "names" }
 ```
 
@@ -23,8 +22,7 @@ Premake 5.0 or later.
 
 Specify debug and release configurations for a solution, with static and shared library "platforms" in 32- and 64-bit variations.
 
-```
-#!lua
+```lua
 solution "MySolution"
   configurations { "Debug", "Release" }
   platforms { "Static32", "Shared32", "Static64", "Shared64" }

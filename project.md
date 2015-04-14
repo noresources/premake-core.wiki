@@ -1,7 +1,6 @@
 The **project** function creates a new project, and makes it the active configuration scope.
 
-```
-#!lua
+```lua
 project ("name")
 ```
 
@@ -23,8 +22,7 @@ By default, the project name will be used as the file name of the generated proj
 
 Create a new project named "MyProject". Note that a solution must exist to contain the project. The indentation is for readability and is optional.
 
-```
-#!lua
+```lua
 solution "MySolution"
    configurations { "Debug", "Release" }
 

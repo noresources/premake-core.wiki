@@ -8,8 +8,7 @@ Currently, Premake modules don't exist, really. I'm trying to change that. I wou
 
 Modules are simply Lua scripts. You enable them for your project by including them at the top of your script. For instance, you could use Andrew Gough's excellent D language extension (which doesn't exist yet) by simply adding this line to the top of your script:
 
-```
-#!lua
+```lua
 include 'd'
 ```
 
@@ -23,8 +22,7 @@ If your module depends on other modules, include those at the top of the file.
 
 If you plan to expose functions for other modules to use, create a namespace for them.
 
-```
-#!lua
+```lua
 -- include any dependencies first
 include 'monodevelop'
 
@@ -40,8 +38,7 @@ end
 
 Now you need to deep dive the Premake source code. Find the function that you want to replace or extend. Use premake.override() to replace it. Here is an example of overriding the Visual Studio C++ preprocessor definitions element:
 
-```
-#!lua
+```lua
 premake.override(premake.vstudio.vc2010, 'preprocessorDefinitions', function(base, cfg, defines)
 
    -- if my conditions are met, add something to the list of defines
@@ -51,7 +48,7 @@ premake.override(premake.vstudio.vc2010, 'preprocessorDefinitions', function(bas
 
    -- call the base implementation to output the element
    base(cfg, defines)
-      
+
 end)
 ```
 

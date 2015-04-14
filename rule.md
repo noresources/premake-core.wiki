@@ -1,7 +1,6 @@
 The **rule** function creates a new custom rule, and makes it the active configuration scope.
 
-```
-#!lua
+```lua
 rule ("name")
 ```
 
@@ -20,8 +19,7 @@ By default, the rule name will be used as the file name of the generated rule fi
 
 Create a new rule named "luac". For a more complete example, see [Custom Rules](Custom_Rules).
 
-```
-#!lua
+```lua
 rule "luac"
   fileExtension ".lua"
 

@@ -1,7 +1,6 @@
 The **floatingpoint** function specifies the style of floating point math which should be used.
 
-```
-#!lua
+```lua
 floatingpoint "value"
 ```
 
@@ -27,8 +26,7 @@ Premake 5.0.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 floatingpoint "Fast"
 ```
 

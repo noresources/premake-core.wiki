@@ -1,9 +1,7 @@
 Specify one or more non-linking project build order dependencies.
 
 
-```
-#!lua
-
+```lua
 dependson { "project1", "project2", ... }
 ```
 

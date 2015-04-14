@@ -1,7 +1,6 @@
 The **cleanExtensions** function specifies one or more file extensions to find and remove when cleaning the project.
 
-```
-#!lua
+```lua
 cleanExtensions { ".ext1", ".ext2" }
 ```
 
@@ -23,7 +22,6 @@ Premake 5.0 or later.
 
 Remove .zip files from the output directory when cleaning.
 
-```
-#!lua
+```lua
 cleanExtensions { ".zip" }
 ```

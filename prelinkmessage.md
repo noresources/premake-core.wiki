@@ -1,7 +1,6 @@
 The **prelinkmessage** function specifies a message to display to the user before starting execution of any specified [pre-link commands](prelinkcommands).
 
-```
-#!lua
+```lua
 prelinkmessage ("message")
 ```
 
@@ -15,8 +14,7 @@ Project configurations.
 
 ### Examples ###
 
-```
-#!lua
+```lua
 project "MyProject"
    prelinkcommands { "copy dependencies/*.lib bin" }
    prelinkmessage "Copying dependencies..."

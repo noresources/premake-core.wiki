@@ -1,9 +1,7 @@
 The **os.uuid** function returns a [Universally Unique Identifier](http://en.wikipedia.org/wiki/UUID).
 
 
-```
-#!lua
-
+```lua
 id = os.uuid(name)
 ```
 

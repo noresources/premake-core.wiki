@@ -1,7 +1,6 @@
 You add files—source code, resources, and so on—to your project using the [files](files) function.
 
-```
-#!lua
+```lua
 files {
    "hello.h",  -- you can specify exact names
    "*.c",      -- or use a wildcard...
@@ -13,8 +12,7 @@ You can use wildcards in the file patterns to match a set of files. The wildcard
 
 Files located in other directories should be specified relative to the script file. For example, if the script is located at **myproject/build** and the source files are at **myproject/src**, the files should be specified as
 
-```
-#!lua
+```lua
 files { "../src/*.cpp" }
 ```
 
@@ -24,24 +22,21 @@ Paths should always use the forward slash **/** as a separator; Premake will tra
 
 Sometimes you want most, but not all, of the files in a directory. In that case, use the [removefiles()](Removing_Values) function to mask out those few exceptions.
 
-```
-#!lua
+```lua
 files { "*.c" }
 removefiles { "a_file.c", "another_file.c" }
 ```
 
 Excludes may also use wildcards.
 
-```
-#!lua
+```lua
 files { "**.c" }
 removefiles { "tests/*.c" }
 ```
 
 Sometimes you may want to exclude all the files in a particular directory, but aren't sure where that directory will fall in the source tree.
 
-```
-#!lua
+```lua
 files { "**.c" }
 removefiles { "**/Win32Specific/**" }
 ```

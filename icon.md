@@ -1,7 +1,6 @@
 The **icon** function specifies the application icon resource.
 
-```
-#!lua
+```lua
 icon ("name")
 ```
 
@@ -17,8 +16,7 @@ Projects.
 
 ### Examples ###
 
-```
-#!lua
+```lua
 project "MyProject"
    icon "MyProject.ico"
 ```

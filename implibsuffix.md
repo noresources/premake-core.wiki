@@ -6,8 +6,7 @@
 
 The **implibsuffix** function specifies a file name suffix for the import library base file name. Import libraries are generated for Windows DLL projects.
 
-```
-#!lua
+```lua
 implibsuffix ("suffix")
 ```
 
@@ -28,8 +27,7 @@ Solutions, projects, and configurations.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 -- Add "-d" to debug versions of files
 configuration "Debug"
    implibsuffix "-d"

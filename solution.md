@@ -1,7 +1,6 @@
 The **solution** function creates a new solution, and make it the active configuration scope.
 
-```
-#!lua
+```lua
 solution ("name")
 ```
 
@@ -19,9 +18,8 @@ By default, the project name will be used as the file name of the generated proj
 
 ### Examples ###
 
-Create a new solution named "MySolution", with debug and release build configurations. 
-```
-#!lua
+Create a new solution named "MySolution", with debug and release build configurations.
+```lua
 solution "MySolution"
    configurations { "Debug", "Release" }
 ```

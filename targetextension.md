@@ -6,8 +6,7 @@
 
 The **targetextension** function specifies the file extension for the compiled binary target.
 
-```
-#!lua
+```lua
 targetextension ("ext")
 ```
 
@@ -30,7 +29,6 @@ Solutions, projects, and configurations.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 targetextension ".zmf"
 ```

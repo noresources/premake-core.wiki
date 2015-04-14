@@ -1,7 +1,6 @@
 The **clr** function enables Microsoft's Common Language Runtime for a project or configuration.
 
-```
-#!lua
+```lua
 clr "value"
 ```
 
@@ -33,8 +32,7 @@ Premake 5.0.
 
 Set up a managed C++ project.
 
-```
-#!lua
+```lua
 project "MyProject"
   kind "ConsoleApp"
   language "C++"
@@ -43,8 +41,7 @@ project "MyProject"
 
 Enable unsafe code in a C# project.
 
-```
-#!lua
+```lua
 project "MyProject"
   kind "ConsoleApp"
   language "C#"

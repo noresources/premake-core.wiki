@@ -6,8 +6,7 @@
 
 The **postbuildcommands** function specifies shell commands to run after build is finished.
 
-```
-#!lua
+```lua
 postbuildcommands { "commands" }
 ```
 
@@ -26,11 +25,10 @@ Solutions, projects, and configurations.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 configuration "windows"
    postbuildcommands { "copy default.config bin\\project.config" }
- 
+
 configuration "not windows"
    postbuildcommands { "cp default.config bin/project.config" }
 ```

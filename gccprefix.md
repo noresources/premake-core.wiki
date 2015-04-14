@@ -6,8 +6,7 @@
 
 The **gccprefix** function sets a prefix to be prepended to commands used by the GCC toolchain.
 
-```
-#!lua
+```lua
 gccprefix ("prefix")
 ```
 
@@ -32,7 +31,6 @@ The current project gccprefix, or nil if no gccprefix has been set.
 
 Set a GCC prefix to be prepended to the compiler tools.
 
-```
-#!lua
+```lua
 gccprefix "powerpc-eabi-"
 ```

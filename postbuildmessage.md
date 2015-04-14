@@ -1,7 +1,6 @@
 The **postbuildmessage** function specifies a message to display to the user before starting execution of any specified [post-build commands](postbuildcommands).
 
-```
-#!lua
+```lua
 postbuildmessage ("message")
 ```
 
@@ -15,8 +14,7 @@ Project configurations.
 
 ### Examples ###
 
-```
-#!lua
+```lua
 project "MyProject"
    postbuildcommands { "copy dependencies/*.lib bin" }
    postbuildmessage "Copying dependencies..."

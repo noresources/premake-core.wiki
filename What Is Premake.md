@@ -3,8 +3,7 @@ Premake is a command line utility which reads a scripted definition of a softwar
 
 -----------------------------------------
 
-```
-#!lua
+```lua
 solution "MySolution"
    configurations { "Debug", "Release" }
 

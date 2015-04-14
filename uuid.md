@@ -6,8 +6,7 @@
 
 The **uuid** function sets the [Universally Unique Identifier](http://en.wikipedia.org/wiki/UUID) (UUID) for a project.
 
-```
-#!lua
+```lua
 uuid ("project_uuid")
 ```
 
@@ -31,7 +30,6 @@ The current project UUID, or nil if no UUID has been set.
 
 Set the UUID for a current project.
 
-```
-#!lua
+```lua
 uuid "BE2461B7-236F-4278-81D3-F0D476F9A4C0"
 ```

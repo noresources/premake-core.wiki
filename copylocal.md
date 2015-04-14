@@ -1,7 +1,6 @@
 The **copylocal** function specifies a list of libraries or assembly references which should be copied to the target directory as part of the build. Refer to the Visual Studio C# project feature of the same name.
 
-```
-#!lua
+```lua
 copylocal { "libraries" }
 ```
 
@@ -25,23 +24,20 @@ Premake 5.0 and later. This feature is currently only supported for Visual Studi
 
 Copy only the **Renderer** and **Physics** assemblies to the target directory; do not copy **nunit.framework**. Note that the links may refer to project or assembly references.
 
-```
-#!lua
+```lua
 links { "Renderer", "Physics", "nunit.framework" }
 copylocal { "Renderer", "Physics" }
 ```
 
 The link should be specified in exactly the same way in both **links()** and **copylocal()**.
 
-```
-#!lua
+```lua
 links { "Renderer", "../ThirdParty/nunit.framework" }
 copylocal { "../ThirdParty/nunit.framework" }
 ```
 
 If you want to prevent any assemblies from being copied, use the **NoLocalCopy** flag instead.
 
-```
-#!lua
+```lua
 flags { "NoCopyLocal" }
 ```

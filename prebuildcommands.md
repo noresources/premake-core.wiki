@@ -6,8 +6,7 @@
 
 The **prebuildcommands** function specifies shell commands to run before each build.
 
-```
-#!lua
+```lua
 prebuildcommands { "commands" }
 ```
 
@@ -26,11 +25,10 @@ Solutions, projects, and configurations.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 configuration "windows"
    prebuildcommands { "copy default.config bin\\project.config" }
- 
+
 configuration "not windows"
    prebuildcommands { "cp default.config bin/project.config" }
 ```

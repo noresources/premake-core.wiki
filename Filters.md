@@ -2,8 +2,7 @@ Premake's filter system allows you target build settings to the exact configurat
 
 Here is an example which sets a preprocessor symbol named "DEBUG" in a solution's "Debug" build configuration, and "NDEBUG" in the Release configuration.
 
-```
-#!lua
+```lua
 solution "MySolution"
    configurations { "Debug", "Release" }
 
@@ -18,8 +17,7 @@ Filters are always made up of two parts: a *prefix* that specifies which field i
 
 Filters follow Premake's pseudo-declarative style for its scripts: calling filter() makes that filter condition "active". All settings which subsequently appear in the script will filtered by this condition until a new filter or container (solution, project) is activated.
 
-```
-#!lua
+```lua
 -- All of these settings will appear in the Debug configuration
 filter "configurations:Debug"
   defines { "DEBUG" }

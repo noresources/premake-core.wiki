@@ -6,8 +6,7 @@
 
 The **vpaths** function places files into groups or "virtual paths", rather than the default behavior of mirroring the filesystem in IDE-based projects. So you could, for instance, put all header files in a group called "Headers", no matter where they appeared in the source tree.
 
-```
-#!lua
+```lua
 vpaths { ["group"] = "pattern(s)" }
 ```
 
@@ -27,45 +26,39 @@ A list of key/value pairs, specified with Lua's standard syntax, which map file 
 
 Place all header files into a virtual path called "Headers". Any directory information is removed, so a path such as **src/lua/lua.h** will appear in the IDE as **Headers/lua.h**.
 
-```
-#!lua
+```lua
 vpaths { ["Headers"] = "**.h" }
 ```
 
 You may also specify multiple file patterns using the table syntax.
 
-```
-#!lua
-vpaths { 
-   ["Headers"] = { "**.h", "**.hxx", "**.hpp" } 
+```lua
+vpaths {
+   ["Headers"] = { "**.h", "**.hxx", "**.hpp" }
 }
 ```
 
 It is also possible to include the file's path in the virtual group. Using the same example as above, this rule will appear in the IDE as **Headers/src/lua/lua.h**.
 
-```
-#!lua
+```lua
 vpaths { ["Headers/*"] = "**.h" }
 ```
 
 Any directory information explicitly provided in the pattern will be removed from the replacement. This rule will appear in the IDE as **Headers/lua/lua.h**.
 
-```
-#!lua
+```lua
 vpaths { ["Headers/*"] = "src/**.h" }
 ```
 
 You can also use virtual paths to remove extra directories from the IDE. For instance, this rule will cause the previous example to appear as **lua/lua.h**, removing the **src** part of the path from *all* files.
 
-```
-#!lua
+```lua
 vpaths { ["*"] = "src" }
 ```
 
 And of course, you can specify more than one rule at a time.
 
-```
-#!lua
+```lua
 vpaths {
    ["Headers"] = "**.h",
    ["Sources/*"] = {"**.c", "**.cpp"},

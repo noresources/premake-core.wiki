@@ -6,8 +6,7 @@
 
 The **targetdir** function sets the destination directory for the compiled binary target.
 
-```
-#!lua
+```lua
 targetdir ("path")
 ```
 
@@ -32,13 +31,12 @@ Solutions, projects, and configurations.
 
 This project separates its compiled output by configuration type.
 
-```
-#!lua
+```lua
 project "MyProject"
- 
+
   configuration "Debug"
     targetdir "bin/debug"
- 
+
   configuration "Release"
     targetdir "bin/release"
 ```

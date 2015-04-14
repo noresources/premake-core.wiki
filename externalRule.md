@@ -1,7 +1,6 @@
 The **externalRule** function provides a way to reference rules that were created manually, outside of Premake.
 
-```
-#!lua
+```lua
 externalRule ("ruleName")
 ```
 
@@ -20,8 +19,7 @@ Premake 5.0 or later; currently Visual Studio only.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 externalRule "luac"
   location "../rules"
   filename "lua-to-c"

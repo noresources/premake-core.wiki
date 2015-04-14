@@ -1,7 +1,6 @@
 The **includeExternal** function evaluates a script, and marks any containers created by that script as external.
 
-```
-#!lua
+```lua
 includeExternal("path")
 ```
 

@@ -6,8 +6,7 @@
 
 The **imageoptions** function passes arguments directly to the image tool command line without translation.
 
-```
-#!lua
+```lua
 imageoptions { "options" }
 ```
 

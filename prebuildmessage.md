@@ -1,7 +1,6 @@
 The **prebuildmessage** function specifies a message to display to the user before starting execution of any specified [pre-build commands](prebuildcommands).
 
-```
-#!lua
+```lua
 prebuildmessage ("message")
 ```
 
@@ -15,8 +14,7 @@ Project configurations.
 
 ### Examples ###
 
-```
-#!lua
+```lua
 project "MyProject"
    prebuildcommands { "copy dependencies/*.lib bin" }
    prebuildmessage "Copying dependencies..."

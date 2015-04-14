@@ -6,8 +6,7 @@
 
 The **implibname** function specifies the import library base file name. Import libraries are generated for Windows DLL projects.
 
-```
-#!lua
+```lua
 implibname ("name")
 ```
 
@@ -30,7 +29,6 @@ Solutions, projects, and configurations.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 implibname "mytarget"
 ```

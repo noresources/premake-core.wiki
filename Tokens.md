@@ -6,8 +6,7 @@ Tokens come in two varieties: *value tokens*, and *command tokens*.
 
 Value tokens are expressions wrapped in a %{} sequence. Tokens have access to one or more context objects, depending on their scope within the project: sln, prj, cfg, and file. You can access all of the fields of these context objects within the token.
 
-```
-#!lua
+```lua
 %{sln.name}
 %{prj.location}
 %{cfg.targetdir}
@@ -15,8 +14,7 @@ Value tokens are expressions wrapped in a %{} sequence. Tokens have access to on
 
 The contents of the %{} are run through loadstring() and executed at token-replacement time, so more complex replacements can be used. You can access any global value.
 
-```
-#!lua
+```lua
 %{sln.name:gsub(' ', '_')}
 ```
 
@@ -24,8 +22,7 @@ You can use sln, prj, cfg, and file to represent the current solution, project, 
 
 Some known tokens (feel free to add more as you use them):
 
-```
-#!lua
+```lua
 sln.name
 
 prj.name
@@ -64,8 +61,7 @@ target.suffix
 
 Command tokens represent a system level command in a platform-neutral way.
 
-```
-#!lua
+```lua
 postbuildcommands {
 	"{COPY} file1.txt file2.txt"
 }

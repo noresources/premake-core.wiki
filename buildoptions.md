@@ -6,8 +6,7 @@
 
 The **buildoptions** function passes arguments directly to the compiler command line without translation.
 
-```
-#!lua
+```lua
 buildoptions { "options" }
 ```
 
@@ -25,8 +24,7 @@ Solutions, projects, and configurations.
 
 Use `pkg-config` style configuration when building on Linux with GCC. Build options are always compiler specific and should be targeted to a particular toolset.
 
-```
-#!lua
+```lua
 configuration { "linux", "gmake" }
   buildoptions { "`wx-config --cxxflags`", "-ansi", "-pedantic" }
 ```

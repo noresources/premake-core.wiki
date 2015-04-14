@@ -14,20 +14,4 @@ $ git clone https://github.com/premake/premake-core.wiki.git
 
 Wiki pages are normal files, with the .wiki extension. You can edit them locally, as well as creating new ones.
 
-### Syntax highlighting ###
-
-You can also highlight snippets of text, we use the excellent [Pygments](http://www.pygments.org/) library.
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-	formatter = lambda t: "funky"+t
-	return formatter(text)
-```
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers](http://pygments.org/docs/lexers/), we accept the 'short name' or the 'mimetype' of anything in there.
-
 Have fun!

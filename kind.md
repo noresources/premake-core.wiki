@@ -1,8 +1,6 @@
 The **kind** function sets the kind of binary object being created by the project or configuration, such as a console or windowed application, or a shared or static library.
 
-```
-#!lua
-
+```lua
 kind ("kind")
 ```
 
@@ -33,22 +31,19 @@ The **Makefile** and **None** kinds are only available in Premake 5.0 and later,
 
 Set the project to build a command-line executable.
 
-```
-#!lua
+```lua
 kind "ConsoleApp"
 ```
 
 Set the project to build a shared library (DLL).
 
-```
-#!lua
+```lua
 kind "SharedLib"
 ```
 
 Build either a static or a shared library, depending on the selected build configuration.
 
-```
-#!lua
+```lua
 solution "MySolution"
    configurations { "DebugLib", "DebugDLL", "ReleaseLib", "ReleaseDLL" }
 

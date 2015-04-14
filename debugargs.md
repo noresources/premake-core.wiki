@@ -6,8 +6,7 @@
 
 The **debugargs** function specifies a list of arguments to pass to the application when run under the debugger.
 
-```
-#!lua
+```lua
 debugargs { "args" }
 ```
 
@@ -27,8 +26,7 @@ Solutions, projects, and configurations.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 configuration "Debug"
    debugargs { "--append", "somefile.txt" }
 ```

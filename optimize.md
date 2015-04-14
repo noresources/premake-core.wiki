@@ -1,7 +1,6 @@
 The **optimize** function specifies the level and type of optimization used while building the target configuration.
 
-```
-#!lua
+```lua
 optimize "value"
 ```
 
@@ -30,7 +29,6 @@ Premake 5.0.
 
 ## Examples ##
 
-```
-#!lua
+```lua
 optimize "Speed"
 ```
