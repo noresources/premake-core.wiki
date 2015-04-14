@@ -32,7 +32,7 @@ Welcome to the **Premake 5  User Guide**!
 
 ## Premake Reference ##
 
-* [Project API](Project_API)
+* [Project API](Project-API)
 * [Lua Library Additions](Lua_Library_Additions)
 * [Available Modules](Modules)
 * [Supported Feature Matrix](Feature_Matrix)
