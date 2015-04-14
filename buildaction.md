@@ -37,7 +37,7 @@ Individual file configurations.
 Embed all PNG images files into the target binary.
 
 ```lua
-filter 'files:**.png'
+filter "files:**.png"
    buildaction "Embed"
 ```
 
