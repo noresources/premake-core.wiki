@@ -94,7 +94,7 @@ If you use anything *other* than a simple string or table, the parenthesis becom
 local lang = "C++"
 language (lang)  -- using a variable, needs parenthesis
 
-solution("HelloWorld" .. _ACTION) -- using string concatonation, needs parenthesis
+solution("HelloWorld" .. _ACTION) -- using string concatenation, needs parenthesis
 ```
 
 
@@ -121,7 +121,7 @@ defines { "NEBUG" }           -- defines a single value using list syntax
 defines "NDEBUG"              -- defines a single value as a simple string
 ```
 
-If multiple values are encountered for a list, they are concatonated.
+If multiple values are encountered for a list, they are concatenated.
 
 ```lua
 defines { "DEBUG", "TRACE" }  -- value is now { "DEBUG", "TRACE" }
