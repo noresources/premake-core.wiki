@@ -1,4 +1,4 @@
-The `toolset` function choose the compiler, linker, etc. whicha re used to build a project or configuration.
+The `toolset` function choose the compiler, linker, etc. which are used to build a project or configuration.
 
 ```lua
 toolset ("identifier")
@@ -14,8 +14,6 @@ If no toolset is specified for a configuration, the system or IDE default will b
   * `dotnet`: The system's default C# compiler
   * `gcc`: [GNU Compiler Collection](https://gcc.gnu.org)
   * `msc`: Microsoft C/C++ compiler
-  * `snc`: [SN Systems compiler](https://en.wikipedia.org/wiki/SN_Systems)
-
 
 ### Applies To ###
 

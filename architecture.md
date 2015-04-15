@@ -1,6 +1,5 @@
 The **architecture** function specifies the system architecture to be targeted by the configuration.
 
-
 ```lua
 architecture ("value")
 ```

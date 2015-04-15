@@ -29,6 +29,7 @@
 
 ## New or Modified API calls ##
 
+* [architecture](architecture) (new)
 * [buildaction](buildaction) (new values)
 * [buildcommands](buildcommands) (new)
 * [buildmessage](buildmessage) (new)
@@ -86,6 +87,7 @@
 * [solution](solution) (modified)
 * [startproject](startproject) (new)
 * [strictaliasing](strictaliasing) (new)
+* [system] (new)
 * [toolset](toolset) (new)
 * [undefines](undefines) (new)
 * [vectorextensions](vectorextensions) (new)
