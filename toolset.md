@@ -1,4 +1,4 @@
-The `toolset` function choose the compiler, linker, etc. which are used to build a project or configuration.
+The **toolset** function selects the compiler, linker, etc. which are used to build a project or configuration.
 
 ```lua
 toolset ("identifier")
@@ -15,10 +15,21 @@ If no toolset is specified for a configuration, the system or IDE default will b
   * `gcc`: [GNU Compiler Collection](https://gcc.gnu.org)
   * `msc`: Microsoft C/C++ compiler
 
+If a specific toolset version is desired, it may be specified as part of the identifer, separated by a dash. See the examples below.
+
 ### Applies To ###
 
-Solutions, projects, and project configurations.
+Any configurations.
 
 ### Availability ###
 
-Premake 5.0 and later.
+Premake 5.0 and later. Versions are currently only implemented for Visual Studio 2010+.
+
+### Examples ###
+
+Specify version 110 of the Windows platform toolset.
+
+```lua
+toolset "msc-110" -- or...
+toolset "v100"    -- for those more familiar with Visual Studio's way
+```

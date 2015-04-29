@@ -14,3 +14,4 @@ I am filling this in as I discover missing functionality in the various exporter
 | Per-file configurations        | Yes    | Yes     | No     | No      | No       | No    |
 | Per-project configurations     | Yes    | Yes     | Yes    | Yes     | No       | No    |
 | New platform support           | Yes    | Yes     | Yes    | Yes     | No       | No    |
+| Toolset versions               | No     | Yes     | No     | No      | No       | No    |
