@@ -14,6 +14,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [buildaction](buildaction)
 * [buildcommands](buildcommands)
 * [buildinputs](buildinputs)
+* [buildlog](buildlog)
 * [buildmessage](buildmessage)
 * [buildoptions](buildoptions)
 * [buildoutputs](buildoutputs)
