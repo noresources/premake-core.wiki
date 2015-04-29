@@ -59,7 +59,7 @@
 * [filename](filename) (new)
 * [filter](filter) (new)
 * [flags](flags) (new values)
-* [flags](flags) (ExcludeFromBuild, LinkTimeOptimization, MultiProcessorCompile, NoBufferSecurityChecks, NoCopyLocal, NoImplicitLink, NoRuntimeChecks, ReleaseRuntime)
+* [flags](flags) (ExcludeFromBuild, LinkTimeOptimization, MultiProcessorCompile, NoBufferSecurityChecks, NoCopyLocal, NoImplicitLink, NoRuntimeChecks)
 * [floatingpoint](floatingpoint) (new)
 * [forceincludes](forceincludes) (new)
 * [forceusings](forceusings) (new)
