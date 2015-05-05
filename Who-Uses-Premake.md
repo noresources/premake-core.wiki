@@ -7,6 +7,7 @@ If you use Premake, feel free to add your organization or project to the lists b
 * [Fresh3D](http://www.freshengine.net)
 * [Olde Sküül](http://www.oldeskuul.com)
 * [Simlaps.com](http://www.simlaps.com)
+* [Centaurean](https://github.com/centaurean)
 
 ## Open Source Projects Using Premake ##
 
@@ -21,3 +22,4 @@ If you use Premake, feel free to add your organization or project to the lists b
 * [TinyXML++](http://code.google.com/p/ticpp/)
 * [VDrift](http://vdrift.net/)
 * [The Unofficial OpenGL SDK](http://glsdk.sourceforge.net/docs/html/index.html), and the companion [Learning Modern Graphics eBook](http://www.arcsynthesis.org/gltut/)
+* [Density](https://github.com/centaurean/density.git)
