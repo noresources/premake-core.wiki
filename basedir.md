@@ -4,7 +4,7 @@ The **basedir** function sets the base directory for a configuration, from with 
 basedir ("value")
 ```
 
-You not normally need to set this value, as it is filled in automatically with the current working directory at the time that new paths are specified.
+You do not normally need to set this value, as it is filled in automatically with the current working directory at the time the configuration block is created by the script.
 
 ### Parameters ###
 

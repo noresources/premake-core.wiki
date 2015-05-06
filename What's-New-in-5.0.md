@@ -32,6 +32,7 @@
 * [architecture](architecture) (new)
 * [buildaction](buildaction) (new values)
 * [buildcommands](buildcommands) (new)
+* [builddependencies](builddependencies) (new)
 * [buildlog](buildlog) (new)
 * [buildmessage](buildmessage) (new)
 * [buildoutputs](buildoutputs) (new)

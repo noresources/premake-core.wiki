@@ -13,6 +13,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [basedir](basedir)
 * [buildaction](buildaction)
 * [buildcommands](buildcommands)
+* [builddependencies](builddependencies)
 * [buildinputs](buildinputs)
 * [buildlog](buildlog)
 * [buildmessage](buildmessage)
