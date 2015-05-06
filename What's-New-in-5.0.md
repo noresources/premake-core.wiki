@@ -39,6 +39,7 @@
 * [cleancommands](cleancommands) (new)
 * [cleanextensions](cleanextensions) (new)
 * [clr](clr) (new)
+* [configfile](configfile) (new)
 * [configmap](configmap) (new)
 * [configuration](configuration) (retired)
 * [configurations](configurations) (modified)

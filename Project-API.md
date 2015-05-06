@@ -22,6 +22,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [cleancommands](cleancommands)
 * [cleanextensions](cleanextensions)
 * [clr](clr)
+* [configfile](configfile)
 * [configuration](configuration)
 * [configurations](configurations)
 * [configmap](configmap)
