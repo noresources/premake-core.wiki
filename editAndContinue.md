@@ -1,7 +1,7 @@
-The **editAndContinue** function turns the edit-and-continue features of a toolset or platform on and off.
+The **editandcontinue** function turns the edit-and-continue features of a toolset or platform on and off.
 
 ```lua
-editAndContinue "value"
+editandcontinue "value"
 ```
 
 If no value is set for a configuration, the toolset's default setting (usually "On") will be used.
@@ -22,5 +22,5 @@ Premake 5.0.
 
 ```lua
 -- Turn off edit and continue
-editAndContinue "Off"
+editandcontinue "Off"
 ```
