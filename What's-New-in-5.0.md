@@ -44,6 +44,7 @@
 * [configuration](configuration) (retired)
 * [configurations](configurations) (modified)
 * [copylocal](copylocal) (new)
+* [debugcommand](debugcommand) (new)
 * [debugconnectcommands](debugconnectcommands) (new)
 * [debugextendedprotocol](debugextendedprotocol) (new)
 * [debugport](debugport) (new)
