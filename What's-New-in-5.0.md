@@ -59,6 +59,7 @@
 * [external](external) (new)
 * [externalRule](externalRule) (new)
 * [fatalwarnings](fatalwarnings) (new)
+* [fileextension](fileextension) (new)
 * [filename](filename) (new)
 * [filter](filter) (new)
 * [flags](flags) (new values)

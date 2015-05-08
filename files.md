@@ -1,20 +1,54 @@
-*Lots of information missing here; check out the [old 4.x documentation](http://industriousone.com/files) for more details.*
-
-Some work has been done to make proper per-file configurations possible. It is now possible to specify any configuration value on a file or set of files.
+The **files** function adds files to a project.
 
 ```lua
-filter "files:**.x"
-  -- configuration for .x files
+files { "file_list" }
 ```
 
-When using the old-style [configuration()](configuration) filter, you must use a *positive* filter match.
+If a project includes multiple calls to **files()** the lists are concatenated, in the order in which they appear in the script.
+
+### Parameters ###
+
+*file_list* specifies one or more file patterns. File paths should be specified relative to the currently executing script file. File patterns may contain the "\*" wildcard to match against files in the current directory, or the "\*\*" wildcard to perform a recursive match.
+
+If a wildcard matches more files than you would like, you may filter the results using the [removefiles()](Removing-Values) function.
+
+### Applies To ###
+
+Files may be specified at the solution, project, or configuration level. [Not all exporters currently support](Feature-Matrix) per-configuration file lists however.
+
+### Examples ###
+
+Add two files from to the current project, from the same directory that contains the script.
 
 ```lua
--- this will work
-configuration { "**.lua or **.x or **.png" }
-
--- this will not; no "not" allowed
-configuration { "not **.cpp" }
+files { "hello.cpp", "goodbye.cpp" }
 ```
 
-This rule is to prevent terms like "not Debug" from matching against file names when building file configurations.
+Add all C++ files from the **src/** directory to the project.
+
+```lua
+files { "src/*.cpp" }
+```
+
+Add all C++ files from the **src/** directory and any subdirectories.
+
+```lua
+files { "src/**.cpp" }
+```
+
+Add files for specific systems; might not work with all exporters.
+
+```lua
+filter "system:Windows"
+  files { "src/windows/*.h", src/windows/*.cpp" }
+
+filter "system:MacOSX"
+  files { "src/mac/*.h", src/mac/*.cpp" }
+```
+
+
+### See Also ###
+
+* [Adding Source Files](Adding-Source-Files)
+* [Removing Values](Removing-Values)
+* [vpaths](vpaths)

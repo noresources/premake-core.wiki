@@ -50,7 +50,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [external](external)
 * [externalRule](externalRule)
 * [fatalwarnings](fatalwarnings)
-* [fileExtension](fileExtension)
+* [fileextension](fileextension)
 * [filename](filename)
 * [files](files)
 * [filter](filter)
