@@ -6,11 +6,11 @@ framework ("version")
 
 This value currently is only applied to Visual Studio 2005 or later, and GNU makefiles using Mono. If no framework is specified the toolset default is used.
 
-## Applies To ##
+### Applies To ###
 
 Solutions and projects.
 
-## Parameters ##
+### Parameters ###
 
 *version* is one of:
 
@@ -21,7 +21,7 @@ Solutions and projects.
  * 3.5
  * 4.0
 
-## Examples ##
+### Examples ###
 
 Use the .NET 3.0 Framework.
 

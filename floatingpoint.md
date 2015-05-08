@@ -24,12 +24,12 @@ Solutions, projects, and project configurations.
 
 Premake 5.0.
 
-## Examples ##
+### Examples ###
 
 ```lua
 floatingpoint "Fast"
 ```
 
-## See Also ##
+### See Also ###
 
 * [vectorextensions](vectorextensions)

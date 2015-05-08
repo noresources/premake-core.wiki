@@ -1,21 +1,19 @@
 The **forceusings** function applies one or more "forced using" files to the project; these includes behave as it they had been injected into the first line of each source file in the project.
 
-{{{
-#!lua
+```lua
 forceusings  { "files" }
-}}}
+```
 
-=== Applies To ===
+### Applies To ###
 
 Solutions, projects, and configurations.
 
-=== Parameters ===
+### Parameters ###
 
-//files// specifies a list of files to be force included. Paths should be specified relative to the currently running script file.
+*files* specifies a list of files to be force included. Paths should be specified relative to the currently running script file.
 
-=== Examples ===
+### Examples ###
 
-{{{
-#!lua
+```lua
 forceusings { "stdafx.h" }
-}}}
+```

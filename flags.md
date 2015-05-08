@@ -27,17 +27,19 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 | NoExceptions          | Disable C++ exception support.                                      |
 | NoFramePointer        | Disable the generation of stack frame pointers.                     |
 | NoImplicitLink        | Disable Visual Studio's default behavior of automatically linking dependent projects. |
-| NoIncrementalLink     | Disable support for Visual Studio's incremental linking feature.    |
 | NoImportLib           | Prevent the generation of an import library for a Windows DLL.      |
+| NoIncrementalLink     | Disable support for Visual Studio's incremental linking feature.    |
 | NoManifest            | Prevent the generation of a manifest for Windows executables and shared libraries. |
 | NoMinimalRebuild      | Disable Visual Studio's [minimal rebuild feature][1].               |
 | NoPCH                 | Disable precompiled header support. If not specified, the toolset default behavior will be used. |
 | NoRTTI                | Disable C++ runtime type information.                               |
-| NoRuntimeChecks       | Disable Visual Studio's [default stack frame and uninitialized variable checks][2]  on debug builds. |
+| NoRuntimeChecks       | Disable Visual Studio's [default stack frame and uninitialized variable checks][2] on debug builds. |
 | OmitDefaultLibrary    | Omit the specification of a runtime library in object files.        |
 | SEH                   | Enable [structured exception handling][3].                          |
+| ShadowedVariables     | Warn when a variable, type declaration, or function is shadowed.    |
 | StaticRuntime         | Perform a static link against the standard runtime libraries.       |
 | Symbols               | Generate debugging information.                                     |
+| UndefinedIndentifiers | Warn if an undefined identifier is evaluated in an #if directive.   |
 | Unicode               | Enable Unicode strings. If not specified, the default toolset behavior is used. |
 | WinMain               | Use **WinMain()** as entry point for Windows applications, rather than the default **main()**. |
 | WPF                   | Mark the project as using Windows Presentation Framework, rather than WinForms. |
