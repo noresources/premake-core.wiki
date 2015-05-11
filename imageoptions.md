@@ -8,10 +8,15 @@ If a project includes multiple calls to **imageoptions** the lists are concatena
 
 Image options are currently only supported for Xbox 360 targets.
 
-## Applies To ##
+### Parameters ###
+
+*options* is a list of image tools flags and options.
+
+### Applies To ###
 
 Solutions, projects, and configurations.
 
-## Parameters ##
+### See Also ###
 
-*options* is a list of image tools flags and options.
+* [deploymentoptions](deploymentoptions)
+* [imagepath](imagepath)

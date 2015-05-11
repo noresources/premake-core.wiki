@@ -8,15 +8,15 @@ Library search directories are not well supported by the .NET tools. Visual Stud
 
 If a project includes multiple calls to **libdirs** the lists are concatenated, in the order in which they appear in the script.
 
-## Applies To ##
-
-Solutions, projects, and configurations.
-
-## Parameters ##
+### Parameters ###
 
 paths specifies a list of library search directories. Paths should be specified relative to the currently running script file.
 
-## Examples ##
+### Applies To ###
+
+Solutions, projects, and configurations.
+
+### Examples ###
 
 Define two library file search paths.
 

@@ -8,16 +8,16 @@ kind ("kind")
 
 *kind* is one of the following string identifiers:
 
-  * **ConsoleApp**: A console or command-line application.
-  * **WindowedApp**: An application which runs in a desktop window. This distinction
-    does not apply on Linux, but is important on Windows and Mac OS X.
-  * **SharedLib**: A shared library or DLL.
-  * **StaticLib**: A static library.
-  * **Makefile**: A special configuration type which calls out to one or more external
-    commands. The actual type of binary created is unspecified. See
-    [Makefile Projects](Makefile_Projects) for more information.
-  * **None**: A configuration which is not included in the build. Useful for projects
-    containing only web pages, header files, or support documentation.
+|             |                                                         |
+|-------------|---------------------------------------------------------|
+| ConsoleApp  | A console or command-line application.                  |
+| WindowedApp | An application which runs in a desktop window. This distinction does not apply on Linux, but is important on Windows and Mac OS X. |
+| SharedLib   | A shared library or DLL.                                |
+| StaticLib   | A static library.                                       |
+| Makefile    | A special configuration type which calls out to one or more external commands. The actual type of binary created is unspecified. See [Makefile Projects](Makefile_Projects) for more information. |
+| Utility     | A configuration which contains only custom build rules. |
+| None        | A configuration which is not included in the build. Useful for projects containing only web pages, header files, or support documentation. |
+
 
 ### Applies To ###
 
@@ -25,9 +25,10 @@ Solutions, projects, and project configurations.
 
 ### Availability ###
 
-The **Makefile** and **None** kinds are only available in Premake 5.0 and later, and are currently only supported for Visual Studio.
+The **Makefile, Utility, ** and **None** kinds are only available in Premake 5.0 and later, and are currently only supported for Visual Studio.
 
-## Examples ##
+
+### Examples ###
 
 Set the project to build a command-line executable.
 
@@ -56,6 +57,6 @@ project "MyProject"
       kind "SharedLib"
 ```
 
-## See Also ##
+### See Also ###
 
 * [Makefile Projects](Makefile_Projects)

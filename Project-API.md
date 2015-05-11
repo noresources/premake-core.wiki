@@ -72,7 +72,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [implibsuffix](implibsuffix)
 * [includedirs](includedirs)
 * [include](include)
-* [includeExternal](includeExternal)
+* [includeexternal](includeexternal)
 * [kind](kind)
 * [language](language)
 * [libdirs](libdirs)
