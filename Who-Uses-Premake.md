@@ -2,12 +2,13 @@ If you use Premake, feel free to add your organization or project to the lists b
 
 ## Organizations Using Premake ##
 
-* [Kalydo](http://www.kalydo.com/)
-* [WhiteMoonDreams](http://www.whitemoondreams.com)
+* [Blizzard Entertainment](http://blizzard.com)
+* [Centaurean](https://github.com/centaurean)
 * [Fresh3D](http://www.freshengine.net)
+* [Kalydo](http://www.kalydo.com/)
 * [Olde Sküül](http://www.oldeskuul.com)
 * [Simlaps.com](http://www.simlaps.com)
-* [Centaurean](https://github.com/centaurean)
+* [WhiteMoonDreams](http://www.whitemoondreams.com)
 
 ## Open Source Projects Using Premake ##
 
@@ -15,11 +16,10 @@ If you use Premake, feel free to add your organization or project to the lists b
 * [Box2D](http://box2d.org)
 * [Bullet Physics Library](http://bulletphysics.org)
 * [Decoda Lua IDE](https://github.com/unknownworlds/decoda)
-* [GpuCV](https://picoforge.int-evry.fr/cgi-bin/twiki/view/Gpucv/Web/WebHome)
+* [Density](https://github.com/centaurean/density.git)* [GpuCV](https://picoforge.int-evry.fr/cgi-bin/twiki/view/Gpucv/Web/WebHome)
 * [OOLua](http://code.google.com/p/oolua/)
 * [Open Dynamics Engine](http://www.ode.org/)
+* [The Unofficial OpenGL SDK](http://glsdk.sourceforge.net/docs/html/index.html), and the companion [Learning Modern Graphics eBook](http://www.arcsynthesis.org/gltut/)
 * [The SDL Utility Library (SDLU)](http://bitbucket.org/sdlu/sdlu/)
 * [TinyXML++](http://code.google.com/p/ticpp/)
 * [VDrift](http://vdrift.net/)
-* [The Unofficial OpenGL SDK](http://glsdk.sourceforge.net/docs/html/index.html), and the companion [Learning Modern Graphics eBook](http://www.arcsynthesis.org/gltut/)
-* [Density](https://github.com/centaurean/density.git)
