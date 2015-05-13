@@ -86,7 +86,7 @@
 * [prebuildmessage](prebuildmessage) (new)
 * [prelinkmessage](prelinkmessage) (new)
 * [project](project) (modified)
-* [propertyDefinition](propertyDefinition) (new)
+* [propertydefinition](propertydefinition) (new)
 * [rebuildcommands](rebuildcommands) (new)
 * [rule](rule) (new)
 * [rules](rules) (new)

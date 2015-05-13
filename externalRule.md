@@ -24,7 +24,7 @@ externalRule "luac"
   location "../rules"
   filename "lua-to-c"
 
-  propertyDefinition {
+  propertydefinition {
     name = "StripDebugInfo",
     kind = "boolean",
   }

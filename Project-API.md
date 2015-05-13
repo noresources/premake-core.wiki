@@ -96,7 +96,7 @@ I'm just getting started on this new documentation. In the meantime, check out t
 * [prelinkcommands](prelinkcommands)
 * [prelinkmessage](prelinkmessage)
 * [project](project)
-* [propertyDefinition](propertyDefinition)
+* [propertydefinition](propertydefinition)
 * [rebuildcommands](rebuild commands)
 * [resdefines](resdefines)
 * [resincludedirs](resincludedirs)

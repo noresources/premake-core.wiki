@@ -13,7 +13,7 @@ Rules contain the settings and property definitions for a single custom rule fil
 
 If no name is given, the current rule scope is returned, and also made active.
 
-By default, the rule name will be used as the file name of the generated rule files; be careful with spaces and special characters. You can override this default with the [filename](filename) call.
+By default, the rule name will be used as the file name of the generated rule files; be careful with spaces and special characters. You can override this default with [filename()](filename) and [location()](location).
 
 ### Examples ###
 
@@ -22,15 +22,11 @@ Create a new rule named "luac". For a more complete example, see [Custom Rules](
 ```lua
 rule "luac"
   fileExtension ".lua"
-
-  -- (TODO: add command lines, inputs, outputs)
 ```
 
 ### See Also ###
 
 * [Custom Rules](Custom_Rules)
 * [externalRule](externalRule)
-* [propertyDefinition](propertyDefinition)
+* [propertydefinition](propertydefinition)
 * [rules](rules)
-* [location](location)
-* [filename](filename)
