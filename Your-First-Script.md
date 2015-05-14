@@ -6,7 +6,7 @@ Let's start by configuring a build for the traditional ["Hello, world!" program]
 
 int main(void) {
    puts("Hello, word!");
-   return 0
+   return 0;
 }
 ```
 
