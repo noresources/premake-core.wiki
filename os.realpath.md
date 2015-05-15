@@ -14,3 +14,7 @@ This functions calls [realpath()](http://linux.die.net/man/3/realpath) on Posix 
 
 If successful, returns the canonical absolute path. On error, returns nil
 and an error message.
+
+### Availability ###
+
+Premake 5.0 or later.
