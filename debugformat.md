@@ -12,7 +12,7 @@ debugformat "format"
 |-------------|---------------------------------------------------------------------------------------------|
 | c7          | Specifies that MSVC should store debuginfo in the objects rather than a separate .pdb file. |
 
-TODO: More to come...
+More values may be added by [add-on modules](Modules).
 
 ### Applies To ###
 

@@ -17,3 +17,7 @@ A new absolute path, calculated from the current working directory, or the "rela
 ### Availability ###
 
 Premake 4.0 or later.
+
+### See Also ###
+
+* [path.isabsolute](path.isabsolute)

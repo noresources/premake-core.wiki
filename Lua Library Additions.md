@@ -1,8 +1,16 @@
+* [dofileopt](dofileopt)
+* [include](include)
+
 * [debug.prompt](debug.prompt)
+
+* [io.utf8](io.utf8)
 
 * [os.chdir](os.chdir)
 * [os.chmod](os.chmod)
 * [os.copyfile](os.copyfile)
+* [os.executef](os.executef)
+* [os.findlib](os.findlib)
+* [os.get](os.get)
 * [os.getcwd](os.getcwd)
 * [os.getversion](os.getversion)
 * [os.is64bit](os.is64bit)
@@ -20,5 +28,12 @@
 
 * [path.getabsolute](path.getabsolute)
 * [path.getrelative](path.getrelative)
+* [path.isabsolute](path.isabsolute)
+* [path.join](path.join)
+* [path.normalize](path.normalize)
+* [path.translate](path.translate)
 
+* [string.endswith](string.endswith)
 * [string.hash](string.hash)
+* [string.sha1](string.sha1)
+* [string.startswith](string.startswith)
