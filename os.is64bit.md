@@ -1,4 +1,4 @@
-The **os.is64bit** function determines if the host is using a 64-bit processor.
+Determines if the host is using a 64-bit processor.
 
 ```lua
 os.is64bit()

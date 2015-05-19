@@ -17,3 +17,8 @@ The return value of the executed command.
 ### Availability ###
 
 Premake 5.0 or later.
+
+
+### See Also ###
+
+* [os.outputof](os.outputof)
