@@ -55,7 +55,13 @@
 * [path.translate](path.translate)
 * [path.wildcards](path.wildcards)
 
+* [string.capitalized](string.capitalized)
+* [string.contains](string.contains)
 * [string.endswith](string.endswith)
+* [string.explode](string.explode)
+* [string.findlast](string.findlast)
 * [string.hash](string.hash)
+* [string.lines](string.lines)
+* [string.plural](string.plural)
 * [string.sha1](string.sha1)
 * [string.startswith](string.startswith)
