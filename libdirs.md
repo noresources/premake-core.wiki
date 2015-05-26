@@ -10,7 +10,7 @@ If a project includes multiple calls to **libdirs** the lists are concatenated, 
 
 ### Parameters ###
 
-paths specifies a list of library search directories. Paths should be specified relative to the currently running script file.
+*paths* specifies a list of library search directories. Paths should be specified relative to the currently running script file.
 
 ### Applies To ###
 

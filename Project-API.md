@@ -104,6 +104,8 @@
 * [solution](solution)
 * [startproject](startproject)
 * [strictaliasing](strictaliasing)
+* [sysincludedirs](sysincludedirs)
+* [syslibdirs](syslibdirs)
 * [system](system)
 * [targetdir](targetdir)
 * [targetextension](targetextension)

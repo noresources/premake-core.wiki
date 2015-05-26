@@ -93,6 +93,8 @@
 * [solution](solution) (modified)
 * [startproject](startproject) (new)
 * [strictaliasing](strictaliasing) (new)
+* [sysincludedirs](sysincludedirs) (new)
+* [syslibdirs](syslibdirs) (new)
 * [system] (new)
 * [toolset](toolset) (new)
 * [undefines](undefines) (new)
