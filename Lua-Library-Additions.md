@@ -1,9 +1,15 @@
 * [dofileopt](dofileopt)
 * [include](include)
 
+---
+
 * [debug.prompt](debug.prompt)
 
+---
+
 * [io.utf8](io.utf8)
+
+---
 
 * [os.chdir](os.chdir)
 * [os.chmod](os.chmod)
@@ -31,6 +37,8 @@
 * [os.uuid](os.uuid)
 * [os.writefile_ifnotequal](os.writefile_ifnotequal)
 
+---
+
 * [path.appendExtension](path.appendExtension)
 * [path.getabsolute](path.getabsolute)
 * [path.getbasename](path.getbasename)
@@ -55,6 +63,8 @@
 * [path.translate](path.translate)
 * [path.wildcards](path.wildcards)
 
+---
+
 * [string.capitalized](string.capitalized)
 * [string.contains](string.contains)
 * [string.endswith](string.endswith)
@@ -65,6 +75,8 @@
 * [string.plural](string.plural)
 * [string.sha1](string.sha1)
 * [string.startswith](string.startswith)
+
+---
 
 * [table.arraycopy](table.arraycopy)
 * [table.contains](table.contains)
