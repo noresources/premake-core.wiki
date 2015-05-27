@@ -36,7 +36,7 @@ Welcome to the **Premake 5  User Guide**!
 * [Lua Library Additions](Lua_Library_Additions)
 * [Available Modules](Modules)
 * [Supported Feature Matrix](Feature_Matrix)
-* [What's New in 5.0](What's_New_in_5.0)
+* [What's New in 5.0](/premake/premake-core/wiki/What's-New-in-5.0)
 * [Migrating From 4.x](Migrating From 4.x)
 
 ## Contributing to Premake ##
