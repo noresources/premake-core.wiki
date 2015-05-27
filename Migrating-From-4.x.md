@@ -1,0 +1,1 @@
+If we encounter any useful tips for upgrading your Premake 4.x scripts to the new 5.0 additions, we'll place them here.
