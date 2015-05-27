@@ -26,21 +26,21 @@ Welcome to the **Premake 5  User Guide**!
 
 ## Writing Premake Modules ##
 
-* [Your First Module](Your_First_Module)
-* [Adding Unit Tests](Adding_Unit_Tests)
-* [Sharing Your Module](Sharing_Your_Module)
+* [Your First Module](Your-First-Module)
+* [Adding Unit Tests](Adding-Unit-Tests)
+* [Sharing Your Module](Sharing-Your-Module)
 
 ## Premake Reference ##
 
 * [Project API](Project-API)
-* [Lua Library Additions](Lua_Library_Additions)
+* [Lua Library Additions](Lua-Library-Additions)
 * [Available Modules](Modules)
-* [Supported Feature Matrix](Feature_Matrix)
-* [What's New in 5.0](/premake/premake-core/wiki/What's-New-in-5.0)
-* [Migrating From 4.x](Migrating From 4.x)
+* [Supported Feature Matrix](Feature-Matrix)
+* [What's New in 5.0](What's-New-in-5.0)
+* [Migrating From 4.x](Migrating-From-4.x)
 
 ## Contributing to Premake ##
 
-* [How You Can Help](How_To_Help)
-* [Development Roadmap](Development_Roadmap)
-* [How To Submit Changes](Contribution_Guidelines)
+* [How You Can Help](How-To-Help)
+* [Development Roadmap](Development-Roadmap)
+* [How To Submit Changes](Contribution-Guidelines)
