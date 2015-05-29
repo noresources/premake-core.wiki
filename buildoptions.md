@@ -1,4 +1,4 @@
-The **buildoptions** function passes arguments directly to the compiler command line without translation.
+Passes arguments directly to the compiler command line without translation.
 
 ```lua
 buildoptions { "options" }
@@ -6,15 +6,19 @@ buildoptions { "options" }
 
 If a project includes multiple calls to **buildoptions** the lists are concatenated, in the order in which they appear in the script.
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`options` is a list of compiler flags and options, specific to a particular compiler.
 
-## Parameters ##
+### Applies To ###
 
-*options* is a list of compiler flags and options, specific to a particular compiler.
+Project configurations.
 
-## Examples ##
+### Availability ###
+
+Premake 4.0 or later.
+
+### Examples ###
 
 Use `pkg-config` style configuration when building on Linux with GCC. Build options are always compiler specific and should be targeted to a particular toolset.
 

@@ -1,4 +1,4 @@
-The **floatingpoint** function specifies the style of floating point math which should be used.
+Specifies the style of floating point math which should be used.
 
 ```lua
 floatingpoint "value"
@@ -8,7 +8,7 @@ If no value is set for a configuration, the toolset's default floating point set
 
 ### Parameters ###
 
-*value* specifies the desired style of floating point math:
+`value` specifies the desired style of floating point math:
 
 | Value       | Description                                                       |
 |-------------|-------------------------------------------------------------------|
@@ -18,11 +18,11 @@ If no value is set for a configuration, the toolset's default floating point set
 
 ### Applies To ###
 
-Solutions, projects, and project configurations.
+Project configurations.
 
 ### Availability ###
 
-Premake 5.0.
+Premake 5.0 or later.
 
 ### Examples ###
 

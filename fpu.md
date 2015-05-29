@@ -1,4 +1,4 @@
-The **fpu** function specifies whether to generate code for a hardware FPU.
+Specifies whether to generate code for a hardware FPU.
 
 ```lua
 fpu "value"
@@ -6,7 +6,7 @@ fpu "value"
 
 ### Parameters ###
 
-*value* specifies the desired FPU mode:
+`value` specifies the desired FPU mode:
 
 | Value       | Description                                                       |
 |-------------|-------------------------------------------------------------------|
@@ -15,11 +15,11 @@ fpu "value"
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 
-Premake 5.0.
+Premake 5.0 or later.
 
 ### See Also ###
 

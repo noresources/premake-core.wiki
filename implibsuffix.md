@@ -1,28 +1,32 @@
-The **implibsuffix** function specifies a file name suffix for the import library base file name. Import libraries are generated for Windows DLL projects.
+Specifies a file name suffix for the import library base file name. Import libraries are generated for Windows DLL projects.
 
 ```lua
 implibsuffix ("suffix")
 ```
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`suffix` is the new filename suffix.
 
-## Parameters ##
+### Applies To ###
 
-*suffix* is the new filename suffix.
+Project configurations.
 
-## See Also ##
+### Availability ###
 
- * [implibname](implibname)
- * [implibdir](implibdir)
- * [implibextension](implibextension)
- * [implibprefix](implibprefix)
+Premake 4.0 or later.
 
-## Examples ##
+### Examples ###
 
 ```lua
 -- Add "-d" to debug versions of files
 configuration "Debug"
    implibsuffix "-d"
 ```
+
+### See Also ###
+
+ * [implibname](implibname)
+ * [implibdir](implibdir)
+ * [implibextension](implibextension)
+ * [implibprefix](implibprefix)

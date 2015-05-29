@@ -1,4 +1,4 @@
-The **filter** function limits the subsequent build settings to a particular environment.
+Limits the subsequent build settings to a particular environment.
 
 ```lua
 filter { "prefix:keywords" }
@@ -8,7 +8,7 @@ Any settings that appear after this function in the script will be applied only 
 
 ### Parameters ###
 
-*keywords* is a list of identifiers, prefixed by the field against which they should be tested. When all of the keywords in this list match the current context, the settings that follow the **filter** statement will be applied. If any of the keywords fail this test, the settings are ignored. Keywords may contain wildcards, and are not case-sensitive. See below for examples.
+`keywords` is a list of identifiers, prefixed by the field against which they should be tested. When all of the keywords in this list match the current context, the settings that follow the `filter` statement will be applied. If any of the keywords fail this test, the settings are ignored. Keywords may contain wildcards, and are not case-sensitive. See below for examples.
 
 Each keyword must include a prefix to specify which field should be tested. The following field prefixes are currently supported:
 
@@ -22,8 +22,11 @@ Each keyword must include a prefix to specify which field should be tested. The 
   * [platforms](platforms)
   * [system](system)
 
-Keywords may use the **\*** and **\*\*** wildcards to match more than one term or file. You may also use the modifiers **not** and **or** to build more complex conditions. Again, see the examples below for more information.
+Keywords may use the `\*` and `\*\*` wildcards to match more than one term or file. You may also use the modifiers `not` and `or` to build more complex conditions. Again, see the examples below for more information.
 
+### Availability ###
+
+Premake 5.0 or later.
 
 ### Examples ###
 
@@ -123,3 +126,7 @@ Finally, you can reset the filter and remove all active keywords by passing the 
 ```lua
 filter {}
 ```
+
+### See Also ###
+
+* [Filters](Filters)

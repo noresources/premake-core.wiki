@@ -1,4 +1,4 @@
-The **cleancommands** function specifies one or more shell commands to be executed to clean a [Makefile project](Makefile_Projects).
+Specifies one or more shell commands to be executed to clean a [Makefile project](Makefile_Projects).
 
 ```lua
 cleancommands { "commands" }
@@ -6,7 +6,7 @@ cleancommands { "commands" }
 
 ### Parameters ###
 
-*commands* specifies a list of one or more shell commands to be executed. The commands may use tokens.
+`commands` specifies a list of one or more shell commands to be executed. The commands may use tokens.
 
 ### Applies To ###
 

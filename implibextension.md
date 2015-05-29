@@ -1,28 +1,33 @@
-The **implibextension** function specifies the import library file extension. Import libraries are generated for Windows DLL projects.
+Specifies the import library file extension. Import libraries are generated for Windows DLL projects.
 
 ```lua
 implibextension ("ext")
 ```
 
-By default, the toolset static library file extension will be used (**.lib** with Windows tools, **.a** with GNU tools). The **implibextension** function allows you to change this default.
+By default, the toolset static library file extension will be used (`.lib` with Windows tools, `.a` with GNU tools). The `implibextension` function allows you to change this default.
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`ext` is the new file extension, including the leading dot.
 
-## Parameters ##
+### Applies To ###
 
-*ext* is the new file extension, including the leading dot.
+Project configurations.
 
-## See Also ##
+### Availability ###
+
+Premake 4.0 or later.
+
+### Examples ###
+
+```lua
+implibextension ".mpi"
+```
+
+### See Also ###
 
  * [implibname](implibname)
  * [implibdir](implibdir)
  * [implibprefix](implibprefix)
  * [implibsuffix](implibsuffix)
 
-## Examples ##
-
-```lua
-implibextension ".mpi"
-```

@@ -1,28 +1,32 @@
-The **implibdir** function specifies the import library output directory. Import libraries are generated for Windows DLL projects.
+Specifies the import library output directory. Import libraries are generated for Windows DLL projects.
 
 ```lua
 implibdir ("path")
 ```
 
-By default, the generated project files will place the import library in the same directory as the compiled binary. The **implibdir** function allows you to change this location.
+By default, the generated project files will place the import library in the same directory as the compiled binary. The `implibdir` function allows you to change this location.
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`path` is the output directory for the library, relative to the currently executing script file.
 
-## Parameters ##
+### Applies To ###
 
-*path* is the output directory for the library, relative to the currently executing script file.
+Project configurations.
 
-## See Also ##
+### Availability ###
+
+Premake 4.0 or later.
+
+### Examples ###
+
+```lua
+implibdir "../Libraries"
+```
+
+### See Also ###
 
  * [implibname](implibname)
  * [implibextension](implibextension)
  * [implibprefix](implibprefix)
  * [implibsuffix](implibsuffix)
-
-## Examples ##
-
-```lua
-implibdir "../Libraries"
-```

@@ -4,8 +4,10 @@ I am filling this in as I discover missing functionality in the various exporter
 | Feature                        | vcproj | vcxproj | csproj | make(C) | make(C#) | xcode |
 |--------------------------------|--------|---------|--------|---------|----------|-------|
 | buildlog()                     | No     | Yes     | No     | No      | No       | No    |
+| cleanextensions()              | No     | Yes     | No     | No      | No       | No    |
 | Command tokens                 | Yes    | Yes     | Yes    | Yes     | No       | Yes   |
 | Configuration maps             | Yes    | Yes     | Yes    | Yes     | No       | No    |
+| copylocal()                    | No     | No      | Yes    | No      | Yes      | No    |
 | Custom Build Commands          | Yes    | Yes     | Yes    | Yes     | No       | No    |
 | Custom Rules                   | No     | Yes     | No     | No      | No       | No    |
 | Extensible (call arrays)       | Yes    | No      | No     | No      | No       | No    |

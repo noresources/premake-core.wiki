@@ -1,27 +1,27 @@
-The **gccprefix** function sets a prefix to be prepended to commands used by the GCC toolchain.
+Sets a prefix to be prepended to commands used by the GCC toolchain.
 
 ```lua
 gccprefix ("prefix")
 ```
 
-GCC toolsets, and cross-compilers in particular, typically have some common prefix prepended to all tools in the GCC quite. This prefix will be prepended to all tools in the GCC suite.
+GCC toolsets, and cross-compilers in particular, typically have some common prefix prepended to all tools in the GCC suite. This prefix will be prepended to all such tools.
 
 Prefixes are usually composed of multiple segments separated by '-', and the prefix should contain the final dash.
 For instance, a toolchain of the style `powerpc-eabi-gcc` should have gccprefix `powerpc-eabi-`.
 
-## Applies To ##
-
-Solutions, projects, and project configurations.
-
-## Parameters ##
+### Parameters ###
 
 A *gccprefix* string which is to be prepended to the GCC tools.
 
-## Returns ##
+### Applies To ###
 
-The current project gccprefix, or nil if no gccprefix has been set.
+Project configurations.
 
-## Examples ##
+### Availability ###
+
+Premake 5.0 or later.
+
+### Examples ###
 
 Set a GCC prefix to be prepended to the compiler tools.
 

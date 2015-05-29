@@ -1,4 +1,4 @@
-The **configurations** function specifies the set of build configurations, such as "Debug" and "Release", for a solution or project
+Specifies the set of build configurations, such as "Debug" and "Release", for a solution or project.
 
 ```lua
 configurations { "names" }
@@ -10,7 +10,7 @@ For more information, see [Configurations and Platforms](Configurations_and_Plat
 
 ### Parameters ###
 
-**names** is a list of configuration names. Spaces are allowed, but may make using certain Premake features, such as a command-line configuration selection, more difficult.
+`names` is a list of configuration names. Spaces are allowed, but may make using certain Premake features, such as a command-line configuration selection, more difficult.
 
 ### Applies To ###
 
@@ -18,9 +18,9 @@ Solutions and projects.
 
 ### Availability ###
 
-Premake 4.0 or later.
+Premake 4.0 or later. Per-project configuration lists were introduced in Premake 5.0.
 
-## Examples ##
+### Examples ###
 
 Specify debug and release configurations for a solution.
 

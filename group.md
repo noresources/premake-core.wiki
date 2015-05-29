@@ -1,30 +1,24 @@
 Starts a "solution group", a virtual folder to contain one or more projects.
 
-{{{
-#!lua
+```lua
+group("name")
+```
 
-group "name"
-}}}
+### Parameters ###
 
-Solution groups are currently only supported by Visual Studio.
+`name` is the name of the virtual folder, as it should appear in the IDE. Nested groups may be created by separating the names with forward slashes.
 
-== Applies To ==
+### Applies To ###
 
 Solutions.
 
-== Parameters ==
-
-//name// is the name of the virtual folder, as it should appear in the IDE. Nested groups may be created by separating the names with forward slashes.
-
-== Availability ==
+### Availability ###
 
 5.0 or later.
 
-== Examples ==
+### Examples ###
 
-{{{
-#!lua
-
+```lua
 solution "MySolution"
 
 -- put the projects "Tests1" and "Tests2" in a virtual folder named "Tests"
@@ -55,4 +49,4 @@ group "Tests/Unit"
 group ""
 
    project "TestHarness"
-}}}
+```

@@ -1,4 +1,4 @@
-The **atl** function enables Microsoft's Active Template Library in a project.
+Enables Microsoft's Active Template Library in a project.
 
 ```lua
 atl ("value")
@@ -6,7 +6,7 @@ atl ("value")
 
 ### Parameters ###
 
-*value* is one of:
+`value` is one of:
 
 | Action      | Description                           |
 |-------------|---------------------------------------|
@@ -16,7 +16,7 @@ atl ("value")
 
 ### Applies To ###
 
-Any configuration.
+Project configurations.
 
 ### Availability ###
 

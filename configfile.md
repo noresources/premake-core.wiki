@@ -1,4 +1,4 @@
-The **configfile** function specifies an Xbox 360 configuration file.
+Specifies an Xbox 360 configuration file.
 
 ```lua
 configfile "file"
@@ -6,12 +6,12 @@ configfile "file"
 
 ### Parameters ###
 
-*file* is the script-relative path to the configuration file.
+`file` is the script-relative path to the configuration file.
 
 
 ### Applies To ###
 
-Configurations.
+Project configurations.
 
 
 ### Availability ###

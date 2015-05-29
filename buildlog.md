@@ -1,4 +1,4 @@
-The **buildlog** function specifies the output location of a toolset's build logs.
+Secifies the output location of a toolset's build logs.
 
 ```lua
 buildlog ("path")
@@ -8,11 +8,11 @@ If a build log path has not been specified, the toolset's default path will be u
 
 ### Parameters ###
 
-*path* is the output file system location for the build log file.
+`path` is the output file system location for the build log file.
 
 ### Applies To ###
 
-Any configuration.
+Project configurations.
 
 ### Availability ###
 

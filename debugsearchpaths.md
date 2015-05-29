@@ -1,4 +1,4 @@
-The **debugsearchpaths** function specifies a list of paths to search for source code while debugging.
+Specifies a list of paths to search for source code while debugging.
 
 ```lua
 debugsearchpaths { "paths" }
@@ -6,12 +6,12 @@ debugsearchpaths { "paths" }
 
 ### Parameters ###
 
-**paths** is a list of paths the debugger will use to search for source files.
+`paths` is a list of paths the debugger will use to search for source files.
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 
-Premake 5.0.
+Premake 5.0 or later.

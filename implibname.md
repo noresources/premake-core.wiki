@@ -1,28 +1,32 @@
-The **implibname** function specifies the import library base file name. Import libraries are generated for Windows DLL projects.
+Specifies the import library base file name. Import libraries are generated for Windows DLL projects.
 
 ```lua
 implibname ("name")
 ```
 
-By default, the target name will be used as the import library file name. The **implibname** function allows you to change this default.
+By default, the target name will be used as the import library file name. The `implibname` function allows you to change this default.
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`name` is the new base file name.
 
-## Parameters ##
+### Applies To ###
 
-*name* is the new base file name.
+Project configurations.
 
-## See Also ##
+### Availability ###
+
+Premake 4.0 or later.
+
+### Examples ###
+
+```lua
+implibname "mytarget"
+```
+
+### See Also ###
 
  * [implibdir](implibdir)
  * [implibextension](implibextension)
  * [implibprefix](implibprefix)
  * [implibsuffix](implibsuffix)
-
-## Examples ##
-
-```lua
-implibname "mytarget"
-```

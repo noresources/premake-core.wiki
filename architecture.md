@@ -1,4 +1,4 @@
-The **architecture** function specifies the system architecture to be targeted by the configuration.
+Specifies the system architecture to be targeted by the configuration.
 
 ```lua
 architecture ("value")
@@ -6,7 +6,7 @@ architecture ("value")
 
 ### Parameters ###
 
-*value* is one of:
+`value` is one of:
 
 * x86
 * x86_64
@@ -15,7 +15,7 @@ More values may be added by [add-on modules](Modules).
 
 ### Applies To ###
 
-Any configuration.
+Project configurations.
 
 ### Availability ###
 

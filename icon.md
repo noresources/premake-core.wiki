@@ -1,4 +1,4 @@
-The **icon** function specifies the application icon resource.
+Specifies the application icon resource.
 
 ```lua
 icon ("name")
@@ -6,13 +6,17 @@ icon ("name")
 
 Currently, this is only used by Visual Studio C# projects.
 
+### Parameters ###
+
+`name` is the resource name of the icon.
+
 ### Applies To ###
 
 Projects.
 
-### Parameters ###
+### Availability ###
 
-*name* is the resource name of the icon.
+Premake 5.0 or later.
 
 ### Examples ###
 

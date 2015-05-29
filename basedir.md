@@ -1,4 +1,4 @@
-The **basedir** function sets the base directory for a configuration, from with other paths contained by the configuration will be made relative at export time.
+Sets the base directory for a configuration, from with other paths contained by the configuration will be made relative at export time.
 
 ```lua
 basedir ("value")
@@ -8,7 +8,7 @@ You do not normally need to set this value, as it is filled in automatically wit
 
 ### Parameters ###
 
-*value* is an absolute path, from with other paths contained by the configuration should be made relative.
+`value` is an absolute path, from with other paths contained by the configuration should be made relative.
 
 ### Applies To ###
 
@@ -16,5 +16,4 @@ Any configuration.
 
 ### Availability ###
 
-Premake 5.0 or later.
-
+Premake 4.4 or later.

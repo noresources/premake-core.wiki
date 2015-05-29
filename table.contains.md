@@ -16,4 +16,4 @@ True if the array contains the value, false otherwise.
 
 ### Availability ###
 
-Premake 4.0 or later.
+Premake 4.4 or later.

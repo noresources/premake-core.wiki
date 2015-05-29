@@ -17,4 +17,4 @@ A new array containing only the values of the provided field key.
 
 ### Availability ###
 
-Premake 5.0 or later.
+Premake 4.4 or later.

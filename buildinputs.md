@@ -1,4 +1,4 @@
-The **buildinputs** function specifies the source file file inputs of a custom build command or rule.
+Specifies the source file file inputs of a custom build command or rule.
 
 ```lua
 buildinputs { "inputs" }
@@ -6,12 +6,12 @@ buildinputs { "inputs" }
 
 ### Parameters ###
 
-*inputs* is the list of input source files.
+`inputs` is the list of input source files.
 
 
 ### Applies To ###
 
-Configurations and rules.
+Project configurations and rules.
 
 
 ### Availability ###

@@ -1,4 +1,4 @@
-The **configuration** function limits the subsequent build settings to a particular environment.
+Limits the subsequent build settings to a particular environment.
 
 ```lua
 configuration { "keywords" }
@@ -8,7 +8,7 @@ configuration { "keywords" }
 
 ### Parameters ###
 
-*keywords* is a list of identifiers (see below). When all of the keywords in this list match Premake's current context, the settings that follow the **configuration** statement will be applied. If any of the identifiers are not in the current context the settings will be ignored.
+`keywords` is a list of identifiers (see below). When all of the keywords in this list match Premake's current context, the settings that follow the **configuration** statement will be applied. If any of the identifiers are not in the current context the settings will be ignored.
 
 The available sources for keywords. Keywords are not case-sensitive.
 
@@ -120,3 +120,12 @@ Finally, you can reset the configuration filter and remove all active keywords b
 ```lua
 configuration {}
 ```
+
+### Availability ###
+
+Premake 4.0 or later. Will be deprecated at some point in 5.x development in favor of [filter()](filter).
+
+### See Also ###
+
+* [Filters](Filters)
+* [filter](filter)

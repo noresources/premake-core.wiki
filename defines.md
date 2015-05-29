@@ -1,20 +1,22 @@
-The **defines** function adds preprocessor or compiler symbols to a project.
+Adds preprocessor or compiler symbols to a project.
 
 ```lua
 defines { "symbols" }
 ```
 
-If a project includes multiple calls to **defines** the lists are concatenated, in the order in which they appear in the script.
+### Parameters ###
 
-## Applies To ##
+`symbols` specifies a list of symbols to be defined.
+
+### Applies To ###
 
 Solutions, projects, and configurations.
 
-## Parameters ##
+### Availability ###
 
-*symbols* specifies a list of symbols to be defined.
+Premake 4.0 or later.
 
-## Examples ##
+### Examples ###
 
 Define two new symbols in the current project.
 

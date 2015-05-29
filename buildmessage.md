@@ -1,4 +1,4 @@
-The **buildmessage** function specifies the text to output to the when a custom build command or rule is executed.
+Specifies the text to output to the when a custom build command or rule is executed.
 
 ```lua
 buildmessage ("message")
@@ -6,12 +6,12 @@ buildmessage ("message")
 
 ### Parameters ###
 
-*message* is the text to write to standard output.
+`message` is the text to write to standard output.
 
 
 ### Applies To ###
 
-Configurations and rules.
+Project configurations and rules.
 
 
 ### Availability ###

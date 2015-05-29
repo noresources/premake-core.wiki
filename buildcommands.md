@@ -1,4 +1,4 @@
-The **buildcommands** function specifies one or more shell commands to be executed to build a project or file.
+Specifies one or more shell commands to be executed to build a project or file.
 
 ```lua
 buildcommands { "commands" }
@@ -6,7 +6,7 @@ buildcommands { "commands" }
 
 ### Parameters ###
 
-*commands* specifies a list of one or more shell commands to be executed. The commands may use tokens.
+`commands` specifies a list of one or more shell commands to be executed. The commands may use [tokens](Tokens).
 
 ### Applies To ###
 
@@ -16,7 +16,7 @@ Makefile projects and per-file custom build commands.
 
 Premake 5.0 or later.
 
-## Examples ##
+### Examples ###
 
 Use [per-file custom build commands](Custom_Build_Commands) to compile all Lua files in a project to C:
 

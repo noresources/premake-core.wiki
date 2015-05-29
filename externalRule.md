@@ -1,15 +1,15 @@
-The **externalRule** function provides a way to reference rules that were created manually, outside of Premake.
+Provides a way to reference rules that were created manually, outside of Premake.
 
 ```lua
 externalRule ("ruleName")
 ```
 
-The externalRule() function behaves just like [rule()](rule), except that it does not output any rule file(s) at project generation time. You may use it to reference a hand-written or pre-existing rule file.
+The `externalRule()` function behaves just like [rule()](rule), except that it does not output any rule file(s) at project generation time. You may use it to reference a hand-written or pre-existing rule file.
 
 
 ### Parameters ###
 
-*ruleName* is name of the rule. As with [rule()](rule), it is used as the default file name, and may be overridden with [filename](filename) and [location](location).
+`ruleName` is name of the rule. As with [rule()](rule), it is used as the default file name, and may be overridden with [filename](filename) and [location](location).
 
 
 ### Availability ###

@@ -1,14 +1,12 @@
-The **buildaction** function specifies how a file or set of files should be treated during the compilation process. It is usually paired with a filter to select a file set. If no build action is specified for a file a default action will be used, based on the file's extension.
+Specifies how a file or set of files should be treated during the compilation process. It is usually paired with a filter to select a file set. If no build action is specified for a file a default action will be used, based on the file's extension.
 
 ```lua
 buildaction ("action")
 ```
 
-Build actions are currently only supported for C# projects, and will be ignored for other project types.
-
 ### Parameters ###
 
-*action* is one of
+`action` is one of
 
 | Action      | Description                                                           |
 |-------------|-----------------------------------------------------------------------|
@@ -26,11 +24,11 @@ The descriptive actions such as **Component**, **Form*, and **UserControl** are 
 
 ### Applies To ###
 
-Individual file configurations.
+File configurations.
 
 ### Availability ###
 
-**Compile**, **Copy**, **Embed**, and **None** are available in Premake 4.x. All actions are available in Premake 5.0 or later.
+`Compile`, `Copy`, `Embed`, and `None` are available in Premake 4.4 or later. All actions are available in Premake 5.0 or later.
 
 ## Examples ##
 

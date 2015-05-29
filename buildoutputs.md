@@ -1,4 +1,4 @@
-The **buildoutputs** function specifies the file outputs of a custom build command or rule.
+Specifies the file outputs of a custom build command or rule.
 
 ```lua
 buildoutputs { "output" }
@@ -6,12 +6,12 @@ buildoutputs { "output" }
 
 ### Parameters ###
 
-*output* is the file that is created or updated by the custom build command or rule.
+`output` is the file that is created or updated by the custom build command or rule.
 
 
 ### Applies To ###
 
-Configurations and rules.
+Project configurations and rules.
 
 
 ### Availability ###

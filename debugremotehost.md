@@ -1,4 +1,4 @@
-The **debugremotehost** function specifies the remote debugging target.
+Specifies the remote debugging target.
 
 ```lua
 debugremotehost "host"
@@ -6,15 +6,15 @@ debugremotehost "host"
 
 ### Parameters ###
 
-*host* specifies a host to connect to when starting a remote debug session.
+`host` specifies a host to connect to when starting a remote debug session.
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 
-Premake 5.0.
+Premake 5.0 or later.
 
 ### See Also ###
 

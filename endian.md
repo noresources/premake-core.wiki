@@ -1,4 +1,4 @@
-The **endian** function specifies the target endian for endian-agnostic architectures.
+Specifies the target endian for endian-agnostic architectures.
 
 ```lua
 endian "value"
@@ -6,7 +6,7 @@ endian "value"
 
 ### Parameters ###
 
-*value* specifies the desired endian:
+`value` specifies the desired endian:
 
 | Value       | Description                                                       |
 |-------------|-------------------------------------------------------------------|
@@ -16,11 +16,11 @@ endian "value"
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 
-Premake 5.0.
+Premake 5.0 or later.
 
 ### See Also ###
 

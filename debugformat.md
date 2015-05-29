@@ -1,4 +1,4 @@
-The **debugformat** function specifies the desired format of the debug information written to the output binaries.
+Specifies the desired format of the debug information written to the output binaries.
 
 ```lua
 debugformat "format"
@@ -6,7 +6,7 @@ debugformat "format"
 
 ### Parameters ###
 
-*format* specifies the desired debug format:
+`format` specifies the desired debug format:
 
 | Value       | Description                                                                                 |
 |-------------|---------------------------------------------------------------------------------------------|
@@ -16,8 +16,8 @@ More values may be added by [add-on modules](Modules).
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 
-Premake 5.0.
+Premake 5.0 or later.

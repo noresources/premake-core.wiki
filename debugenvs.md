@@ -1,4 +1,4 @@
-The **debugenvs** function specifies environment variables for the debug session.
+Specifies environment variables for the debug session.
 
 ```lua
 debugenvs { "envs" }
@@ -6,12 +6,12 @@ debugenvs { "envs" }
 
 ### Parameters ###
 
-**envs** is a list of environment variable definitions for the debug session.
+`envs` is a list of environment variable definitions for the debug session.
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 
-Premake 5.0.
+Premake 5.0 or later.

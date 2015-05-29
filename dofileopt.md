@@ -6,7 +6,7 @@ dofileopt("filename")
 
 ### Parameters ###
 
-*fname* is the name of the file to load. This may be specified as a single file path or an array of file paths, in which case the first file found is run.
+`fname` is the name of the file to load. This may be specified as a single file path or an array of file paths, in which case the first file found is run.
 
 ### Return Value ###
 

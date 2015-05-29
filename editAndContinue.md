@@ -1,4 +1,4 @@
-The **editandcontinue** function turns the edit-and-continue features of a toolset or platform on and off.
+Turns the edit-and-continue features of a toolset or platform on and off.
 
 ```lua
 editandcontinue "value"
@@ -8,17 +8,17 @@ If no value is set for a configuration, the toolset's default setting (usually "
 
 ### Parameters ###
 
-*value* is a boolean value, i.e. "On" or "Off".
+`value` is a boolean value, i.e. "On" or "Off".
 
 ### Applies To ###
 
-Solutions, projects, and project configurations.
+Project configurations.
 
 ### Availability ###
 
-Premake 5.0.
+Premake 5.0 or later.
 
-## Examples ##
+### Examples ###
 
 ```lua
 -- Turn off edit and continue

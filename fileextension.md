@@ -1,4 +1,4 @@
-The **fileextension** function specifies the target file extensions for a [custom build rule](Custom-Rules).
+Specifies the target file extensions for a [custom build rule](Custom-Rules).
 
 ```lua
 fileextension "ext"
@@ -6,7 +6,7 @@ fileextension "ext"
 
 ### Parameters ###
 
-*ext* is the target file extension for the rule, including the leading dot.
+`ext` is the target file extension for the rule, including the leading dot.
 
 
 ### Applies To ###

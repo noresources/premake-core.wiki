@@ -1,4 +1,4 @@
-The **builddependencies** function specifies any additional dependencies for the target of a custom build rule.
+Secifies any additional dependencies for the target of a custom build rule.
 
 ```lua
 builddependencies { "files" }
@@ -6,7 +6,7 @@ builddependencies { "files" }
 
 ### Parameters ###
 
-*files* specifies a list of file path for additional dependencies.
+`files` specifies a list of file path for additional dependencies.
 
 
 ### Applies To ###

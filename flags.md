@@ -1,15 +1,12 @@
-The **flags** function specifies build flags to modify the compiling or linking process.
+Specifies build flags to modify the compiling or linking process.
 
 ```lua
 flags { "flag_list" }
 ```
 
-If a project includes multiple calls to **flags** the lists are concatenated, in the order in which they appear in the script.
-
-
 ### Parameters ###
 
-*flag_list* is a list of string flag names; see below for a list of valid flags. The flag values are not case-sensitive. Flags that are not supported by a particular platform or toolset are ignored.
+`flag_list` is a list of string flag names; see below for a list of valid flags. The flag values are not case-sensitive. Flags that are not supported by a particular platform or toolset are ignored.
 
 | Flag                  | Description                                                         |
 |-----------------------|---------------------------------------------------------------------|
@@ -41,21 +38,19 @@ If a project includes multiple calls to **flags** the lists are concatenated, in
 | Symbols               | Generate debugging information.                                     |
 | UndefinedIndentifiers | Warn if an undefined identifier is evaluated in an #if directive.   |
 | Unicode               | Enable Unicode strings. If not specified, the default toolset behavior is used. |
-| WinMain               | Use **WinMain()** as entry point for Windows applications, rather than the default **main()**. |
+| WinMain               | Use `WinMain()` as entry point for Windows applications, rather than the default `main()`. |
 | WPF                   | Mark the project as using Windows Presentation Framework, rather than WinForms. |
 
 
 ### Applies To ###
 
-Configurations, both for projects and individual files, though not all flags are yet supported for files.
-
+Project and file configurations, though not all flags are yet supported for files across all exporters.
 
 ### Availability ###
 
-Unless otherwise noted, Premake 4.0 or later.
+Unless otherwise noted, Premake 5.0 or later.
 
-
-## Examples ##
+### Examples ###
 
 A common configuration: enable debugging symbols in the Debug configuration, and optimize the Release configuration.
 

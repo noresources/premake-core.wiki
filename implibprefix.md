@@ -1,27 +1,24 @@
-The **implibprefix** function specifies the import library file name prefix. Import libraries are generated for Windows DLL projects.
+Specifies the import library file name prefix. Import libraries are generated for Windows DLL projects.
 
 ```lua
 implibprefix ("prefix")
 ```
 
-By default, the system naming convention will be used: no prefix on Windows, a prefix of "lib" (as in **libMyProject.a**) on other systems. The **implibprefix** function allows you to change this default.
+By default, the system naming convention will be used: no prefix on Windows, a prefix of `lib` (as in `libMyProject.a`) on other systems. The `implibprefix` function allows you to change this default.
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`prefix` is the new file name prefix.
 
-## Parameters ##
+### Applies To ###
 
-*prefix* is the new file name prefix.
+Project configurations.
 
-## See Also ##
+### Availability ###
 
- * [implibname](implibname)
- * [implibdir](implibdir)
- * [implibextension](implibextension)
- * [implibsuffix](implibsuffix)
+Premake 4.0 or later.
 
-## Examples ##
+### Examples ###
 
 ```lua
 implibprefix "plugin"
@@ -32,3 +29,10 @@ The prefix may also be set to an empty string for no prefix.
 ```lua
 implibprefix ""
 ```
+
+### See Also ###
+
+ * [implibname](implibname)
+ * [implibdir](implibdir)
+ * [implibextension](implibextension)
+ * [implibsuffix](implibsuffix)

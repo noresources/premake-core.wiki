@@ -1,4 +1,4 @@
-The **clr** function enables Microsoft's Common Language Runtime for a project or configuration.
+Enables Microsoft's Common Language Runtime for a project or configuration.
 
 ```lua
 clr "value"
@@ -8,7 +8,7 @@ See [/clr (Common Language Runtime Compilation)](http://msdn.microsoft.com/en-us
 
 ### Parameters ###
 
-*value* is one of the following:
+`value` is one of the following:
 
 | Value       | Description                                                            |
 |-------------|------------------------------------------------------------------------|
@@ -22,13 +22,13 @@ CLR settings that do not make sense for the current configuration, such setting 
 
 ### Applies To ###
 
-Solutions, projects, and project configurations.
+Project configurations.
 
 ### Availability ###
 
 Premake 5.0.
 
-## Examples ##
+### Examples ###
 
 Set up a managed C++ project.
 

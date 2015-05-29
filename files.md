@@ -1,20 +1,18 @@
-The **files** function adds files to a project.
+Adds files to a project.
 
 ```lua
 files { "file_list" }
 ```
 
-If a project includes multiple calls to **files()** the lists are concatenated, in the order in which they appear in the script.
-
 ### Parameters ###
 
-*file_list* specifies one or more file patterns. File paths should be specified relative to the currently executing script file. File patterns may contain the "\*" wildcard to match against files in the current directory, or the "\*\*" wildcard to perform a recursive match.
+`file_list` specifies one or more file patterns. File paths should be specified relative to the currently executing script file. File patterns may contain the `\*` wildcard to match against files in the current directory, or the `\*\*` wildcard to perform a recursive match.
 
 If a wildcard matches more files than you would like, you may filter the results using the [removefiles()](Removing-Values) function.
 
 ### Applies To ###
 
-Files may be specified at the solution, project, or configuration level. [Not all exporters currently support](Feature-Matrix) per-configuration file lists however.
+Project configurations. [Not all exporters currently support](Feature-Matrix) per-configuration file lists however.
 
 ### Examples ###
 

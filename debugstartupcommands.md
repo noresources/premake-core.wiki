@@ -1,4 +1,4 @@
-The **debugstartupcommands** function specifies commands to be executed immediately as the debugger starts, before connecting to the target process.
+Specifies commands to be executed immediately as the debugger starts, before connecting to the target process.
 
 ```lua
 debugstartupcommands { "commands" }
@@ -6,15 +6,15 @@ debugstartupcommands { "commands" }
 
 ### Parameters ###
 
-**commands** is a list of commands to execute.
+`commands` is a list of commands to execute.
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 
-Premake 5.0.
+Premake 5.0 or later.
 
 ### See Also ###
 

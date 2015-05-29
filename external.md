@@ -1,19 +1,20 @@
-The **external** function provides a way to reference projects that were created manually, or outside of Premake.
+Provides a way to reference projects that were created manually, or outside of Premake.
 
 ```lua
 external ("project")
 ```
-The external() function behaves the same as project(), taking a name argument that is used as the project's file name.
+
+The `external()` function behaves the same as [project()](project), taking a name argument that is used as the project's file name.
 
 ### Parameters ###
 
-*project* is name of the project. If no explicit filename is provided (using [filename](filename)) the appropriate file extension will be added for the current action: ".vcproj" for Visual Studio 2008, ".vcxproj" for Visual Studio 2010, etc.
+`project` is name of the project. If no explicit filename is provided (using [filename](filename)) the appropriate file extension will be added for the current action: ".vcproj" for Visual Studio 2008, ".vcxproj" for Visual Studio 2010, etc.
 
 ### Availability ###
 
 Premake 5.0 or later; currently Visual Studio only.
 
-## Examples ##
+### Examples ###
 
 ```lua
 external "MyExternalProject"
@@ -22,8 +23,6 @@ external "MyExternalProject"
    kind "StaticLib"
    language "C++"
 ```
-
-The external() function behaves the same as project(), taking a name argument that is used as the project's file name.
 
 The calls to uuid(), kind(), and language() are mandatory; this information is needed to properly assemble the Premake-generated solution. The call to location() is optional and used to locate the directory containing the external project file.
 

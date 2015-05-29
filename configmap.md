@@ -7,21 +7,21 @@ configmap {
 
 You may map multiple configurations in a single configuration map.
 
+### Parameters ###
+
+`sln_cfg` is the solution configuration being mapped. It can be a string representing a build configuration or a platform, or a table holding a build configuration/platform pair.
+
+`prj_cfg` is the project configuration to which the solution configuration should be mapped. It may also be a string or a build configuration/platform pair.
+
 ### Applies To ###
 
 Projects.
-
-### Parameters ###
-
-_sln_cfg_ is the solution configuration being mapped. It can be a string representing a build configuration or a platform, or a table holding a build configuration/platform pair.
-
-_prj_cfg_ is the project configuration to which the solution configuration should be mapped. It may also be a string or a build configuration/platform pair.
 
 ### Availability ###
 
 5.0 or later.
 
-## Examples ##
+### Examples ###
 
 The solution contains four build configurations, while the project contains only the standard Debug and Release. Map the extra solution configurations to Debug and Release.
 
@@ -58,3 +58,7 @@ project "MyEmbeddedProject"
 -- this one does not
 project "MyHostProject"
 ```
+
+### See Also ###
+
+* [Configurations and Platforms](Configurations-and-Platforms)

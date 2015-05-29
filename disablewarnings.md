@@ -1,4 +1,4 @@
-The **disablewarnings** function disables specific warnings.
+Disables specific compiler warnings.
 
 ```lua
 disablewarnings { "warnings" }
@@ -6,17 +6,17 @@ disablewarnings { "warnings" }
 
 ### Parameters ###
 
-**warnings** is a list of warnings to disable.
+`warnings` is a list of warnings to disable.
 
 For Visual Studio, the MSC warning number should be used to specify the warning. On other compilers, the warning should be identified by name.
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 
-Premake 5.0.
+Premake 5.0 or later.
 
 ### See Also ###
 
