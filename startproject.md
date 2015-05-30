@@ -6,19 +6,19 @@ startproject "name"
 
 Startup projects are currently only supported by Visual Studio.
 
-## Applies To ##
+### Parameters ###
+
+`name` is the name of the startup project. This should match the name provided in the call to project(), where the project is defined.
+
+### Applies To ###
 
 Solutions.
 
-## Parameters ##
-
-*name* is the name of the startup project. This should match the name provided in the call to project(), where the project is defined.
-
-## Availability ##
+### Availability ###
 
 5.0 or later.
 
-## Examples ##
+### Examples ###
 
 ```lua
 solution "MySolution"

@@ -1,27 +1,24 @@
-The **targetdir** function sets the destination directory for the compiled binary target.
+Sets the destination directory for the compiled binary target.
 
 ```lua
 targetdir ("path")
 ```
 
-By default, the generated project files will place their compiled output in the same directory as the script. The **targetdir** function allows you to change this location.
+By default, the generated project files will place their compiled output in the same directory as the script. The `targetdir` function allows you to change this location.
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`path` is the file system path to the directory where the compiled target file should be stored. It is specified relative to the currently executing script file.
 
-## Parameters ##
+### Applies To ###
 
-*path* is the file system path to the directory where the compiled target file should be stored. It is specified relative to the currently executing script file.
+Project configurations.
 
-## See Also ##
+### Availability ###
 
- * [targetname](targetname)
- * [targetextension](targetextension)
- * [targetprefix](targetprefix)
- * [targetsuffix](targetsuffix)
+Premake 4.0 or later.
 
-## Examples ##
+### Examples ###
 
 This project separates its compiled output by configuration type.
 
@@ -34,3 +31,10 @@ project "MyProject"
   configuration "Release"
     targetdir "bin/release"
 ```
+
+### See Also ###
+
+ * [targetname](targetname)
+ * [targetextension](targetextension)
+ * [targetprefix](targetprefix)
+ * [targetsuffix](targetsuffix)

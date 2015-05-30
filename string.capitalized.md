@@ -6,7 +6,7 @@ s = string.capitalize("s")
 
 ### Parameters ###
 
-*s* is the string value to be capitalized.
+`s` is the string value to be capitalized.
 
 
 ### Return Value ###

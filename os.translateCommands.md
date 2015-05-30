@@ -6,9 +6,9 @@ cmd = os.translateCommands("cmd", map)
 
 ### Parameters ###
 
-*cmd* is the command line to be translated. May be a single string or an array of strings.
+`cmd` is the command line to be translated. May be a single string or an array of strings.
 
-*map* is either an [OS identifier](system) (e.g. "windows") to use one of Premake's built-in token mappings, or a table containing a custom mapping. If omitted, the currently targeted OS identifier will be used.
+`map` is either an [OS identifier](system) (e.g. "windows") to use one of Premake's built-in token mappings, or a table containing a custom mapping. If omitted, the currently targeted OS identifier will be used.
 
 
 ### Return Value ###

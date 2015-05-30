@@ -1,4 +1,4 @@
-The **kind** function sets the kind of binary object being created by the project or configuration, such as a console or windowed application, or a shared or static library.
+Sets the kind of binary object being created by the project or configuration, such as a console or windowed application, or a shared or static library.
 
 ```lua
 kind ("kind")
@@ -6,7 +6,7 @@ kind ("kind")
 
 ### Parameters ###
 
-*kind* is one of the following string identifiers:
+`kind` is one of the following string identifiers:
 
 |             |                                                         |
 |-------------|---------------------------------------------------------|
@@ -21,12 +21,11 @@ kind ("kind")
 
 ### Applies To ###
 
-Solutions, projects, and project configurations.
+Project configurations.
 
 ### Availability ###
 
 The **Makefile, Utility, ** and **None** kinds are only available in Premake 5.0 and later, and are currently only supported for Visual Studio.
-
 
 ### Examples ###
 

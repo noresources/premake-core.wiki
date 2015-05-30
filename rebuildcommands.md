@@ -1,4 +1,4 @@
-The **rebuildcommands** function specifies one or more shell commands to be executed to rebuild a [Makefile project](Makefile_Projects).
+Specifies one or more shell commands to be executed to rebuild a [Makefile project](Makefile_Projects).
 
 ```lua
 rebuildcommands { "commands" }
@@ -6,7 +6,7 @@ rebuildcommands { "commands" }
 
 ### Parameters ###
 
-*commands* specifies a list of one or more shell commands to be executed. The commands may use tokens.
+`commands` specifies a list of one or more shell commands to be executed. The commands may use [tokens](Tokens).
 
 ### Applies To ###
 
@@ -16,7 +16,7 @@ rebuildcommands { "commands" }
 
 Premake 5.0 or later.
 
-## Examples ##
+### Examples ###
 
 Use a [Makefile project](Makefile_Projects) to execute an external makefile.
 

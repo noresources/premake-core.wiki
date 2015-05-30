@@ -6,7 +6,7 @@ string.lines("str")
 
 ### Parameters ###
 
-*str* is the string to be tested.
+`str` is the string to be tested.
 
 
 ### Return Value ###

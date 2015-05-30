@@ -1,4 +1,4 @@
-The **solution** function creates a new solution, and make it the active configuration scope.
+Creates a new solution, and make it the active configuration scope.
 
 ```lua
 solution ("name")
@@ -8,13 +8,17 @@ Solutions are the top-level objects in a Premake build script, and are synonymou
 
 ### Parameters ###
 
-*name* is a unique name for the solution. If a solution with the given name already exists, it is made active and returned.
+`name` is a unique name for the solution. If a solution with the given name already exists, it is made active and returned.
 
 If no name is given, the current solution scope is returned, and also made active.
 
-If "*" is used, the "root" configuration scope, which applies to all solutions, is selected and nil is returned.
+If "\*" is used, the "root" configuration scope, which applies to all solutions, is selected and nil is returned.
 
 By default, the project name will be used as the file name of the generated project file; be careful with spaces and special characters. You can override this default with the [filename](filename) call.
+
+### Availability ###
+
+Premake 4.0 or later.
 
 ### Examples ###
 

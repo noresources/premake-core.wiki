@@ -1,4 +1,4 @@
-The **pchheader** function specifies the #include form of the precompiled header file name.
+Specifies the #include form of the precompiled header file name.
 
 ```lua
 pchheader ("name.h")
@@ -8,7 +8,7 @@ See [Precompiled Headers](Precompiled_Headers) for more information.
 
 ### Parameters ###
 
-*name.h* is the name of the precompiled header, *as it is specified in the #include statements of the project source code. If your source code includes the header like this:
+`name.h` is the name of the precompiled header, as it is specified in the #include statements of the project source code. If your source code includes the header like this:
 
 ```c
 #include "myproject.h"

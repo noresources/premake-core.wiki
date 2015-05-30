@@ -1,4 +1,4 @@
-The **os.locate** function searches the [Premake path](Locating-Scripts) for a file.
+Searches the [Premake path](Locating-Scripts) for a file.
 
 ```lua
 os.locate("file_name")
@@ -6,7 +6,7 @@ os.locate("file_name")
 
 ### Parameters ###
 
-*file_name* is file name for which to search. It may contain some path information, e.g `xcode/xcode.lua`.
+`file_name` is file name for which to search. It may contain some path information, e.g `xcode/xcode.lua`.
 
 
 ### Return Value ###

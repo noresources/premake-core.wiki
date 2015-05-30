@@ -6,7 +6,7 @@ p = path.getname("path")
 
 ### Parameters ###
 
-*path* is the file system path to be split.
+`path` is the file system path to be split.
 
 
 ### Return Value ###

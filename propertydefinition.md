@@ -1,6 +1,4 @@
-The **propertydefinition** function creates a new property for a [custom rule](Custom-Rules).
-
-specifies how a file or set of files should be treated during the compilation process. It is usually paired with a filter to select a file set. If no build action is specified for a file a default action will be used, based on the file's extension.
+Creates a new property for a [custom rule](Custom-Rules).
 
 ```lua
 propertydefinition {
@@ -18,6 +16,7 @@ Custom rules, and therefore property definitions, are currently only supported f
 The property definition is specified as a table with the following values. Note that no data validation is currently performed on property definition parameters at this time.
 
 #### name ####
+
 Required; a name for the rule that will be unique in the projects where it is used. This name will be used as the name of the corresponding XML elements in Visual Studio rule files, so avoid spaces and other special characters.
 
 #### kind ####

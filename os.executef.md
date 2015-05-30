@@ -1,4 +1,4 @@
-Execute a system command, just like **os.execute**, but accepting a format string and values as arguments.
+Execute a system command, just like `os.execute()`, but accepting a format string and values as arguments.
 
 ```lua
 os.executef("format", ...)
@@ -6,7 +6,7 @@ os.executef("format", ...)
 
 ### Parameters ###
 
-*format* is a printf-style formatting string (see Lua's [string.format()](http://stackoverflow.com/questions/1811884/lua-string-format-options) for examples), followed by a corresponding list of values for token substitution.
+`format` is a printf-style formatting string (see Lua's [string.format()](http://stackoverflow.com/questions/1811884/lua-string-format-options) for examples), followed by a corresponding list of values for token substitution.
 
 
 ### Return Value ###

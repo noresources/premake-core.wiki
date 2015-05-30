@@ -1,20 +1,22 @@
-The **resoptions** function passes arguments directly to the resource compiler command line without translation.
+Passes arguments directly to the resource compiler command line without translation.
 
 ```lua
 resoptions { "options" }
 ```
 
-If a project includes multiple calls to **resoptions** the lists are concatenated, in the order in which they appear in the script.
+### Parameters ###
 
-## Applies To ##
+`options` is a list of resource compiler flags and options, specific to a particular compiler.
 
-Solutions, projects, configurations
+### Applies To ###
 
-## Parameters ##
+Project configurations.
 
-*options* is a list of resource compiler flags and options, specific to a particular compiler.
+### Availability ###
 
-## Examples ##
+Premake 4.0 or later.
+
+### Examples ###
 
 Use `pkg-config` style configuration when building on Linux with GCC. Build options are always compiler specific and should be targeted to a particular toolset.
 

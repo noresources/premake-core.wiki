@@ -6,17 +6,17 @@ syslibdirs { "paths" }
 
 For Visual Studio, these paths are placed in the "VC++ Directories" properties panel. For all other tools they are treated as a normal library search path.
 
+### Parameters ###
+
+`paths` specifies a list of library search directories. Paths should be specified relative to the currently running script file.
+
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 
 Premake 5.0 or later.
-
-### Parameters ###
-
-*paths* specifies a list of library search directories. Paths should be specified relative to the currently running script file.
 
 ### Examples ###
 

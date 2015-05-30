@@ -7,7 +7,7 @@ table.extract(arr, "key")
 
 ### Parameters ###
 
-*arr* is an array of tables. *key* is the name of the field to be extracted.
+`arr` is an array of tables. `key` is the name of the field to be extracted.
 
 
 ### Return Value ###

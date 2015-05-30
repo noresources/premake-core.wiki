@@ -8,17 +8,17 @@ For Visual Studio, these paths are placed in the "VC++ Directories" properties p
 
 Include files located via a system include directory are treated as correct: no warnings will be shown for the contents of the file.
 
+### Parameters ###
+
+*paths* specifies a list of include file search directories. Paths should be specified relative to the currently running script file.
+
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 
 Premake 5.0 or later.
-
-### Parameters ###
-
-*paths* specifies a list of include file search directories. Paths should be specified relative to the currently running script file.
 
 ### Examples ###
 

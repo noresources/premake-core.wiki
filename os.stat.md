@@ -1,4 +1,4 @@
-The **os.stat** function retrieves information about a file.
+Function retrieves information about a file.
 
 ```lua
 info = os.stat("path")
@@ -6,7 +6,7 @@ info = os.stat("path")
 
 ### Parameters ###
 
-*path* is the file system path to the file for which to retrieve information.
+`path` is the file system path to the file for which to retrieve information.
 
 
 ### Return Value ###
@@ -21,7 +21,7 @@ If successful, a table of values:
 
 ### Availability ###
 
-Premake 4.0 or later.
+Premake 4.4 or later.
 
 
 ### See Also ###

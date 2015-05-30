@@ -1,16 +1,20 @@
-The **prelinkmessage** function specifies a message to display to the user before starting execution of any specified [pre-link commands](prelinkcommands).
+Specifies a message to display to the user before starting execution of any specified [pre-link commands](prelinkcommands).
 
 ```lua
 prelinkmessage ("message")
 ```
 
+### Parameters ###
+
+`message` is the message to be displayed.
+
 ### Applies To ###
 
 Project configurations.
 
-### Parameters ###
+### Availability ###
 
-*message* is the message to be displayed.
+Premake 4.4 or later.
 
 ### Examples ###
 

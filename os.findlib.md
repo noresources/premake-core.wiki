@@ -6,7 +6,7 @@ p = os.findlib("libname")
 
 ### Parameters ###
 
-*libname* is name of the library to locate. It may be specified with (libX11.so) or without (X11) system-specific decorations.
+`libname` is name of the library to locate. It may be specified with (libX11.so) or without (X11) system-specific decorations.
 
 
 ### Return Value ###
@@ -17,4 +17,3 @@ The path containing the library file, if found. Otherwise, nil.
 ### Availability ###
 
 Premake 4.0 or later.
-

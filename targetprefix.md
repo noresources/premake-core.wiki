@@ -1,27 +1,24 @@
-The **targetprefix** function specifies the file name prefix for the compiled binary target.
+Specifies the file name prefix for the compiled binary target.
 
 ```lua
 targetprefix ("prefix")
 ```
 
-By default, the system naming convention will be used: a "lib" prefix for POSIX libraries (as in **libMyProject.so**), and no prefix elsewhere. The **targetprefix** function allows you to change this default.
+By default, the system naming convention will be used: a "lib" prefix for POSIX libraries (as in `libMyProject.so`), and no prefix elsewhere. The `targetprefix` function allows you to change this default.
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`prefix` is the new file name prefix.
 
-## Parameters ##
+### Applies To ###
 
-*prefix* is the new file name prefix.
+Project configurations.
 
-## See Also ##
+### Availability ###
 
- * [targetname](targetname)
- * [targetdir](targetdir)
- * [targetextension](targetextension)
- * [targetsuffix](targetsuffix)
+Premake 4.0 or later.
 
-## Examples ##
+### Examples ###
 
 ```lua
 targetprefix "plugin"
@@ -32,3 +29,10 @@ The prefix may also be set to an empty string for no prefix.
 ```lua
 targetprefix ""
 ```
+
+### See Also ###
+
+ * [targetname](targetname)
+ * [targetdir](targetdir)
+ * [targetextension](targetextension)
+ * [targetsuffix](targetsuffix)

@@ -1,4 +1,4 @@
-The **platforms** function specifies a set of build platforms, which act as another configuration axis when building.
+Specifies a set of build platforms, which act as another configuration axis when building.
 
 ```lua
 platforms { "names" }
@@ -8,7 +8,7 @@ The platforms listed here are just names to be displayed in the IDE, with no int
 
 ### Parameters ###
 
-**names** is a list of platform names. Spaces are allowed, but may make using certain Premake features, such as command-line configuration selection, more difficult.
+`names` is a list of platform names. Spaces are allowed, but may make using certain Premake features, such as command-line configuration selection, more difficult.
 
 ### Applies To ###
 
@@ -18,7 +18,7 @@ Solutions and projects.
 
 Premake 5.0 or later.
 
-## Examples ##
+### Examples ###
 
 Specify debug and release configurations for a solution, with static and shared library "platforms" in 32- and 64-bit variations.
 
@@ -45,7 +45,7 @@ solution "MySolution"
 ```
 
 
-## See Also ##
+### See Also ###
 
 * [Configurations and Platforms](Configurations_and_Platforms)
 * [configurations](configurations)

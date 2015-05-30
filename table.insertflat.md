@@ -6,12 +6,12 @@ table.insertflat(arr, values)
 
 ### Parameters ###
 
-*arr* is a table containing indexed elements. *values* is a value or array of values to insert.
+`arr` is a table containing indexed elements. `values` is a value or array of values to insert.
 
 
 ### Return Value ###
 
-Returns *arr* with the new values added in place.
+Returns `arr` with the new values added in place.
 
 
 ### Availability ###

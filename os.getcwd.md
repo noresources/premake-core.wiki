@@ -1,4 +1,4 @@
-The **os.getcwd** function gets the current working directory.
+Gets the current working directory.
 
 ```lua
 cwd = os.getcwd()
@@ -12,8 +12,12 @@ None.
 
 The full path to the current working directory.
 
+### Availability ###
+
+Premake 4.0 or later.
 
 ### See Also ###
 
 * [os.chdir](os.chdir)
 * [os.mkdir](os.mkdir)
+* [os.realpath](os.realpath)

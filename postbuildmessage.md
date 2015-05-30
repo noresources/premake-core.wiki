@@ -1,16 +1,21 @@
-The **postbuildmessage** function specifies a message to display to the user before starting execution of any specified [post-build commands](postbuildcommands).
+Specifies a message to display to the user before starting execution of any specified [post-build commands](postbuildcommands).
 
 ```lua
 postbuildmessage ("message")
 ```
 
+### Parameters ###
+
+`message` is the message to be displayed.
+
 ### Applies To ###
 
 Project configurations.
 
-### Parameters ###
+### Availability ###
 
-*message* is the message to be displayed.
+Premake 5.0 or later.
+
 
 ### Examples ###
 
@@ -20,7 +25,7 @@ project "MyProject"
    postbuildmessage "Copying dependencies..."
 ```
 
-## See Also ##
+### See Also ###
 
 * [postbuildcommands](postbuildcommands)
 * [prebuildmessage](prebuildmessage)

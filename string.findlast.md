@@ -6,7 +6,7 @@ string.findlast("str", "pattern", plain)
 
 ### Parameters ###
 
-*str* is the string to be searched. *pattern* is the pattern to search for; it may use Lua's pattern matching syntax. If *plain* is true, no pattern matching will be performed (faster).
+`str` is the string to be searched. `pattern` is the pattern to search for; it may use Lua's pattern matching syntax. If `plain` is true, no pattern matching will be performed (faster).
 
 
 ### Return Value ###

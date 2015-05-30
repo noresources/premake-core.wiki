@@ -1,4 +1,4 @@
-The **includeexternal** function evaluates a script, and marks any containers created by that script as external.
+Evaluates a script, and marks any containers created by that script as external.
 
 ```lua
 includeexternal("path")
@@ -11,7 +11,12 @@ With this function, you can include a script which may contain one or more proje
 
 ### Parameters ###
 
-*path* is the file system path to a script file or a directory. See [include()](include) for a more complete description.
+`path` is the file system path to a script file or a directory. See [include()](include) for a more complete description.
+
+
+### Availability ###
+
+Premake 5.0 or later.
 
 
 ### See Also ###

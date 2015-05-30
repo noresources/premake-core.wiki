@@ -6,7 +6,7 @@ copy = table.arraycopy(tbl)
 
 ### Parameters ###
 
-*tbl* is the table to be copied.
+`tbl` is the table to be copied.
 
 
 ### Return Value ###

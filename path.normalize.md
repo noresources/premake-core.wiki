@@ -1,4 +1,4 @@
-The **path.normalize** function tries to create a clean file system representation of a path.
+Tries to create a clean file system representation of a path.
 
 ```lua
 path.normalize("path")
@@ -9,7 +9,7 @@ Normalization includes removing duplicate and trailing slashes, leading "./" seq
 
 ### Parameters ###
 
-*path* is the path to be normalized.
+`path` is the path to be normalized.
 
 
 ### Return Value ###

@@ -1,4 +1,4 @@
-The **os.isdir** function checks for the existence of directory.
+Checks for the existence of directory.
 
 ```lua
 os.isdir("path")
@@ -6,7 +6,7 @@ os.isdir("path")
 
 ### Parameters ###
 
-*path* is the file system path to check.
+`path` is the file system path to check.
 
 
 ### Return Value ###

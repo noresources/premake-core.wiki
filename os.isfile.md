@@ -1,4 +1,4 @@
-The **os.isfile** function checks for the existence of file.
+Checks for the existence of file.
 
 ```lua
 os.isfile("path")
@@ -6,7 +6,7 @@ os.isfile("path")
 
 ### Parameters ###
 
-*path* is the file system path to check.
+`path` is the file system path to check.
 
 
 ### Return Value ###

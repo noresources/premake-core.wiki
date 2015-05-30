@@ -6,12 +6,12 @@ table.replace(tbl, value, replacement)
 
 ### Parameters ###
 
-*tbl* is the table to be modified. *value* is the value to be replaced, and *replacement* is the new value to use.
+`tbl` is the table to be modified. `value` is the value to be replaced, and `replacement` is the new value to use.
 
 
 ### Return Value ###
 
-Returns *tbl*, modified in place with the replacement values.
+Returns `tbl`, modified in place with the replacement values.
 
 
 ### Availability ###

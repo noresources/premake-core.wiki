@@ -6,7 +6,7 @@ path.replaceextension("path", "new_extension")
 
 ### Parameters ###
 
-*path* is the file system path on which the extension should be replaced. *new_extension* is the replacement file extension.
+`path` is the file system path on which the extension should be replaced. `new_extension` is the replacement file extension.
 
 
 ### Return Value ###

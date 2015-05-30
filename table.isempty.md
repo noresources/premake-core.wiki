@@ -7,7 +7,7 @@ table.isempty(tbl)
 
 ### Parameters ###
 
-*tbl* is the table to be tested.
+`tbl` is the table to be tested.
 
 
 ### Return Value ###

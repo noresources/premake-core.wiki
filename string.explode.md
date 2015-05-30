@@ -6,7 +6,7 @@ parts = string.explode("str", "pattern")
 
 ### Parameters ###
 
-*str* is the string to be split. *pattern* is the separator pattern at which to split; it may use Lua's pattern matching syntax.
+`str` is the string to be split. *pattern* is the separator pattern at which to split; it may use Lua's pattern matching syntax.
 
 
 ### Return Value ###

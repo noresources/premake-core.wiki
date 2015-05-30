@@ -1,4 +1,4 @@
-The **os.mkdir** function creates a new directory.
+Creates a new file system directory.
 
 ```lua
 os.mkdir("path")
@@ -6,7 +6,7 @@ os.mkdir("path")
 
 ### Parameters ###
 
-*path* is the file system path to be created.
+`path` is the file system path to be created.
 
 
 ### Return Value ###

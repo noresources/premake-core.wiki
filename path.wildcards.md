@@ -6,7 +6,7 @@ p = path.wildcards("pattern")
 
 ### Parameters ###
 
-*pattern* is a file system path which may contain one more \* (shallow match) or \*\* (recursive match) sequences.
+`pattern` is a file system path which may contain one more `\*` (shallow match) or `\*\*` (recursive match) sequences.
 
 
 ### Return Value ###

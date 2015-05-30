@@ -1,4 +1,4 @@
-The **undefines** function removes preprocessor or compiler symbols from a project.
+Removes preprocessor or compiler symbols from a project.
 
 ```lua
 undefines { "symbols" }
@@ -6,15 +6,19 @@ undefines { "symbols" }
 
 If a project includes multiple calls to **undefines** the lists are concatenated, in the order in which they appear in the script.
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`symbols` specifies a list of symbols to be undefined.
 
-## Parameters ##
+### Applies To ###
 
-*symbols* specifies a list of symbols to be undefined.
+Project configurations.
 
-## Examples ##
+### Availability ###
+
+Premake 5.0 or later
+
+### Examples ###
 
 Undefine two symbols in the current project.
 

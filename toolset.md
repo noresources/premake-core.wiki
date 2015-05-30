@@ -1,4 +1,4 @@
-The **toolset** function selects the compiler, linker, etc. which are used to build a project or configuration.
+Selects the compiler, linker, etc. which are used to build a project or configuration.
 
 ```lua
 toolset ("identifier")
@@ -8,18 +8,19 @@ If no toolset is specified for a configuration, the system or IDE default will b
 
 ### Parameters ###
 
-*identifier* is a string identifier for the toolset. Premake includes the following toolsets by default; others may be added by third-party modules:
+`identifier` is a string identifier for the toolset. Premake includes the following toolsets by default; others may be added by third-party modules:
 
-  * `clang`: [Clang](http://clang.llvm.org)
-  * `dotnet`: The system's default C# compiler
-  * `gcc`: [GNU Compiler Collection](https://gcc.gnu.org)
-  * `msc`: Microsoft C/C++ compiler
+|------------|------------------------------------------------|
+| `clang`    | [Clang](http://clang.llvm.org)                 |
+| `dotnet`   | The system's default C# compiler               |
+| `gcc`      | [GNU Compiler Collection](https://gcc.gnu.org) |
+| `msc`      | Microsoft C/C++ compiler                       |
 
 If a specific toolset version is desired, it may be specified as part of the identifer, separated by a dash. See the examples below.
 
 ### Applies To ###
 
-Any configurations.
+Project configurations.
 
 ### Availability ###
 

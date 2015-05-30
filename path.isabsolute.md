@@ -1,4 +1,4 @@
-The **path.isabsolute** function determines if a given file system path is absolute.
+Determines if a given file system path is absolute.
 
 ```lua
 path.isabsolute("path")
@@ -6,7 +6,7 @@ path.isabsolute("path")
 
 ### Parameters ###
 
-*path* is the file system path to check.
+`path` is the file system path to check.
 
 ### Return Value ###
 

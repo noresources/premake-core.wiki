@@ -1,17 +1,20 @@
-The **makesettings** function adds arbitrary GNU make markup to a generated Makefile.
+Adds arbitrary GNU make markup to a generated Makefile.
 
 ```lua
 makesettings { "values" }
 ```
 
+Only used for makefile generating actions.
+
+
 ### Parameters ###
 
-*values* specifies one or more lines to be written to the Makefile.
+`values` specifies one or more lines to be written to the Makefile.
 
 
 ### Applies To ###
 
-Configurations. Only used for makefile generating actions.
+Project configurations.
 
 
 ### Availability ###

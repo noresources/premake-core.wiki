@@ -6,14 +6,14 @@ path.hasextension("path", "ext")
 
 ### Parameters ###
 
-*path* is the file system path to be tested.
+`path` is the file system path to be tested.
 
-*ext* is the file extension to check. May be a single string or an array of strings.
+`ext` is the file extension to check. May be a single string or an array of strings.
 
 
 ### Return Value ###
 
-True if *path* matches any of the provided file extensions.
+True if `path` matches any of the provided file extensions.
 
 
 ### Availability ###

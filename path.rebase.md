@@ -6,9 +6,9 @@ path.rebase("relative_path", "old_base", "new_base")
 
 ### Parameters ###
 
-*relative_path* is a file system path, specified relative to *old_base*, which is to be rebased.
+`relative_path` is a file system path, specified relative to `old_base`, which is to be rebased.
 
-*new_base* is the location from which it should be made relative.
+`new_base` is the location from which it should be made relative.
 
 
 ### Return Value ###

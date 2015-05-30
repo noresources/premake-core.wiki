@@ -1,20 +1,22 @@
-The **resdefines** function specifies preprocessor symbols for the resource compiler.
+Specifies preprocessor symbols for the resource compiler.
 
 ```lua
 resdefines { "symbols" }
 ```
 
-If a project includes multiple calls to **resdefines** the lists are concatenated, in the order in which they appear in the script.
+### Parameters ###
 
-## Applies To ##
+`symbols` specifies a list of symbols to be defined.
 
-Solutions, projects, and configurations.
+### Applies To ###
 
-## Parameters ##
+Project configurations.
 
-*symbols* specifies a list of symbols to be defined.
+### Availability ###
 
-## Examples ##
+Premake 4.0 or later.
+
+### Examples ###
 
 Define two new symbols in the current project.
 

@@ -6,7 +6,7 @@ matches = os.matchfiles("pattern")
 
 ### Parameters ###
 
-*pattern* is the file system path to search. It may contain single (non-recursive) or double (recursive) asterisk wildcard patterns.
+`pattern` is the file system path to search. It may contain single (non-recursive) or double (recursive) asterisk wildcard patterns.
 
 
 

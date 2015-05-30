@@ -1,4 +1,4 @@
-The **vectorextensions** function specifies the level of vector processing extensions to enable while compiling the target configuration.
+Specifies the level of vector processing extensions to enable while compiling the target configuration.
 
 ```lua
 vectorextensions "level"
@@ -8,7 +8,7 @@ If no value is set for a configuration, the toolset's default vector extension s
 
 ### Parameters ###
 
-*level* specifies the desired level of vector processing instructions; one of the following:
+`level` specifies the desired level of vector processing instructions; one of the following:
 
 | Value       | Description                                            |
 |-------------|--------------------------------------------------------|
@@ -19,19 +19,19 @@ If no value is set for a configuration, the toolset's default vector extension s
 
 ### Applies To ###
 
-Solutions, projects, and project configurations.
+Project configurations.
 
 ### Availability ###
 
 Premake 5.0.
 
-## Examples ##
+### Examples ###
 
 ```lua
 -- Enable SSE2 vector processing
 vectorextensions "SSE2"
 ```
 
-## See Also ##
+### See Also ###
 
 * [floatingpoint](floatingpoint)

@@ -1,27 +1,32 @@
-The **objdir** function sets the directory where object and other intermediate files should be placed when building a project.
+Sets the directory where object and other intermediate files should be placed when building a project.
 
 ```lua
 objdir ("path")
 ```
 
-By default, intermediate files will be stored in a directory named "obj" in the same directory as the project. The **objdir** function allows you to change this location.
+By default, intermediate files will be stored in a directory named "obj" in the same directory as the project. The `objdir` function allows you to change this location.
 
 To avoid conflicts between build configurations, Premake will ensure that each intermediate directory is unique by appending one or more of the build configuration name, platform name, or project name. You may use the "!" prefix to prevent this behavior, and allow overlapping intermediate directories. See the examples below for more information.
 
 
 ### Parameters ###
 
-*path* is the directory where the object and intermediate files should be stored, specified relative to the currently executing script file. [Tokens](Tokens) maybe be used.
+`path` is the directory where the object and intermediate files should be stored, specified relative to the currently executing script file. [Tokens](Tokens) maybe be used.
 
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
+
+
+### Availability ###
+
+Premake 4.0 or later. The "!" prefix was introduced in Premake 5.0.
 
 
 ### Examples ###
 
-Use a directory named "obj" (the default) for intermediate files. Actual directories will be **obj/Debug** and **obj/Release**.
+Use a directory named "obj" (the default) for intermediate files. Actual directories will be `obj/Debug` and `obj/Release`.
 
 ```lua
 solution "MySolution"
@@ -31,7 +36,7 @@ project "MyProject"
    objdir "obj"
 ```
 
-Use a directory named "obj" (the default) for intermediate files. Actual directories will be **obj/Debug/x32**, **obj/Debug/x64**, **obj/Release/x32**, and**obj/Release/x64**.
+Use a directory named "obj" (the default) for intermediate files. Actual directories will be `obj/Debug/x32`, `obj/Debug/x64`, `obj/Release/x32`, and `obj/Release/x64`.
 
 ```lua
 solution "MySolution"
@@ -42,7 +47,7 @@ project "MyProject"
    objdir "obj"
 ```
 
-Use tokens to reformat the path. Since the end result is unique, Premake will not append any extra directories. Actual directories will be **obj/x32_Debug**, **obj/x64_Debug**, **obj/x32_Release**, and**obj/x64_Release**.
+Use tokens to reformat the path. Since the end result is unique, Premake will not append any extra directories. Actual directories will be `obj/x32_Debug`, `obj/x64_Debug`, `obj/x32_Release`, and `obj/x64_Release`.
 
 ```lua
 solution "MySolution"

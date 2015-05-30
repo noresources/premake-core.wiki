@@ -1,4 +1,4 @@
-The **path.translate** function converts the file separators in a path.
+Converts the file separators in a path.
 
 ```lua
 path.translate("path", "newsep")
@@ -6,7 +6,7 @@ path.translate("path", "newsep")
 
 ### Parameters ###
 
-*path* is the file system path to translate; *newsep* is the new path separator. If *newsep* is not specified a Windows-style backslash is assumed.
+`path` is the file system path to translate; `newsep` is the new path separator. If `newsep` is not specified a Windows-style backslash is assumed.
 
 
 ### Return Value ###

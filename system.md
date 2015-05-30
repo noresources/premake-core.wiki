@@ -1,14 +1,14 @@
-The **system** function specifies the target operating system.
+Specifies the target operating system.
 
 ```lua
 system ("value")
 ```
 
-If no system is specified, Premake will identify and target the current operating system. This can be overridden with the **--os** command line argument, providing one the system identifiers below.
+If no system is specified, Premake will identify and target the current operating system. This can be overridden with the `--os` command line argument, providing one the system identifiers below.
 
 ### Parameters ###
 
-*value* is one of:
+`value` is one of:
 
 * aix
 * bsd
@@ -24,7 +24,7 @@ More values may be added by [add-on modules](Modules).
 
 ### Applies To ###
 
-Any configuration.
+Project configurations.
 
 ### Availability ###
 

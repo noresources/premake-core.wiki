@@ -6,12 +6,12 @@ path.iscfile("path")
 
 ### Parameters ###
 
-*path* is the file system path to be tested.
+`path` is the file system path to be tested.
 
 
 ### Return Value ###
 
-True if the path matches a well-known C file extension, which currently includes **.c, .s,** and **.m**.
+True if the path matches a well-known C file extension, which currently includes `.c`, `.s`, and `.m`.
 
 
 ### Availability ###

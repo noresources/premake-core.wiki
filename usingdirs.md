@@ -1,18 +1,20 @@
-The **usingdirs** function specifies the file search paths for **using** statements.
+Specifies the file search paths for `using` statements.
 
 ```lua
 usingsdirs { "paths" }
 ```
 
-If a project includes multiple calls to **usingdirs** the lists are concatenated, in the order in which they appear in the script.
-
 ### Parameters ###
 
-*paths* specifies a list of file search directories. Paths should be specified relative to the currently running script file.
+`paths` specifies a list of file search directories. Paths should be specified relative to the currently running script file.
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
+
+### Availability ###
+
+Premake 5.0 or later.
 
 ### Examples ###
 

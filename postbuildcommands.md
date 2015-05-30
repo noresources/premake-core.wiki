@@ -1,23 +1,22 @@
-The **postbuildcommands** function specifies shell commands to run after build is finished.
+Specifies shell commands to run after build is finished.
 
 ```lua
 postbuildcommands { "commands" }
 ```
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`commands` is one or more shell commands. These commands will be passed to the shell exactly as entered, including path separators and the like.
 
-## Parameters ##
+### Applies To ###
 
-*commands* is one or more shell commands. These commands will be passed to the shell exactly as entered, including path separators and the like.
+Project configurations.
 
-## See Also ##
+### Availability ###
 
- * [prebuildcommands](prebuildcommands)
- * [prelinkcommands](prelinkcommands)
+Premake 4.4 or later.
 
-## Examples ##
+### Examples ###
 
 ```lua
 configuration "windows"
@@ -26,3 +25,8 @@ configuration "windows"
 configuration "not windows"
    postbuildcommands { "cp default.config bin/project.config" }
 ```
+
+### See Also ###
+
+ * [prebuildcommands](prebuildcommands)
+ * [prelinkcommands](prelinkcommands)

@@ -4,8 +4,6 @@ Retrieve version information for the host operating system.
 sysinfo = os.getversion()
 ```
 
-Introduced in **Premake 4.4**, this function has not yet been implemented for all platforms. On platforms where this has not been implemented, it will return zero for all version numbers, and the platform name as the description.
-
 ### Parameters ###
 
 None.
@@ -20,6 +18,8 @@ A table, containing the following key-value pairs:
 | minorversion  | The minor version number                          |
 | revision      | The bug fix release or service pack number        |
 | description   | A human-readable description of the OS version    |
+
+On platforms where this function has not been implemented, it will return zero for all version numbers, and the platform name as the description.
 
 
 ### Availability ###

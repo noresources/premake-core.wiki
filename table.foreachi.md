@@ -6,7 +6,7 @@ table.foreachi(arr, fn)
 
 ### Parameters ###
 
-*arr* is an table containing indexed values. *fn* is the function to call for each non-nil element. The value (not the index) will be passed as the only argument.
+`arr` is an table containing indexed values. `fn` is the function to call for each non-nil element. The value (not the index) will be passed as the only argument.
 
 
 ### Return Value ###

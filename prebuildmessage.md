@@ -1,16 +1,20 @@
-The **prebuildmessage** function specifies a message to display to the user before starting execution of any specified [pre-build commands](prebuildcommands).
+Specifies a message to display to the user before starting execution of any specified [pre-build commands](prebuildcommands).
 
 ```lua
 prebuildmessage ("message")
 ```
 
+### Parameters ###
+
+`message` is the message to be displayed.
+
 ### Applies To ###
 
 Project configurations.
 
-### Parameters ###
+### Availability ###
 
-*message* is the message to be displayed.
+Premake 4.4 or later.
 
 ### Examples ###
 
@@ -20,7 +24,7 @@ project "MyProject"
    prebuildmessage "Copying dependencies..."
 ```
 
-## See Also ##
+### See Also ###
 
 * [prebuildcommands](prebuildcommands)
 * [postbuildmessage](postbuildmessage)

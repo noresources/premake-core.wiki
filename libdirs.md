@@ -1,20 +1,22 @@
-The **libdirs** function specifies the library search paths.
+Specifies the library search paths for the linker.
 
 ```lua
 libdirs { "paths" }
 ```
 
-Library search directories are not well supported by the .NET tools. Visual Studio will change relative paths to absolute, making it difficult to share the generated project. MonoDevelop and SharpDevelop do not support search directories at all, using only the GAC. In general, it is better to include the full (relative) path to the assembly in [links](links) instead. C/C++ projects do not have this limitation.
-
-If a project includes multiple calls to **libdirs** the lists are concatenated, in the order in which they appear in the script.
+Library search directories are not well supported by the .NET tools. Visual Studio will change relative paths to absolute, making it difficult to share the generated project. MonoDevelop does not support search directories at all, using only the GAC. In general, it is better to include the full (relative) path to the assembly in [links](links) instead. C/C++ projects do not have this limitation.
 
 ### Parameters ###
 
-*paths* specifies a list of library search directories. Paths should be specified relative to the currently running script file.
+`paths` specifies a list of library search directories. Paths should be specified relative to the currently running script file.
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
+
+### Availability ###
+
+Premake 4.0 or later.
 
 ### Examples ###
 

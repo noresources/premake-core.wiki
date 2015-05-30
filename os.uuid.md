@@ -1,4 +1,4 @@
-The **os.uuid** function returns a [Universally Unique Identifier](http://en.wikipedia.org/wiki/UUID).
+Returns a [Universally Unique Identifier](http://en.wikipedia.org/wiki/UUID).
 
 ```lua
 id = os.uuid(name)
@@ -6,7 +6,7 @@ id = os.uuid(name)
 
 ### Parameters ###
 
-*name* is an optional string value. If provided, it will be used to create a deterministic, hash-based identifier.
+`name` is an optional string value. If provided, it will be used to create a deterministic, hash-based identifier.
 
 ### Return Value ###
 

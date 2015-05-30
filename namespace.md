@@ -1,4 +1,4 @@
-The **namespace** function sets the root namespace of a project.
+Sets the root namespace of a project.
 
 ```lua
 namespace ("name")
@@ -11,12 +11,18 @@ Currently, this is only applicable to Visual Studio C# projects.
 
 ### Parameters ###
 
-*name* is the desired root namespace for the project.
+`name` is the desired root namespace for the project.
 
 
 ### Applies To ###
 
 Projects.
+
+
+### Availability ###
+
+Premake 5.0 or later.
+
 
 ### Examples ###
 

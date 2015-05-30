@@ -6,7 +6,7 @@ table.translate(arr, translation)
 
 ### Parameters ###
 
-*arr* is the array of values to be translated. *translation* is a key-value table containing the replacement values, or a function taking a single value and returning the translation.
+`arr` is the array of values to be translated. *translation* is a key-value table containing the replacement values, or a function taking a single value and returning the translation.
 
 
 ### Return Value ###

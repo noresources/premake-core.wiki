@@ -1,20 +1,22 @@
-The **includedirs** function specifies the include file search paths.
+Specifies the include file search paths for the compiler.
 
 ```lua
 includedirs { "paths" }
 ```
 
-If a project includes multiple calls to **includedirs** the lists are concatenated, in the order in which they appear in the script.
+### Parameters ###
 
-## Applies To ##
+`paths` specifies a list of include file search directories. Paths should be specified relative to the currently running script file.
 
-Solutions, projects, and configurations.
+### Applies To ###
 
-## Parameters ##
+Project configurations.
 
-*paths* specifies a list of include file search directories. Paths should be specified relative to the currently running script file.
+### Availability ###
 
-## Examples ##
+Premake 4.0 or later.
+
+### Examples ###
 
 Define two include file search paths.
 
@@ -27,3 +29,8 @@ You can also use wildcards to match multiple directories. The * will match again
 ```lua
 includedirs { "../includes/**" }
 ```
+
+### See Also ###
+
+* [forceincludedirs](forceincludedirs)
+* [libdirs](libdirs)

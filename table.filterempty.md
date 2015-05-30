@@ -6,12 +6,12 @@ table.filterempty(arr)
 
 ### Parameters ###
 
-*arr* is the array of values to be filtered.
+`arr` is the array of values to be filtered.
 
 
 ### Return Value ###
 
-Returns *arr* with any empty strings or nil values removed.
+Returns `arr` with any empty strings or nil values removed.
 
 
 ### Availability ###

@@ -1,28 +1,32 @@
-The **targetsuffix** function specifies a file name suffix for the compiled binary target.
+Specifies a file name suffix for the compiled binary target.
 
 ```lua
 targetsuffix ("suffix")
 ```
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`suffix` is the new filename suffix.
 
-## Parameters ##
+### Applies To ###
 
-*suffix* is the new filename suffix.
+Project configurations.
 
-## See Also ##
+### Availability ###
 
- * [targetname](targetname)
- * [targetdir](targetdir)
- * [targetextension](targetextension)
- * [targetprefix](targetprefix)
+Premake 4.0 or later.
 
-## Examples ##
+### Examples ###
 
 ```lua
 -- Add "-d" to debug versions of files
 configuration "Debug"
    targetsuffix "-d"
 ```
+
+### See Also ###
+
+ * [targetname](targetname)
+ * [targetdir](targetdir)
+ * [targetextension](targetextension)
+ * [targetprefix](targetprefix)

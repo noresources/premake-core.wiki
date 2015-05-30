@@ -6,7 +6,7 @@ table.flatten(arr)
 
 ### Parameters ###
 
-*arr* is an table containing indexed values, which may themselves also contain indexed values.
+`arr` is an table containing indexed values, which may themselves also contain indexed values.
 
 
 ### Return Value ###

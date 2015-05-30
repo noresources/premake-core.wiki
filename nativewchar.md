@@ -1,4 +1,4 @@
-The **nativewchar** function enables or disables native wchar (wide character) support by the compiler.
+Enables or disables native wchar (wide character) support by the compiler.
 
 ```lua
 nativewchar "value"
@@ -8,7 +8,7 @@ If no value is set for a configuration, the toolset's default wchar support will
 
 ### Parameters ###
 
-*value* specifies the desired state:
+`value` specifies the desired state:
 
 | Value       | Description                                            |
 |-------------|--------------------------------------------------------|
@@ -18,13 +18,13 @@ If no value is set for a configuration, the toolset's default wchar support will
 
 ### Applies To ###
 
-Solutions, projects, and project configurations.
+Project configurations.
 
 ### Availability ###
 
 Premake 5.0.
 
-## Examples ##
+### Examples ###
 
 ```lua
 nativewchar "Off"

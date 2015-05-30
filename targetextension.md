@@ -1,28 +1,32 @@
-The **targetextension** function specifies the file extension for the compiled binary target.
+Specifies the file extension for the compiled binary target.
 
 ```lua
 targetextension ("ext")
 ```
 
-By default, the project will use the system's normal naming conventions: .exe for Windows executables, .so for Linux shared libraries, and so on. The **targetextension** function allows you to change this default.
+By default, the project will use the system's normal naming conventions: .exe for Windows executables, .so for Linux shared libraries, and so on. The `targetextension` function allows you to change this default.
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`ext` is the new file extension, including the leading dot.
 
-## Parameters ##
+### Applies To ###
 
-*ext* is the new file extension, including the leading dot.
+Project configurations.
 
-## See Also ##
+### Availability ###
+
+Premake 4.0 or later.
+
+### Examples ###
+
+```lua
+targetextension ".zmf"
+```
+
+### See Also ###
 
  * [targetname](targetname)
  * [targetdir](targetdir)
  * [targetprefix](targetprefix)
  * [targetsuffix](targetsuffix)
-
-## Examples ##
-
-```lua
-targetextension ".zmf"
-```

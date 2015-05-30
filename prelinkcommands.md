@@ -1,23 +1,22 @@
-The **prelinkcommands** function specifies shell commands to run after the source files have been compiled, but before the link step.
+Specifies shell commands to run after the source files have been compiled, but before the link step.
 
 ```lua
 prelinkcommands { "commands" }
 ```
 
-## Applies To ##
+### Parameters ###
 
-Solutions, projects, and configurations.
+`commands` is one or more shell commands. These commands will be passed to the shell exactly as entered, including path separators and the like.
 
-## Parameters ##
+### Applies To ###
 
-*commands* is one or more shell commands. These commands will be passed to the shell exactly as entered, including path separators and the like.
+Project configurations.
 
-## See Also ##
+### Availability ###
 
- * [prebuildcommands](prebuildcommands)
- * [postbuildcommands](postbuildcommands)
+Premake 4.4 or later.
 
-## Examples ##
+### Examples ###
 
 ```lua
 configuration "windows"
@@ -26,3 +25,8 @@ configuration "windows"
 configuration "not windows"
    prelinkcommands { "cp default.config bin/project.config" }
 ```
+
+### See Also ###
+
+ * [prebuildcommands](prebuildcommands)
+ * [postbuildcommands](postbuildcommands)

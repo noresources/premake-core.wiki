@@ -1,20 +1,22 @@
-The **resincludedirs** function specifies the include file search paths for the resource compiler.
+Specifies the include file search paths for the resource compiler.
 
 ```lua
 resincludedirs { "paths" }
 ```
 
-If a project includes multiple calls to **resincludedirs** the lists are concatenated, in the order in which they appear in the script.
+### Parameters ###
 
-## Applies To ##
+`paths` specifies a list of include file search directories. Paths should be specified relative to the currently running script file.
 
-Solutions, projects, and configurations.
+### Applies To ###
 
-## Parameters ##
+Project configurations.
 
-*paths* specifies a list of include file search directories. Paths should be specified relative to the currently running script file.
+### Availability ###
 
-## Examples ##
+Premake 4.0 or later.
+
+### Examples ###
 
 Define two include file search paths.
 

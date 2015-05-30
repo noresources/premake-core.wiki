@@ -1,4 +1,4 @@
-Identify the currently targeted operating system.
+Remove a file or directory from the file system.
 
 ```lua
 id = os.remove()

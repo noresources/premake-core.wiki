@@ -6,7 +6,7 @@ table.contains(arr, value)
 
 ### Parameters ###
 
-*arr* is a table containing indexed elements. *value* is the value for which to search.
+`arr` is a table containing indexed elements. *value* is the value for which to search.
 
 
 ### Return Value ###

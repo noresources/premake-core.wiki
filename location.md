@@ -1,22 +1,26 @@
-The **location** function sets the destination directory for a generated solution or project file.
+Sets the destination directory for a generated solution or project file.
 
 ```lua
 location ("path")
 ```
 
-By default, solution and project files are generated into the same directory as the script that defines them. The **location** function allows you to change this location.
+By default, solution and project files are generated into the same directory as the script that defines them. The `location` function allows you to change this location.
 
-Note that unlike other values, **location** does not automatically propagate to the contained projects. Projects will use their default location unless explicitly overridden.
+Note that unlike other values, `location` does not automatically propagate to the contained projects. Projects will use their default location unless explicitly overridden.
 
-## Applies To ##
+### Parameters ###
+
+`path` is the directory where the generated files should be stored, specified relative to the currently executing script file.
+
+### Applies To ###
 
 Solutions and projects.
 
-## Parameters ##
+### Availability ###
 
-*path* is the directory where the generated files should be stored, specified relative to the currently executing script file.
+Premake 4.0 or later.
 
-## Examples ##
+### Examples ###
 
 Set the destination directory for a solution. Setting the location for a project works the same way.
 

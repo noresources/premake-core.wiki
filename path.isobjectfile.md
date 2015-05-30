@@ -6,12 +6,12 @@ path.isobjectfile("path")
 
 ### Parameters ###
 
-*path* is the file system path to be tested.
+`path` is the file system path to be tested.
 
 
 ### Return Value ###
 
-True if the path matches a well-known object file extension, which currently includes **.o**, and **.obj**.
+True if the path matches a well-known object file extension, which currently includes `.o` and `.obj`.
 
 
 ### Availability ###

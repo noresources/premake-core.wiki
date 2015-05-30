@@ -1,4 +1,4 @@
-The **warnings** function controls the number of warnings that are shown by the compiler.
+Controls the number of warnings that are shown by the compiler.
 
 ```lua
 warnings "value"
@@ -8,7 +8,7 @@ If no value is set for a configuration, the toolset's default warning level will
 
 ### Parameters ###
 
-*value* specifies the desired level of optimization:
+`value` specifies the desired level of optimization:
 
 | Value       | Description                                            |
 |-------------|--------------------------------------------------------|
@@ -18,13 +18,13 @@ If no value is set for a configuration, the toolset's default warning level will
 
 ### Applies To ###
 
-Solutions, projects, and project configurations.
+Project configurations.
 
 ### Availability ###
 
 Premake 5.0.
 
-## Examples ##
+### Examples ###
 
 ```lua
 warnings "Extra"

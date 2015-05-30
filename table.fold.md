@@ -7,7 +7,7 @@ table.fold(arr1, arr2)
 
 ### Parameters ###
 
-*arr1* and *arr2* are tables containing indexed values.
+`arr1` and `arr2` are tables containing indexed values.
 
 
 ### Return Value ###

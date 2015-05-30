@@ -6,12 +6,12 @@ path.iscppfile("path")
 
 ### Parameters ###
 
-*path* is the file system path to be tested.
+`path` is the file system path to be tested.
 
 
 ### Return Value ###
 
-True if the path matches a well-known C file extension, which currently includes **.cc, .cpp, .cxx, .c, .s, .m,** and **.mm**.
+True if the path matches a well-known C file extension, which currently includes `.cc`, `.cpp`, `.cxx`, `.c`, `.s`, `.m`, and `.mm`.
 
 
 ### Availability ###

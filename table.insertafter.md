@@ -7,7 +7,7 @@ table.insertafter(arr, after, value)
 
 ### Parameters ###
 
-*arr* is a table containing indexed elements. *after* is the value to insert after. *value* is the value to insert.
+`arr` is a table containing indexed elements. `after` is the value to insert after. `value` is the value to insert.
 
 
 ### Return Value ###

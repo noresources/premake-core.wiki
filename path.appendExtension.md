@@ -6,9 +6,9 @@ p = path.appendExtension(p, ext)
 
 ### Parameters ###
 
-*p* is a file system path.
+`p` is a file system path.
 
-*ext* is the extension to append to the path.
+`ext` is the extension to append to the path.
 
 
 ### Return Value ###

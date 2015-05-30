@@ -1,4 +1,4 @@
-The **os.islink** function determines if the given path is a symlink or reparse point.
+Determines if the given path is a symlink or reparse point.
 
 ```lua
 os.islink(path)
@@ -6,7 +6,7 @@ os.islink(path)
 
 ### Parameters ###
 
-*path* is the path to the file or directory to be checked.
+`path` is the path to the file or directory to be checked.
 
 
 ### Return Value ###

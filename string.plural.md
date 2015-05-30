@@ -6,7 +6,7 @@ pl = string.plural("str")
 
 ### Parameters ###
 
-*str* is the string to be made plural.
+`str` is the string to be made plural.
 
 
 ### Return Value ###

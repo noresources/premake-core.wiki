@@ -6,12 +6,12 @@ path.islinkable("path")
 
 ### Parameters ###
 
-*path* is the file system path to be tested.
+`path` is the file system path to be tested.
 
 
 ### Return Value ###
 
-True if the path matches a well-known linkable file extension, which currently includes **.o, .obj, .a, .lib,** and **.so**.
+True if the path matches a well-known linkable file extension, which currently includes `.o`, `.obj`, `.a`, `.lib`, and `.so`.
 
 
 ### Availability ###

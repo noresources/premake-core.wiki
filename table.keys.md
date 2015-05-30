@@ -1,13 +1,12 @@
 Return an array of all keys used in a table.
 
-
 ```lua
 table.keys(tbl)
 ```
 
 ### Parameters ###
 
-*tbl* is the table to be enumerated.
+`tbl` is the table to be enumerated.
 
 
 ### Return Value ###

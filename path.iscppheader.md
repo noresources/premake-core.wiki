@@ -6,12 +6,12 @@ path.iscppheader("path")
 
 ### Parameters ###
 
-*path* is the file system path to be tested.
+`path` is the file system path to be tested.
 
 
 ### Return Value ###
 
-True if the path matches a well-known C file extension, which currently includes **.h, .hh, .hpp,** and **.hxx**.
+True if the path matches a well-known C file extension, which currently includes `.h`, `.hh`, `.hpp`, and `.hxx`.
 
 
 ### Availability ###

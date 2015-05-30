@@ -6,7 +6,7 @@ result = os.outputof("command")
 
 ### Parameters ###
 
-*command* is a shell command to run.
+`command` is a shell command to run.
 
 
 ### Return Value ###

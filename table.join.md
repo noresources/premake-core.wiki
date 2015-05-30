@@ -7,7 +7,7 @@ table.join(arr1, arr2, ...)
 
 ### Parameters ###
 
-*arr1* contains the elements to be placed at the front of the result, followed by the elements of *arr2* and so on.
+`arr1` contains the elements to be placed at the front of the result, followed by the elements of `arr2` and so on.
 
 
 ### Return Value ###

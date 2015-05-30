@@ -1,11 +1,10 @@
-The **pic** function specifies to build Position Independent Code.
+Enable generatioin of position independent code.
 
 ```lua
 pic "value"
 ```
 
-Position Independent Code is required when building dynamic libraries, or static lib's that will be linked to dynamic libraries.
-PIC will be enabled by default when building dynamic libraries. It will be disabled by default otherwise.
+Position Independent Code is required when building dynamic libraries, or static lib's that will be linked to dynamic libraries. PIC will be enabled by default when building dynamic libraries. It will be disabled by default otherwise.
 
 ### Parameters ###
 
@@ -18,7 +17,7 @@ PIC will be enabled by default when building dynamic libraries. It will be disab
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 
