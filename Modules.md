@@ -3,6 +3,7 @@
 These modules are shipped as part of Premake, and may be used out of the box with any source or binary package.
 
 * [CodeLite](https://github.com/premake/premake-codelite) : CodeLite support
+* [D](https://github.com/premake/premake-dlang) : [D](http://dlang.org) programming language support
 * [MonoDevelop](https://github.com/premake/premake-monodevelop) : MonoDevelop support
 * [XCode](https://github.com/premake/premake-xcode) : XCode support
 
@@ -12,7 +13,6 @@ These add-on modules are available from other developers; follow the links for m
 
 * [Android](https://github.com/TurkeyMan/premake-android) : Android NDK project support
 * [CompilationUnit](https://github.com/dcourtois/premake-compilationunit) : [Single compilation unit](https://en.wikipedia.org/wiki/Single_Compilation_Unit) support
-* [D](https://github.com/premake/premake-dlang) : Support for the [D](http://dlang.org) programming language
 * [Eclipse](https://github.com/premake/premake-eclipse) : Eclipse support.
 * [Emscripten](https://github.com/TurkeyMan/premake-emscripten) : Emscripten support
 * [NaCL](https://github.com/TurkeyMan/premake-nacl) : Google Native Client support

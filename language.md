@@ -6,7 +6,16 @@ language ("lang")
 
 ### Parameters ###
 
-`lang` is the language identifier. Premake supports `C`, `C++`, and `C#` out of the box. Other languages may be added by [add-on modules](Modules).
+`lang` is the language identifier. Some languages require a module for full support.
+
+| Language | Module                        |
+|----------|-------------------------------|
+| `C`      | Built-in; always available    |
+| `C++`    | Built-in; always available    |
+| `C#`     | Built-in; always available    |
+| `D`      | Built-in; `require "D"`       |
+
+More languages may be available via other [add-on modules](Modules).
 
 ### Applies To ###
 
@@ -14,7 +23,7 @@ Project configurations.
 
 ### Availability ###
 
-Premake 4.0 or later.
+`C`, `C++`, and `C#` are available in Premake 4.0 or later. Others are 5.0 or later.
 
 ### Examples ###
 
