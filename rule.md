@@ -31,6 +31,6 @@ rule "luac"
 ### See Also ###
 
 * [Custom Rules](Custom_Rules)
-* [externalRule](externalRule)
+* [externalrule](externalrule)
 * [propertydefinition](propertydefinition)
 * [rules](rules)
