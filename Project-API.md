@@ -129,11 +129,11 @@ The following API reference is for use with various built-in extensions.
 
 | D language APIs                                | Brief              |
 |------------------------------------------------|--------------------|
-| [versionconstants](https://github.com/premake/premake-dlang/wiki/versionconstants) | Declare version identifiers |
-| [versionlevel](https://github.com/premake/premake-dlang/wiki/versionlevel)         | Declare version level |
 | [debugconstants](https://github.com/premake/premake-dlang/wiki/debugconstants)     | Declare debug identifiers |
 | [debuglevel](https://github.com/premake/premake-dlang/wiki/debuglevel)             | Declare debug level |
 | [docdir](https://github.com/premake/premake-dlang/wiki/docdir)                     | Output dir for ddoc generation |
 | [docname](https://github.com/premake/premake-dlang/wiki/docname)                   | Filename for the ddoc output |
 | [headerdir](https://github.com/premake/premake-dlang/wiki/headerdir)               | Output dir for interface file generation |
 | [headername](https://github.com/premake/premake-dlang/wiki/headername)             | Filename for the interface (.di) file |
+| [versionconstants](https://github.com/premake/premake-dlang/wiki/versionconstants) | Declare version identifiers |
+| [versionlevel](https://github.com/premake/premake-dlang/wiki/versionlevel)         | Declare version level |
