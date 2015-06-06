@@ -1,3 +1,4 @@
+### Core APIs
 * [_ACTION](_ACTION)
 * [_ARGS](_ARGS)
 * [_MAIN_SCRIPT](_MAIN_SCRIPT)
@@ -120,3 +121,16 @@
 * [vectorextensions](vectorextensions)
 * [vpaths](vpaths)
 * [warnings](warnings)
+
+### Builtin Extension APIs
+The following API reference is for use with various built-in extensions.
+
+#### D language APIs
+* [versionconstants](https://github.com/premake/premake-dlang/wiki/versionconstants)
+* [versionlevel](https://github.com/premake/premake-dlang/wiki/versionlevel)
+* [debugconstants](https://github.com/premake/premake-dlang/wiki/debugconstants)
+* [debuglevel](https://github.com/premake/premake-dlang/wiki/debuglevel)
+* [docdir](https://github.com/premake/premake-dlang/wiki/docdir)
+* [docname](https://github.com/premake/premake-dlang/wiki/docname)
+* [headerdir](https://github.com/premake/premake-dlang/wiki/headerdir)
+* [headername](https://github.com/premake/premake-dlang/wiki/headername)
