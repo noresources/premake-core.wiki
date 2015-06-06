@@ -13,7 +13,7 @@ language ("lang")
 | `C`      | Built-in; always available    |
 | `C++`    | Built-in; always available    |
 | `C#`     | Built-in; always available    |
-| `D`      | Built-in; `require "D"`       |
+| `D`      | Built-in; always available ([API and support](https://github.com/premake/premake-dlang/wiki)) |
 
 More languages may be available via other [add-on modules](Modules).
 
