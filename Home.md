@@ -4,7 +4,7 @@ Welcome to the **Premake 5  User Guide**!
 
 * [What Is Premake?](What_Is_Premake)
 * [Getting Premake](Getting_Premake)
-* [Using Premake](Using_Premake)
+* [Using Premake](Using-Premake)
 * [Building Premake](Building_Premake)
 * [Getting Help](Getting_Help)
 * [Who Uses Premake?](Who-Uses-Premake)
