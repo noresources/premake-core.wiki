@@ -1,136 +1,139 @@
 ### Core APIs
-* [_ACTION](_ACTION)
-* [_ARGS](_ARGS)
-* [_MAIN_SCRIPT](_MAIN_SCRIPT)
-* [_MAIN_SCRIPT_DIR](_MAIN_SCRIPT_DIR)
-* [_OPTIONS](_OPTIONS)
-* [_PREMAKE_COMMAND](_PREMAKE_COMMAND)
-* [_PREMAKE_DIR](_PREMAKE_DIR)
-* [_WORKING_DIR](_WORKING_DIR)
-* [architecture](architecture)
-* [atl](atl)
-* [basedir](basedir)
-* [buildaction](buildaction)
-* [buildcommands](buildcommands)
-* [builddependencies](builddependencies)
-* [buildinputs](buildinputs)
-* [buildlog](buildlog)
-* [buildmessage](buildmessage)
-* [buildoptions](buildoptions)
-* [buildoutputs](buildoutputs)
-* [cleancommands](cleancommands)
-* [cleanextensions](cleanextensions)
-* [clr](clr)
-* [configfile](configfile)
-* [configuration](configuration)
-* [configurations](configurations)
-* [configmap](configmap)
-* [copylocal](copylocal)
-* [debugargs](debugargs)
-* [debugcommand](debugcommand)
-* [debugconnectcommands](debugconnectcommands)
-* [debugdir](debugdir)
-* [debugenvs](debugenvs)
-* [debugextendedprotocol](debugextendedprotocol)
-* [debugformat](debugformat)
-* [debugport](debugport)
-* [debugremotehost](debugremotehost)
-* [debugsearchpaths](debugsearchpaths)
-* [debugstartupcommands](debugstartupcommands)
-* [defaultplatform](defaultplatform)
-* [defines](defines)
-* [dependson](dependson)
-* [deploymentoptions](deploymentoptions)
-* [disablewarnings](disablewarnings)
-* [display](display)
-* [editandcontinue](editandcontinue)
-* [enablewarnings](enablewarnings)
-* [endian](endian)
-* [external](external)
-* [externalRule](externalRule)
-* [fatalwarnings](fatalwarnings)
-* [fileextension](fileextension)
-* [filename](filename)
-* [files](files)
-* [filter](filter)
-* [flags](flags)
-* [floatingpoint](floatingpoint)
-* [forceincludes](forceincludes)
-* [forceusings](forceusings)
-* [fpu](fpu)
-* [framework](framework)
-* [gccprefix](gccprefix)
-* [group](group)
-* [icon](icon)
-* [imageoptions](imageoptions)
-* [imagepath](imagepath)
-* [implibdir](implibdir)
-* [implibextension](implibextension)
-* [implibname](implibname)
-* [implibprefix](implibprefix)
-* [implibsuffix](implibsuffix)
-* [includedirs](includedirs)
-* [include](include)
-* [includeexternal](includeexternal)
-* [kind](kind)
-* [language](language)
-* [libdirs](libdirs)
-* [linkoptions](linkoptions)
-* [links](links)
-* [locale](locale)
-* [location](location)
-* [makesettings](makesettings)
-* [namespace](namespace)
-* [nativewchar](nativewchar)
-* [objdir](objdir)
-* [optimize](optimize)
-* [pchheader](pchheader)
-* [pchsource](pchsource)
-* [pic](pic)
-* [platforms](platforms)
-* [postbuildcommands](postbuildcommands)
-* [postbuildmessage](postbuildmessage)
-* [prebuildcommands](prebuildcommands)
-* [prebuildmessage](prebuildmessage)
-* [prelinkcommands](prelinkcommands)
-* [prelinkmessage](prelinkmessage)
-* [project](project)
-* [propertydefinition](propertydefinition)
-* [rebuildcommands](rebuild commands)
-* [resdefines](resdefines)
-* [resincludedirs](resincludedirs)
-* [resoptions](resoptions)
-* [rule](rule)
-* [rules](rules)
-* [runtime](runtime)
-* [solution](solution)
-* [startproject](startproject)
-* [strictaliasing](strictaliasing)
-* [sysincludedirs](sysincludedirs)
-* [syslibdirs](syslibdirs)
-* [system](system)
-* [targetdir](targetdir)
-* [targetextension](targetextension)
-* [targetname](targetname)
-* [targetprefix](targetprefix)
-* [targetsuffix](targetsuffix)
-* [toolset](toolset)
-* [undefines](undefines)
-* [usingdirs](usingdirs)
-* [uuid](uuid)
-* [vectorextensions](vectorextensions)
-* [vpaths](vpaths)
-* [warnings](warnings)
+| API                                            | Brief              |
+|------------------------------------------------|--------------------|
+| [_ACTION](_ACTION)                             | The action that will be run |
+| [_ARGS](_ARGS)                                 | Array of action args |
+| [_MAIN_SCRIPT](_MAIN_SCRIPT)                   |  |
+| [_MAIN_SCRIPT_DIR](_MAIN_SCRIPT_DIR)           |  |
+| [_OPTIONS](_OPTIONS)                           |  |
+| [_PREMAKE_COMMAND](_PREMAKE_COMMAND)           |  |
+| [_PREMAKE_DIR](_PREMAKE_DIR)                   |  |
+| [_WORKING_DIR](_WORKING_DIR)                   |  |
+| [architecture](architecture)                   |  |
+| [atl](atl)                                     | Use Microsoft's Active Template Library |
+| [basedir](basedir)                             |  |
+| [buildaction](buildaction)                     |  |
+| [buildcommands](buildcommands)                 |  |
+| [builddependencies](builddependencies)         |  |
+| [buildinputs](buildinputs)                     |  |
+| [buildlog](buildlog)                           |  |
+| [buildmessage](buildmessage)                   |  |
+| [buildoptions](buildoptions)                   | Additional build options (passed directly to compiler) |
+| [buildoutputs](buildoutputs)                   |  |
+| [cleancommands](cleancommands)                 |  |
+| [cleanextensions](cleanextensions)             |  |
+| [clr](clr)                                     | Use Microsoft's Common Language Runtime |
+| [configfile](configfile)                       |  |
+| [configuration](configuration)                 |  |
+| [configurations](configurations)               |  |
+| [configmap](configmap)                         |  |
+| [copylocal](copylocal)                         |  |
+| [debugargs](debugargs)                         |  |
+| [debugcommand](debugcommand)                   |  |
+| [debugconnectcommands](debugconnectcommands)   | Debugger commands to execute on remote target connection |
+| [debugdir](debugdir)                           | Working directory for debug session |
+| [debugenvs](debugenvs)                         | Env vars for debug session |
+| [debugextendedprotocol](debugextendedprotocol) | Use gdb 'extended' protocol; maintain a persistent connection |
+| [debugformat](debugformat)                     | Format for embedded debug information |
+| [debugport](debugport)                         | Port to use for remote debugging |
+| [debugremotehost](debugremotehost)             | Target for remote debugging |
+| [debugsearchpaths](debugsearchpaths)           | Search paths for source code while debugging |
+| [debugstartupcommands](debugstartupcommands)   | Debugger commands to execute on debugger startup |
+| [defaultplatform](defaultplatform)             |  |
+| [defines](defines)                             |  |
+| [dependson](dependson)                         |  |
+| [deploymentoptions](deploymentoptions)         |  |
+| [disablewarnings](disablewarnings)             |  |
+| [display](display)                             |  |
+| [editandcontinue](editandcontinue)             |  |
+| [enablewarnings](enablewarnings)               |  |
+| [endian](endian)                               |  |
+| [external](external)                           |  |
+| [externalRule](externalRule)                   |  |
+| [fatalwarnings](fatalwarnings)                 |  |
+| [fileextension](fileextension)                 |  |
+| [filename](filename)                           |  |
+| [files](files)                                 |  |
+| [filter](filter)                               |  |
+| [flags](flags)                                 |  |
+| [floatingpoint](floatingpoint)                 |  |
+| [forceincludes](forceincludes)                 |  |
+| [forceusings](forceusings)                     |  |
+| [fpu](fpu)                                     |  |
+| [framework](framework)                         |  |
+| [gccprefix](gccprefix)                         |  |
+| [group](group)                                 |  |
+| [icon](icon)                                   |  |
+| [imageoptions](imageoptions)                   |  |
+| [imagepath](imagepath)                         |  |
+| [implibdir](implibdir)                         |  |
+| [implibextension](implibextension)             |  |
+| [implibname](implibname)                       |  |
+| [implibprefix](implibprefix)                   |  |
+| [implibsuffix](implibsuffix)                   |  |
+| [includedirs](includedirs)                     |  |
+| [include](include)                             |  |
+| [includeexternal](includeexternal)             |  |
+| [kind](kind)                                   |  |
+| [language](language)                           |  |
+| [libdirs](libdirs)                             |  |
+| [linkoptions](linkoptions)                     | Additional linker options (passed directly to linker) |
+| [links](links)                                 |  |
+| [locale](locale)                               |  |
+| [location](location)                           |  |
+| [makesettings](makesettings)                   |  |
+| [namespace](namespace)                         |  |
+| [nativewchar](nativewchar)                     |  |
+| [objdir](objdir)                               | Output dir for object/intermediate files |
+| [optimize](optimize)                           | Optimization level |
+| [pchheader](pchheader)                         | Precompiled header file |
+| [pchsource](pchsource)                         | Precompiled header source file (which should build the PCH) |
+| [pic](pic)                                     | Position independent code |
+| [platforms](platforms)                         |  |
+| [postbuildcommands](postbuildcommands)         |  |
+| [postbuildmessage](postbuildmessage)           |  |
+| [prebuildcommands](prebuildcommands)           |  |
+| [prebuildmessage](prebuildmessage)             |  |
+| [prelinkcommands](prelinkcommands)             |  |
+| [prelinkmessage](prelinkmessage)               |  |
+| [project](project)                             |  |
+| [propertydefinition](propertydefinition)       |  |
+| [rebuildcommands](rebuild commands)            |  |
+| [resdefines](resdefines)                       |  |
+| [resincludedirs](resincludedirs)               |  |
+| [resoptions](resoptions)                       |  |
+| [rule](rule)                                   |  |
+| [rules](rules)                                 |  |
+| [runtime](runtime)                             |  |
+| [solution](solution)                           |  |
+| [startproject](startproject)                   |  |
+| [strictaliasing](strictaliasing)               |  |
+| [sysincludedirs](sysincludedirs)               |  |
+| [syslibdirs](syslibdirs)                       |  |
+| [system](system)                               |  |
+| [targetdir](targetdir)                         |  |
+| [targetextension](targetextension)             |  |
+| [targetname](targetname)                       |  |
+| [targetprefix](targetprefix)                   |  |
+| [targetsuffix](targetsuffix)                   |  |
+| [toolset](toolset)                             |  |
+| [undefines](undefines)                         |  |
+| [usingdirs](usingdirs)                         |  |
+| [uuid](uuid)                                   | Set project GUID (for VS projects/solutions) |
+| [vectorextensions](vectorextensions)           | Enable hardware vector extensions |
+| [vpaths](vpaths)                               |  |
+| [warnings](warnings)                           |  |
 
 ### Builtin Extension APIs
 The following API reference is for use with various built-in extensions.
 
-#### D language APIs
-* [versionconstants](https://github.com/premake/premake-dlang/wiki/versionconstants)
-* [versionlevel](https://github.com/premake/premake-dlang/wiki/versionlevel)
-* [debugconstants](https://github.com/premake/premake-dlang/wiki/debugconstants)
-* [debuglevel](https://github.com/premake/premake-dlang/wiki/debuglevel)
-* [docdir](https://github.com/premake/premake-dlang/wiki/docdir)
-* [docname](https://github.com/premake/premake-dlang/wiki/docname)
-* [headerdir](https://github.com/premake/premake-dlang/wiki/headerdir)
-* [headername](https://github.com/premake/premake-dlang/wiki/headername)
+| D language APIs                                | Brief              |
+|------------------------------------------------|--------------------|
+| [versionconstants](https://github.com/premake/premake-dlang/wiki/versionconstants) | Declare version identifiers |
+| [versionlevel](https://github.com/premake/premake-dlang/wiki/versionlevel)         | Declare version level |
+| [debugconstants](https://github.com/premake/premake-dlang/wiki/debugconstants)     | Declare debug identifiers |
+| [debuglevel](https://github.com/premake/premake-dlang/wiki/debuglevel)             | Declare debug level |
+| [docdir](https://github.com/premake/premake-dlang/wiki/docdir)                     | Output dir for ddoc generation |
+| [docname](https://github.com/premake/premake-dlang/wiki/docname)                   | Filename for the ddoc output |
+| [headerdir](https://github.com/premake/premake-dlang/wiki/headerdir)               | Output dir for interface file generation |
+| [headername](https://github.com/premake/premake-dlang/wiki/headername)             | Filename for the interface (.di) file |
