@@ -29,7 +29,7 @@ Premake defines the following list of actions out of the box; projects may also 
 | monodevelop | MonoDevelop/Xamarin projects (built-in [extension](https://github.com/premake/premake-monodevelop)) |
 | codelite    | CodeLite projects (built-in [extension](https://github.com/premake/premake-codelite)) |
 
-(Premake4 supported some additional actions that haven't yet been ported to this new version; see the [Available Feature Matrix](Feature_Matrix) for the whole list.)
+(Premake4 supported some additional actions that haven't yet been ported to this new version; see the [Available Feature Matrix](Feature-Matrix) for the whole list.)
 
 To generate Visual Studio 2013 project files, use the command:
 
