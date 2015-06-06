@@ -41,6 +41,8 @@ flags { "flag_list" }
 | WinMain               | Use `WinMain()` as entry point for Windows applications, rather than the default `main()`. |
 | WPF                   | Mark the project as using Windows Presentation Framework, rather than WinForms. |
 
+Flags are often extended by external modules:
+* [D language flags](https://github.com/premake/premake-dlang/wiki/flags)
 
 ### Applies To ###
 
