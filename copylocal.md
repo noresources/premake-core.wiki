@@ -20,7 +20,7 @@ Project configurations.
 
 Premake 5.0 and later. This feature is currently only supported for Visual Studio C# projects.
 
-## Examples ##
+### Examples ###
 
 Copy only the **Renderer** and **Physics** assemblies to the target directory; do not copy **nunit.framework**. Note that the links may refer to project or assembly references.
 

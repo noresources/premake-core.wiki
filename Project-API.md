@@ -5,6 +5,7 @@
 * [_OPTIONS](_OPTIONS)
 * [_PREMAKE_COMMAND](_PREMAKE_COMMAND)
 * [_PREMAKE_DIR](_PREMAKE_DIR)
+* [_PREMAKE_VERSION](_PREMAKE_VERSION)
 * [_WORKING_DIR](_WORKING_DIR)
 * [architecture](architecture)
 * [atl](atl)
