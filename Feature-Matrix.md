@@ -1,4 +1,4 @@
-I am filling this in as I discover missing functionality in the various exporters. So it is not (yet) a comprehensive list. Porting of Xcode is just getting started; CodeBlocks and CodeLite have not yet begun.
+I am filling this in as I discover missing functionality in the various exporters. So it is not (yet) a comprehensive list. Porting of Xcode and CodeLite have begun and are mostly working. CodeBlocks has not yet begun.
 
 
 | Feature                        | vcproj | vcxproj | csproj | make(C) | make(C#) | xcode |
