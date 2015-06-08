@@ -36,6 +36,7 @@
 * [buildlog](buildlog) (new)
 * [buildmessage](buildmessage) (new)
 * [buildoutputs](buildoutputs) (new)
+* [callingconvention](callingconvention) (new)
 * [cleancommands](cleancommands) (new)
 * [cleanextensions](cleanextensions) (new)
 * [clr](clr) (new)
