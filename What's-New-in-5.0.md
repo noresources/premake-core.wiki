@@ -80,6 +80,7 @@
 * [makesettings](makesettings) (new)
 * [namespace](namespace) (new)
 * [nativewchar](nativewchar) (new)
+* [newaction](newaction) (modified)
 * [objdir](objdir) (modified)
 * [optimize](optimize) (new)
 * [pic](pic) (new)
