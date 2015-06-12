@@ -11,7 +11,7 @@ Skip ahead to the next section to learn more about using the source version of P
 
 If you are planning to make changes or contribute to Premake, working directly against the source code repository is the way to go. Premake 5's source code is housed [right here on GitHub](https://github.com/premake/premake-core). To get the source code, find the "Clone" option in the sidebar to the left and follow the instructions there.
 
-Note that after you do "git clone <url>" for the main repository, you must also bring down submodules -- otherwise many unit tests (when you get to those) will fail because the modules are missing from your repo.  To bring down submodules, use the following additional commands (make sure your current working directory is premake-core/modules)
+Note that after you do "git clone (url)" for the main repository, you must also bring down submodules -- otherwise many unit tests (when you get to those) will fail because the modules are missing from your repo.  To bring down submodules, use the following additional commands (make sure your current working directory is premake-core/modules)
 
 ```
 git submodule update --init monodevelop
