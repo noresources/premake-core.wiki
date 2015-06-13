@@ -24,6 +24,7 @@ Some known tokens (feel free to add more as you use them):
 
 ```lua
 sln.name
+sln.location
 
 prj.name
 prj.language
