@@ -9,20 +9,19 @@ Skip ahead to the next section to learn more about using the source version of P
 
 ## Using the Git Code Repository ##
 
-If you are planning to make changes or contribute to Premake, working directly against the source code repository is the way to go. Premake 5's source code is housed [right here on GitHub](https://github.com/premake/premake-core). To get the source code, find the "Clone" option in the sidebar to the left and follow the instructions there.
+If you are planning to make changes or contribute to Premake, working directly against the source code repository is the way to go. Premake 5's source code is housed [right here on GitHub](https://github.com/premake/premake-core). To get the source code, see the "Clone" options in the sidebar to the right and follow the instructions there.
 
-Note that after you do "git clone (url)" for the main repository, you must also bring down submodules -- otherwise many unit tests (when you get to those) will fail because the modules are missing from your repo.  To bring down submodules, use the following additional commands (make sure your current working directory is premake-core/modules)
+Once the core source code has been cloned, you can bootstrap your first Premake executable:
 
-```
-git submodule update --init monodevelop
-git submodule update --init d
-git submodule update --init codelite
-git submodule update --init xcode
-```
+    $ git submodule init
+    $ git submodule update
+    $ nmake -f Boostrap.mak windows   # for Windows
+    $ make -f Bootstrap.mak osx       # for Mac OS X
+    $ make -f Bootstrap.mak linux     # Linux and similar Posix systems
 
-We use Premake to help us build Premake, both to generate the project files for our tools of choice, and also to embed the scripts into a C source file that can be built into the final executable. To do either of these things, you will need to have a working Premake executable on your system.
+If your system or toolset is not fully supported by the bootstrap Makefile, you will need to create new project files using an existing version of Premake. To do that, you will need to have a working Premake executable on your system.
 
-The easiest way to get one is by [downloading prebuilt binary package](http://premake.github.io/download.html). If that isn't possible, or if not binary is provided for your platform, you can build from a Premake 4.x source package as described above; they include pre-generated project files, allowing you to skip this bootstrapping step.
+Otherwise the easiest way to get one is by [downloading prebuilt binary package](http://premake.github.io/download.html). If a binary is not available for your system, or if you would prefer to build one yourself, grab the latest source code package from that same site and follow the steps in **Using a Source Code Package**, above.
 
 Once you have a working Premake available, you can generate the project files for your toolset by running a command like the following in the top-level Premake directory:
 
