@@ -2,10 +2,16 @@
 
 Premake can be extended through the use of third-party modules. Modules can add support for new toolsets, languages, and frameworks as well as entirely new features. We keep [a community-maintained list of modules here on the wiki](Modules).
 
-To use a module, download or clone the module's repository, making sure that the destination folder has the same name as the module's main script, e.g. **monodevelop/monodevelop.lua**. Then simply call require() from your project or [system script](System_Scripts) to include it.
+To use a module, download or clone the module's repository to [one of Premake's search paths](Locating_Scripts), making sure that the destination folder has the same name as the module's main script, e.g. **qt/qt.lua**.
+
+````
+$ git clone https://github.com/dcourtois/premake-qt qt
+````
+
+Then simply call `require()` from your project or [system script](System_Scripts) to include it.
 
 ```lua
-require "monodevelop"
+require "qt"
 ```
 
 ## Including a Module With Your Project ##
@@ -13,7 +19,7 @@ require "monodevelop"
 For convenience, you may wish to keep a copy of the modules you require in your project's source tree. In that case you may place them anywhere you wish, and provide the relative path when requiring it. For instance, if your main **premake5.lua** is located at the root of your project tree, and your modules are in a folder named **build**, you may load it like:
 
 ```lua
-require "build/monodevelop"
+require "build/qt"
 ```
 
 ## System Modules ##
@@ -21,7 +27,7 @@ require "build/monodevelop"
 You may also put your modules anywhere on [Premake's search paths](Locating_Scripts), for example in **~/.premake** or **~/.premake**. In this case no path information is needed, and you can simple call:
 
 ```lua
-require "monodevelop"
+require "qt"
 ```
 
-If you wish to make a module available to *all* of your projects, you may place the call to **require()** in your [system script](System_Scripts).
+If you wish to make a module always available to *all* of your projects, you may place the call to **require()** in your [system script](System_Scripts).
