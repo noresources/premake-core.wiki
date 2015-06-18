@@ -29,6 +29,7 @@ Welcome to the **Premake 5  User Guide**!
 * [Your First Module](Your-First-Module)
 * [Adding Unit Tests](Adding-Unit-Tests)
 * [Sharing Your Module](Sharing-Your-Module)
+* [Embedding Modules](Embedding-Modules)
 
 ## Premake Reference ##
 
