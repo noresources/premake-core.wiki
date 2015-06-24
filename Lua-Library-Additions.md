@@ -1,5 +1,7 @@
 * [dofileopt](dofileopt)
 * [include](include)
+* [includeexternal](includeexternal)
+* [require](require)
 
 ---
 

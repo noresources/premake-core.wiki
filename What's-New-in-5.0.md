@@ -72,7 +72,6 @@
 * [gccprefix](gccprefix) (new)
 * [group](group) (new)
 * [icon](icon) (new)
-* [includeexternal](includeexternal) (new)
 * [kind](kind) (Makefile, None)
 * [links](links)
 * [language](language) (new values)
@@ -106,6 +105,9 @@
 * [warnings](warnings) (new)
 
 ## New or Modified Lua library calls ##
+
+* [includeexternal](includeexternal) (new)
+* [require](require) (modified)
 
 * [debug.prompt](debug.prompt) (new)
 
