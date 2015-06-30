@@ -21,7 +21,6 @@ flags { "flag_list" }
 | No64BitChecks         | Disable 64-bit portability warnings.                                |
 | NoBufferSecurityCheck | Turn off stack protection checks.                                   |
 | NoCopyLocal           | Prevent referenced assemblies from being copied to the target directory (C#) |
-| NoExceptions          | Disable C++ exception support.                                      |
 | NoFramePointer        | Disable the generation of stack frame pointers.                     |
 | NoImplicitLink        | Disable Visual Studio's default behavior of automatically linking dependent projects. |
 | NoImportLib           | Prevent the generation of an import library for a Windows DLL.      |
@@ -29,10 +28,8 @@ flags { "flag_list" }
 | NoManifest            | Prevent the generation of a manifest for Windows executables and shared libraries. |
 | NoMinimalRebuild      | Disable Visual Studio's [minimal rebuild feature][1].               |
 | NoPCH                 | Disable precompiled header support. If not specified, the toolset default behavior will be used. |
-| NoRTTI                | Disable C++ runtime type information.                               |
 | NoRuntimeChecks       | Disable Visual Studio's [default stack frame and uninitialized variable checks][2] on debug builds. |
 | OmitDefaultLibrary    | Omit the specification of a runtime library in object files.        |
-| SEH                   | Enable [structured exception handling][3].                          |
 | ShadowedVariables     | Warn when a variable, type declaration, or function is shadowed.    |
 | StaticRuntime         | Perform a static link against the standard runtime libraries.       |
 | Symbols               | Generate debugging information.                                     |
@@ -64,4 +61,3 @@ flags { "NoExceptions", "NoRTTI" }
 
 [1]: http://msdn.microsoft.com/en-us/library/kfz8ad09(VS.80).aspx
 [2]: http://msdn.microsoft.com/en-us/library/8wtf2dfz.aspx
-[3]: http://www.microsoft.com/msj/0197/exception/exception.aspx

@@ -52,6 +52,7 @@
 | [editandcontinue](editandcontinue)             |  |
 | [enablewarnings](enablewarnings)               |  |
 | [endian](endian)                               |  |
+| [exceptionhandling](exceptionhandling)         | Enable or disable exception handling |
 | [external](external)                           |  |
 | [externalRule](externalRule)                   |  |
 | [fatalwarnings](fatalwarnings)                 |  |
@@ -106,6 +107,7 @@
 | [resdefines](resdefines)                       |  |
 | [resincludedirs](resincludedirs)               |  |
 | [resoptions](resoptions)                       |  |
+| [rtti](rtti)                                   | Enable or disable runtime type information |
 | [rule](rule)                                   |  |
 | [rules](rules)                                 |  |
 | [runtime](runtime)                             |  |
@@ -128,7 +130,9 @@
 | [vpaths](vpaths)                               |  |
 | [warnings](warnings)                           |  |
 
-### Builtin Extension APIs
+
+### Builtin Extension APIs ###
+
 The following API reference is for use with various built-in extensions.
 
 | D language APIs                                | Brief              |
