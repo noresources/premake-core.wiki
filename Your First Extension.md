@@ -1,6 +1,6 @@
 Premake is written almost entirely in [Lua](http://www.lua.org/), the same dynamic language used by the project scripts. And we've structured (or are in the process of structuring, with the intention of being done before the 5.0 release) the code to make it easy to override and extend.
 
-Before you start, you should be comfortable browsing through the Premake source code in order to locate the call you want to extend. If you haven't already, you should [grab a source code package, or clone the code repository on GitHub](https://github.com/premake/premake-core/wiki/Getting_Premake) to use as a reference.
+Before you start, you should be comfortable browsing through the Premake source code in order to locate the call you want to extend. If you haven't already, you should [grab a source code package, or clone the code repository on GitHub](https://github.com/premake/premake-core/wiki/Getting_Premake) to use as a reference, and check out the [Code Overview](Code-Overview) to get a general sense of where things live.
 
 Let's jump right in with a simple customization: we'll write the current Premake version as a comment at the start of our generated Visual Studio project files, like so:
 
