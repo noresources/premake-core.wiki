@@ -24,9 +24,11 @@ Welcome to the **Premake 5  User Guide**!
 * [Using Modules](Using_Modules)
 * [More Topics…](Topics)
 
-## Writing Premake Modules ##
+## Extending Premake ##
 
-* [Your First Module](Your-First-Module)
+* [Your First Extension](Your-First-Extension)
+* [Code Overview](Code-Overview)
+* [Introducing Modules](Introducing-Modules)
 * [Adding Unit Tests](Adding-Unit-Tests)
 * [Sharing Your Module](Sharing-Your-Module)
 * [Embedding Modules](Embedding-Modules)
