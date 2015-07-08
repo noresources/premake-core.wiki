@@ -4,7 +4,7 @@ Before you start, you should be comfortable browsing through the Premake source 
 
 ### A Simple Customization ###
 
-Let's jump right in with a simple customization: we'll write the current Premake version as a comment at the start of our generated Visual Studio project files, like so:
+Let's jump right in with a simple customization. Let's say that we'd like to keep our Premake-generated Visual Studio projects around for a while, and we'd like to know which version of Premake we used to generate them. To do so, we want to add an XML comment to the top of the project files, like so:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -13,7 +13,8 @@ Let's jump right in with a simple customization: we'll write the current Premake
   <ItemGroup Label="ProjectConfigurations">
 ```
 
-The first step is to figure out where this markup is generated. As described in the [Code Overview](Code-Overview), the Visual Studio exporter is currently located at `src/actions/vstudio` in the Premake source tree (go ahead and find it, we'll wait!). We're looking for the code which generates the `.vcxproj` files, which in this case is `vs2010_vcxproj.lua`. Searching for "<Project" within this file brings us to the `m.project()` function.
+Before we can make this change, we first need to know what function in the Premake source code is being called to emit this particular markup. As described in the [Code Overview](Code-Overview), the Visual Studio exporter is currently located at `src/actions/vstudio` in the Premake source tree (go ahead and find it, we'll wait!). We're looking for the code which generates the `.vcxproj` files, which in this case is `vs2010_vcxproj.lua`. We can then search for the "<Project" string within this file, which brings us to the `m.project()` function:
+
 
 ```lua
 	function m.project(prj)
@@ -23,11 +24,11 @@ The first step is to figure out where this markup is generated. As described in 
 	end
 ```
 
-(If you are using a tool which supports it, it can be quicker to just run a full text search on the Premake sources for the markup you are looking to override.)
+(Or, if you are using a tool which supports it, it can be quicker to just run a full text search on the Premake sources for the markup you are looking to override.)
 
-For the moment we don't really need to understand what this code is doing; we aren't going to change it, just hook in to add our comment. And we don't want to change Premake's own source code, because then our change would be overwritten by every new update. Instead, it would be better to add this customization to our own project script. That way we don't have to modify Premake itself, and anyone who generates our projects will get the custom behavior.
+For the moment we don't really need to understand what this code is doing, because we aren't going to touch it. We don't want to modify Premake's source code, because then our change would be overwritten by every new update. Instead, it would be better to add this customization to our own project script. That way we don't have to modify Premake itself, and anyone who generates our projects, even if they are using a slightly different version of Premake, will get the same customized behavior.
 
-Before we can do that, we need one more bit of information: what `m`? By convention, `m` is a shortcut for the module's namespace, which we declare at the top of the file. So, looking at the top of `vs2010_vcxproj.lua` we find:
+Before we can do that, we need one more bit of information: what is `m`? By convention, `m` is a shortcut for the module's namespace (really just a Lua table) which we declare at the top of the file. Looking at the top of `vs2010_vcxproj.lua` we find:
 
 ```lua
 	local p = premake
@@ -39,7 +40,7 @@ Expanding that out, we can deduce that the fully-qualified name of the function 
 
 ### Introducing Overrides ###
 
-Now that we've located the function that emits the markup we wish to change, we can override it. Premake provides a convenience function for this very purpose: `premake.override()`.
+Now that we've identified the function that emits the markup we wish to change, we can "override" it using Premake's aptly named `override()` function.
 
 ```lua
 premake.override(premake.vstudio.vc2010, "project", function(base, prj)
@@ -48,9 +49,13 @@ premake.override(premake.vstudio.vc2010, "project", function(base, prj)
 end)
 ```
 
-This says: *override the function named "project" in the premake.vstudio.vc2010 table, and call this other function instead, passing the original implementation as the first argument, followed by any other arguments required by the original implementation.* In our replacement implementation, we emit our comment header, using the [_PREMAKE_VERSION](_PREMAKE_VERSION) global to specify the current Premake executable version. Then we call the original implementation of the `project()` function to do the rest of the work for us.
+This replaces the original implementation of `m.project()` with my new function. From this point on, when someone calls `m.project()`, Premake will call my new function, passing the original implementation as the first argument. If the function requires any other arguments (in this case, it receives the project being exported) they appear after.
 
-To effect our override, you can drop that code anywhere in your project script. Perhaps something like:
+In our replacement implementation, we emit our comment header using `premake.w()`, which is short for "premake write", and [_PREMAKE_VERSION](_PREMAKE_VERSION), which is a global variable which contains the version the currently running Premake executable.
+
+After emitting the comment, we call the original implementation of `m.project()` to do the rest of the work for us. Easy!
+
+To enable our override, you can drop that code anywhere in your project or system scripts. Perhaps something like:
 
 ```lua
 solution "MySolution"
@@ -61,14 +66,59 @@ project "MyProject"
    -- ... the rest of the project settings...
 
 -- Write the current Premake version into our generated files, for reference
-premake.override(premake.vstudio.vc2010, "project", function(base)
+premake.override(premake.vstudio.vc2010, "project", function(base, prj)
 	premake.w('<!-- Generated by Premake ' .. _PREMAKE_VERSION .. ' -->')
-	base()
+	base(prj)
 end)
 ```
 
 ### Introducing Call Arrays ###
 
-There is actually another way that we could have implemented our customization.
+Overrides are a great way to intercept an existing call to modify its arguments or return value or even replace it entirely. There is another, more self-contained way that we could have implemented our customization by leveraging Premake's call array convention.
 
- **More to come...**
+If you look at the top of `vs2010_vcxproj.lua`, you will see that `m.project()` is called via an array of function references:
+
+```lua
+	m.elements.project = function(prj)
+		return {
+    	    m.xmlDeclaration,
+			m.project,
+			m.projectConfigurations,
+			m.globals,
+			m.importDefaultProps,
+			m.configurationPropertiesGroup,
+			m.importExtensionSettings,
+			m.propertySheetGroup,
+			m.userMacros,
+			m.outputPropertiesGroup,
+			m.itemDefinitionGroups,
+			m.assemblyReferences,
+			m.files,
+			m.projectReferences,
+			m.importExtensionTargets,
+		}
+	end
+
+	function m.generate(prj)
+		io.utf8()
+		p.callArray(m.elements.project, prj)
+		p.out('</Project>')
+	end
+```
+
+Premake calls `m.generate()` to export the project—we'll talk about how that happens later. `m.generate()` calls `p.callArray()` (remember `p` is an alias for `premake`, as we saw earlier), which calls all of the functions in the list returned by `m.elements.project()`, passing the provided arguments (in this case `prj`) to each of them. This indirection allows project script authors like yourself an opportunity to modify that list of calls by adding, removing, or reordering the list.
+
+Let's implement our version comment as an addition to this particular call array. To do so, we will override the `m.elements.project()` function (remember from the earlier example that `m` is short for `premake.vstudio.vc2010`). We'll call the original implementation to get the array of calls, and then add our own before passing it along.
+
+```lua
+local function premakeVersionComment(prj)
+	premake.w('<!-- Generated by Premake ' .. _PREMAKE_VERSION .. ' -->')
+end
+
+premake.override(premake.vstudio.vs2010.elements, "project", function(base, prj)
+	local calls = base(prj)
+	table.insertafter(calls, m.xmlDeclaration, premakeVersionComment)
+end)
+```
+
+If you add that snippet to your project or system script, your new function will get called between `m.xmlDeclaration()` and `m.project()` and place our comment right where we'd like it.
