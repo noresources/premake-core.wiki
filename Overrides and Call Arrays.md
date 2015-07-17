@@ -1,6 +1,11 @@
 Premake is written almost entirely in [Lua](http://www.lua.org/), the same dynamic language used by the project scripts. And we've structured (or are in the process of structuring, with the intention of being done before the 5.0 release) the code to make it easy to override and extend.
 
-Before you start, you should be comfortable browsing through the Premake source code in order to locate the call you want to extend. If you haven't already, you should [grab a source code package, or clone the code repository on GitHub](https://github.com/premake/premake-core/wiki/Getting_Premake) to use as a reference, and check out the [Code Overview](Code-Overview) to get a general sense of where things live.
+Before you start, you should be comfortable browsing through the [source code of Premake](http://github.com/premake/premake-core) or [the third-party module](Modules) you wish to modify. You will need to be able to identify the Lua function that emits the markup you are trying to change before you can hook into it. When in doubt, a full-text search of the Lua sources for a bit of the generated markup usually does the trick.
+
+
+ in order to locate the call you want to extend. If you haven't already, you should [grab a source code package, or clone the code repository on GitHub](https://github.com/premake/premake-core/wiki/Getting_Premake) to use as a reference, and check out the [Code Overview](Code-Overview) to get a general sense of where things live.
+
+
 
 ### A Simple Customization ###
 

@@ -26,8 +26,8 @@ Welcome to the **Premake 5  User Guide**!
 
 ## Extending Premake ##
 
-* [Your First Extension](Your-First-Extension)
-* [Code Overview](Code-Overview)
+* [Code Overview and Conventions](Code-Overview-and-Conventions)
+* [Overrides and Call Arrays](Overrides-and-Call-Arrays)
 * [Introducing Modules](Introducing-Modules)
 * [Adding Unit Tests](Adding-Unit-Tests)
 * [Sharing Your Module](Sharing-Your-Module)
