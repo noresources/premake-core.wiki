@@ -52,6 +52,7 @@
 | [editandcontinue](editandcontinue)             |  |
 | [enablewarnings](enablewarnings)               |  |
 | [endian](endian)                               |  |
+| [entrypoint](entrypoint)                       | Specify the program entry point function |
 | [exceptionhandling](exceptionhandling)         | Enable or disable exception handling |
 | [external](external)                           |  |
 | [externalRule](externalRule)                   |  |
@@ -79,6 +80,7 @@
 | [includedirs](includedirs)                     |  |
 | [include](include)                             |  |
 | [includeexternal](includeexternal)             |  |
+| [inlining](inlining)                           | Tells the compiler when it should inline functions |
 | [kind](kind)                                   |  |
 | [language](language)                           |  |
 | [libdirs](libdirs)                             |  |
