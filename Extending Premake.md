@@ -10,7 +10,7 @@ If you haven't already, you should [grab a source code package, or clone the cod
 
 Then check out the [Code Overview](Code-Overview) to get a general sense of where things live, and [Coding Conventions](Coding-Conventions) for an overview on how the code is structured and why we did it that way.
 
-Have a look a [Overrides and Call Arrays](Overrides-and-Call-Arrays) to learn more about Premake's extensible coding conventions, and how you can leverage them to easily change its current behavior.
+Have a look at [Overrides and Call Arrays](Overrides-and-Call-Arrays) to learn more about Premake's extensible coding conventions, and how you can leverage them to easily change its current behavior.
 
 You'll also want to [join us in the developer discussion forums](https://groups.google.com/forum/#!forum/premake-development) to meet your fellow Premake coders and get help with any questions that arise.
 

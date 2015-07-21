@@ -14,14 +14,14 @@ Let's jump right in with a simple example. Let's say that we're planning to keep
 
 We don't want to modify Premake's own source code, because then our changes would be overwritten by each new update, and we'd be stuck maintaining our own fork of the code. It would also mean that everyone who generated our projects would need to have the customized version of Premake, otherwise we'd end up with generated projects that did not contain our version commment.
 
-Instead, we'd really like to implement this customization right in our project scripts. That way we can share the scripts with any developer, and then can generate a new project that has the version comment in it.
+Instead, we'd really like to implement this customization right in our project scripts. That way we can share the scripts with any developer, and they can then generate a new project that has the version comment in it.
 
 
 ### Use the Source! ###
 
 Before we can make this change, we first need to know what function in the Premake source code is emitting this particular markup. As described in the [Code Overview](Code-Overview), the Visual Studio exporter is currently located in the `src/actions/vstudio` folder in the Premake source tree (go ahead and find it, we'll wait!).
 
-We're looking for the code which generates the `.vcxproj` files, which in this case is `vs2010_vcxproj.lua`. Opening this file, we can then search for the "<Project" string, which brings us to the `m.project()` function:
+We're looking for the code which generates the `.vcxproj` files, and browsing the file names brings us to `vs2010_vcxproj.lua`. Opening this file, we can then search for the "<Project" string, which we find in the `m.project()` function:
 
 
 ```lua
@@ -34,7 +34,7 @@ We're looking for the code which generates the `.vcxproj` files, which in this c
 
 (Or, if you are using a tool which supports it, it can be quicker to just run a full text search across the Premake sources for the markup you are looking to override.)
 
-For the moment we don't really need to worry too much about how this code works because we aren't actually going to change it at all. Instead, we will *override* it with a new function that outputs our version comment, and then calls the original function output the Project element, unmodified.
+For the moment we don't really need to worry too much about how this code works because we aren't actually going to change it at all. Instead, we will *override* it with a new function that outputs our version comment, and then calls the original function to output the Project element, unmodified.
 
 Before we can do that, we need one more bit of information: what is `m`? [By convention](Coding-Conventions), `m` is a shortcut for the module's namespace (really just a Lua table) which we declare at the top of the file. Looking at the top of `vs2010_vcxproj.lua` we find:
 
