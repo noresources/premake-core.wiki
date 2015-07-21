@@ -25,6 +25,35 @@ In addition to those general categories, there are a few special files of note:
 
 ## Code Execution Overview ##
 
-* Execution starts at `main()` in `src/host/premake_main.c`, then moves to `src/host/premake.c`. `premake_init()` installs all of Premake's native C extensions to the Lua scripting environment, and `premake_execute()` finds and runs `src/_premake_main.lua`, which in turn loads all of the scripts listed in `src/_manifest.lua`. It then the `_premake_main()` Lua function to move execution into the scripts.
+Execution starts at `main()` in `src/host/premake_main.c`, which calls into to `src/host/premake.c` to do the real bootstrapping work:
 
-**More to come...**
+* `premake_init()` installs all of Premake's native C extensions to the Lua scripting environment.
+
+* `premake_execute()` finds and runs `src/_premake_main.lua`, which may be embedded into the executable for a release build, or located on the filesystem.
+
+* `src/_premake_main.lua` in turn reads `src/_manifest.lua` and loads all of the scripts listed there. Notably, this includes `src/_premake_init.lua` which does
+
+* Once `src/premake_main.lua` has finished, `premake_execute()` calls `_premake_main()`, which located at the end of `src/_premake_main.lua`, and waits for it to return.
+
+At this point, execution has moved into and remains in Lua; [extending Premake by overriding functions and call arrays](Overrides-and-Call-Arrays) now becomes possible.
+
+`_premake_main()` uses a [call array](Overrides-and-Call-Arrays) to control the high-level process of evaluating the user scripts and acting on the results. Notable functions in this list include:
+
+* `prepareEnvironment()` sets more global variables and otherwise gets the script environment ready to use.
+
+* `locateUserScript()` handles finding the user's project script, i.e. `premake5.lua` on the file system.
+
+* `checkInteractive()` is responsible for launching the REPL prompt, if requested.
+
+* `runSystemScript()` runs [the user's system script](System-Scripts), and `runUserScript()` runs the project script found by `locateUserScript()`.
+
+* `processCommandLine()` handles any command line options and sets the target action and arguments. This needs to happen after the project script has run, in case it defines new options or modifies the behavior of existing options&mdash;a common point of confusion.
+
+* `bake()` takes all of the project and configuration information that has been specified in the user's project script and prepares it for use by the target action, a somewhat convoluted process that is implemented in `src/base/oven.lua`.
+
+* `validate()` examines the processed configuration information and tries to make sure it all makes sense, and that all required data is available. The main validation logic is located in `src/base/validation.lua`.
+
+* `callAction()` passes each solution, project, rule, and other container to the target action, causing the appropriate result--like generating a Visual Studio project or GNU makefile--to occur. This container iteration is done in `action.call()` in `src/base/action.lua`.
+
+Calling the action, via `callAction()`, is where the interesting part for most people begins. Control now transfers to one of exporters, causing the project files to be written. For more information on how *that* happens, see [Creating a New Action](Creating-a-New-Action).
+
