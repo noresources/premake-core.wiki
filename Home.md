@@ -30,10 +30,9 @@ Welcome to the **Premake 5  User Guide**!
 * [Code Overview](Code-Overview)
 * [Coding Conventions](Coding-Conventions)
 * [Overrides and Call Arrays](Overrides-and-Call-Arrays)
-* [Introducing Modules](Introducing-Modules)
-* [Adding Unit Tests](Adding-Unit-Tests)
-* [Sharing Your Module](Sharing-Your-Module)
-* [Embedding Modules](Embedding-Modules)
+* Adding a New Action
+* Adding a New Toolset
+* [Developing Modules](Developing-Modules)
 
 ## Premake Reference ##
 
