@@ -128,6 +128,7 @@ end
 premake.override(premake.vstudio.vs2010.elements, "project", function(base, prj)
 	local calls = base(prj)
 	table.insertafter(calls, m.xmlDeclaration, premakeVersionComment)
+	return calls
 end)
 ```
 
