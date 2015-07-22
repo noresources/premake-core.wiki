@@ -133,4 +133,4 @@ end)
 
 If you add that snippet to your project or system script, your new function will get called between `m.xmlDeclaration()` and `m.project()` and place our comment right where we'd like it.
 
-(Wondering [why the call array is in a function and not just a global table](Why-Do-Call-Arrays-Need-Functions)? Hint: because otherwise overrides wouldn't work.)
+*(Wondering [why the call array is in a function and not just a global table](Why-Do-Call-Arrays-Need-Functions)? Hint: because otherwise overrides wouldn't work.)*
