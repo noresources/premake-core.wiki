@@ -30,9 +30,9 @@ Welcome to the **Premake 5  User Guide**!
 * [Code Overview](Code-Overview)
 * [Coding Conventions](Coding-Conventions)
 * [Overrides and Call Arrays](Overrides-and-Call-Arrays)
-* Adding a New Action
-* Adding a New Toolset
 * [Developing Modules](Developing-Modules)
+* [Adding a New Action](Adding-a-New-Action)
+* Adding a New Toolset
 
 ## Premake Reference ##
 

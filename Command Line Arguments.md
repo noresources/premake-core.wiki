@@ -117,6 +117,6 @@ newaction {
 }
 ```
 
-The actual code to be executed when the action if fired should be placed in the <b>execute()</b> function.
+The actual code to be executed when the action is fired should be placed in the **execute()** function.
 
-That's the simple version. TODO: Write the more complex version (until then, you can search Premake's own source code for "newaction" to find examples).
+That's the simple version, which is great for one-off operations that don't need to access to the specific project information. For a tutorial for writing a more complete action, see [Adding a New Action](Adding-a-New-Action).
