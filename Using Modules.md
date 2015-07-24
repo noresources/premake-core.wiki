@@ -14,7 +14,7 @@ Then simply call `require()` from your project or [system script](System_Scripts
 require "qt"
 ```
 
-## Including a Module With Your Project ##
+### Including a Module With Your Project ###
 
 For convenience, you may wish to keep a copy of the modules you require in your project's source tree. In that case you may place them anywhere you wish, and provide the relative path when requiring it. For instance, if your main **premake5.lua** is located at the root of your project tree, and your modules are in a folder named **build**, you may load it like:
 
@@ -22,18 +22,18 @@ For convenience, you may wish to keep a copy of the modules you require in your 
 require "build/qt"
 ```
 
-## System Modules ##
+### System Modules ###
 
-You may also put your modules anywhere on [Premake's search paths](Locating_Scripts), for example in **~/.premake** or **~/.premake**. In this case no path information is needed, and you can simple call:
+You may also put your modules anywhere on [Premake's search paths](Locating_Scripts), for example in **~/.premake** or **~/.premake**. In this case no path information is needed, and you can simply call:
 
 ```lua
 require "qt"
 ```
 
-If you wish to make a module always available to *all* of your projects, you may place the call to **require()** in your [system script](System_Scripts).
+If you wish to make a module always available to *all* of your projects, you may place the call to **require()** in your [system script](System_Scripts). In that case, the module will be automatically loaded each time Premake runs, and all of its features will be available.
 
 
-## Version Requirements ##
+### Version Requirements ###
 
 To ensure compatibility with your project script, it can sometimes be helpful to require a minimum version or range of versions for your module dependencies. Premake includes [a modified version Lua's `require()` function](require) which accepts a version test as its second argument.
 

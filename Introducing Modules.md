@@ -60,8 +60,7 @@ Here is an example of a public function which accesses a private variable:
 
 	local m = {}
 
--- This variable is private and won't be accessible
--- outside of this script
+-- This variable is private and won't be accessible elsewhere
 
 	local secretLuckyNumber = 7
 
@@ -70,7 +69,6 @@ Here is an example of a public function which accesses a private variable:
 	function m.makeNumberLucky(number)
 		return number * secretLuckyNumber
 	end
-
 
 	return m
 ```
@@ -86,3 +84,5 @@ local luckyEight = lucky.makeNumberLucky(8)
 That's all there to it!
 
 Note that if you decide you want to [share your module] with other people, there are a [few other considerations to make](Sharing-Your-Module).
+
+
