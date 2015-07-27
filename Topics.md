@@ -6,3 +6,4 @@
 * [Custom Build Commands](Custom_Build_Commands)
 * [Custom Rules](Custom_Rules)
 * [Makefile Projects](Makefile_Projects)
+# [Debugging Scripts](Debugging-Scripts)
