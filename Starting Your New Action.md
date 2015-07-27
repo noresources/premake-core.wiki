@@ -1,60 +1,50 @@
-To start, prepare a new module by creating a folder named `json` containing a file named `json.lua`, and placing it [somewhere Premake can find it](Locating-Scripts). If you need a little background on Premake modules, see [Developing-Modules].
+When developing something as complex as a new exporter, it is a good idea to build it as a [module](Developing-Modules). Doing so helps organize the code, provides [a way to automate testing](Adding-Unit-Tests), and makes it easy to [share your code with others](Sharing-Your-Module).
 
-Here is the skeleton of our new action, which should placed into `json.lua`:
+So let's start by setting up a module containing a really simple action. Create a new file named `json.lua` and place it into a folder named `json`. Place this `json` folder [somewhere Premake can find it](Locating-Scripts).
+
+Copy this simple skeleton action definition into your `json.lua`:
+
 
 ```lua
---
--- Export all solution and project information as JSON files.
--- For more information, see the full action building tutorial at:
---
---   https://github.com/premake/premake-core/wiki/Adding-a-New-Action
---
+-- json/json.lua
 
-	local m = {}
+premake.modules.json = {}
+local m = premake.modules.json
 
---
--- Register a new "json" command line action and wire it up to the functions
--- that actually do the work of generating the JSON files.
---
+local p = premake
 
-	newaction {
-		-- required metadata, used on command line and in --help text
-		trigger = "json",
-		description = "Export project information as JSON",
+newaction {
+	trigger = "json",
+	description = "Export project information as JSON",
 
-		-- called before any solutions or projects are generated
-		onStart = function()
-			print("Starting JSON generation")
-		end,
+	onStart = function()
+		print("Starting JSON generation")
+	end,
 
-		-- generate one solution specified in the script
-		onSolution = function(sln)
-			printf("Generating JSON for solution '%s'", sln.name)
-		end,
+	onSolution = function(sln)
+		printf("Generating JSON for solution '%s'", sln.name)
+	end,
 
-		-- generate one project specified in the script
-		onProject = function(prj)
-			printf("Generating JSON for project '%s'", prj.name)
-		end,
+	onProject = function(prj)
+		printf("Generating JSON for project '%s'", prj.name)
+	end,
 
-		-- called after solutions and projects are generated
-		execute = function()
-			print("Executing JSON action")
-		end,
+	execute = function()
+		print("Executing JSON action")
+	end,
 
-		-- called after all solutions and projects are generated
-		onEnd = function()
-			print("JSON generation complete")
-		end
-	}
+	onEnd = function()
+		print("JSON generation complete")
+	end
+}
 
-	return m
+return m
 ```
 
-To see our new action in action, we'll need to require it into an existing project or system script.
+I'll explain what all of that means in a moment, but first let's try it out and make sure everything is working. To see our new action in action, we'll need to require it into an existing project's `premake5.lua` script.
 
 ```lua
-require "json"
+require "json"  -- add this to load your module
 
 solution "MySolution"
 	configurations { "Debug", "Release" }
@@ -63,7 +53,7 @@ project "MyProject"
 	-- etc.
 ```
 
-At which point, we can trigger the action from teh command line and see its functions get called.
+Then we can generate that project with our new `json` action and see the `print()` functions get called.
 
 ```
 $ premake5 json
@@ -77,9 +67,74 @@ JSON generation complete
 Done.
 ```
 
-Quick side note: if you'd like to make this or any third-party module available without having to add a `require()` to every project script, just add it to your [system script](System-Scripts).
+(Quick side note: if you'd like to make this or any third-party module available without having to add a `require()` to every project script, just put that `require("json")` call in your [system script](System-Scripts) instead.)
+
+
+### Explain. ###
+
+We start out by creating a table to hold our module's interface. Since we'll be referencing this interface quite a lot in our code, we assign it to a the shortcut `m` for "module".
 
 ```lua
-require "json"
+premake.modules.json = {}
+local m = premake.modules.json
 ```
 
+We will also be calling functions from the `premake` namespace frequently, so we assign that to the shortcut `p` for "premake".
+
+```lua
+local p = premake
+```
+
+Now we're ready to register our new action with Premake, using `newaction()`.
+
+```lua
+newaction {
+	trigger = "json",
+	description = "Export project information as JSON",
+```
+
+`trigger` is the token that should be typed on the Premake command line to cause our action to be triggered (i.e. `premake5 json`).
+
+`description` is the string which should appear in Premake's help text to describe what our action does. You can view this by running `premake5 --help` against the project script we modified above.
+
+Next, we register callbacks for Premake to use when it is time to export the project:
+
+```lua
+onStart = function()
+	print("Starting JSON generation")
+end,
+
+onSolution = function(sln)
+	printf("Generating JSON for solution '%s'", sln.name)
+end,
+
+onProject = function(prj)
+	printf("Generating JSON for project '%s'", prj.name)
+end,
+
+execute = function()
+	print("Executing JSON action")
+end,
+
+onEnd = function()
+	print("JSON generation complete")
+end
+```
+
+`onStart` is called first to indicate that processing has begun.
+
+`onSolution` is called once for every solution that was declared, via the `solution()` function, in the user's project script.
+
+`onProject` is called once for every project that was declared, via the `project()` function, in the user's project script.
+
+`execute` is called after all projects and solutions have been processed. This is a good place to put more general code that doesn't require a solution or project as input, and should only run once.
+
+`onEnd` is called to indicate the processing is complete.
+
+All of these callbacks are optional. If your action doesn't care about solutions or projects and is oriented more toward pre- or post-processing logic, you can omit `onSolution` and `onProject` and just use `execute`. Similarly, if you don't care about the `onStart` and `onEnd` events, you can leave those out.
+
+Finally, we return our module's interface back to the caller (the `require("json")` call in our project or system script).
+
+```lua
+return m
+```
