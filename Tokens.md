@@ -4,10 +4,10 @@ Tokens come in two varieties: *value tokens*, and *command tokens*.
 
 ## Value Tokens ##
 
-Value tokens are expressions wrapped in a %{} sequence. Tokens have access to one or more context objects, depending on their scope within the project: sln, prj, cfg, and file. You can access all of the fields of these context objects within the token.
+Value tokens are expressions wrapped in a `%{}` sequence. Tokens have access to one or more context objects, depending on their scope within the project: `wks`, `prj`, `cfg`, and `file`. You can access all of the fields of these context objects within the token.
 
 ```lua
-%{sln.name}
+%{wks.name}
 %{prj.location}
 %{cfg.targetdir}
 ```
@@ -15,16 +15,16 @@ Value tokens are expressions wrapped in a %{} sequence. Tokens have access to on
 The contents of the %{} are run through loadstring() and executed at token-replacement time, so more complex replacements can be used. You can access any global value.
 
 ```lua
-%{sln.name:gsub(' ', '_')}
+%{wks.name:gsub(' ', '_')}
 ```
 
-You can use sln, prj, cfg, and file to represent the current solution, project, configuration, and file configuration respectively. Note that these values must be in scope for the type of value you are trying to substitute or the object will be nil. You'll have to hunt around for the available fields until I have a chance to document them, but in general they follow the API names (includedirs, location, flags, etc.).
+You can use `wks`, `prj`, `cfg`, and `file` to represent the current workspace, project, configuration, and file configuration respectively. Note that these values must be in scope for the type of value you are trying to substitute or the object will be nil. You'll have to hunt around for the available fields until I have a chance to document them, but in general they follow the API names (includedirs, location, flags, etc.).
 
 Some known tokens (feel free to add more as you use them):
 
 ```lua
-sln.name
-sln.location
+wks.name
+wks.location
 
 prj.name
 prj.language
@@ -46,6 +46,7 @@ file.name
 file.relpath
 
 -- These values are available on build and link targets
+-- Replace "target" with one of "buildtarget" or "linktarget"
 target.abspath
 target.basename
 target.bundlename

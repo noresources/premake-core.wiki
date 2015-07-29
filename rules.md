@@ -10,7 +10,7 @@ rules { "rule_names" }
 
 ### Applies To ###
 
-Solutions, projects.
+Workspaces, projects.
 
 ### Availability ###
 

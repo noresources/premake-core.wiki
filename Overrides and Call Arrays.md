@@ -66,7 +66,7 @@ After emitting the comment we call `base(prj)`, the original implementation of `
 To enable our override, place that code anywhere in your project or system scripts. Perhaps something like:
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
    configurations { "Debug", "Release" }
 
 project "MyProject"

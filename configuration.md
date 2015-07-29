@@ -34,7 +34,7 @@ In addition to the terms listed above, you may use the **\*** and **\*\*** wildc
 
 ### Examples ###
 
-Define a new symbol which applies only to debug builds; assumes a configuration named "Debug" was defined as part of the solution.
+Define a new symbol which applies only to debug builds; assumes a configuration named "Debug" was defined as part of the workspace.
 
 ```lua
 configuration "Debug"

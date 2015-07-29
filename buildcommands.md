@@ -38,7 +38,7 @@ filter 'files:**.lua'
 Use a [Makefile project](Makefile_Projects) to execute an external makefile.
 
 ```lua
-solution "MySolution"
+workspace "Workspace"
    configurations { "Debug", "Release" }
 
 project "MyProject"

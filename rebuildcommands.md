@@ -21,7 +21,7 @@ Premake 5.0 or later.
 Use a [Makefile project](Makefile_Projects) to execute an external makefile.
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
    configurations { "Debug", "Release" }
 
 project "MyProject"

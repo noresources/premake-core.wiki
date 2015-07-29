@@ -21,7 +21,7 @@ If no value is set for a configuration, the toolsets default optimization (usual
 
 ### Applies To ###
 
-Solutions, projects, and project configurations.
+Project configurations.
 
 ### Availability ###
 

@@ -1,17 +1,17 @@
-Map solution level configuration and platforms to a different project configuration or platform.
+Map workspace level configuration and platforms to a different project configuration or platform.
 
 ```lua
 configmap {
-   [{ sln_cfg }] = { prj_cfg },
+   [{ wrk_cfg }] = { prj_cfg },
 ```
 
 You may map multiple configurations in a single configuration map.
 
 ### Parameters ###
 
-`sln_cfg` is the solution configuration being mapped. It can be a string representing a build configuration or a platform, or a table holding a build configuration/platform pair.
+`wrk_cfg` is the workspace configuration being mapped. It can be a string representing a build configuration or a platform, or a table holding a build configuration/platform pair.
 
-`prj_cfg` is the project configuration to which the solution configuration should be mapped. It may also be a string or a build configuration/platform pair.
+`prj_cfg` is the project configuration to which the workspace configuration should be mapped. It may also be a string or a build configuration/platform pair.
 
 ### Applies To ###
 
@@ -23,11 +23,11 @@ Projects.
 
 ### Examples ###
 
-The solution contains four build configurations, while the project contains only the standard Debug and Release. Map the extra solution configurations to Debug and Release.
+The workspace contains four build configurations, while the project contains only the standard Debug and Release. Map the extra workspace configurations to Debug and Release.
 
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
    configurations { "Debug", "Development", "Profile", "Release" }
 
 project "MyProject"
@@ -37,11 +37,11 @@ project "MyProject"
    }
 ```
 
-It can be useful to specify a map globally for a solution, but only apply it if the target configuration is actually present in the project. In this example, host executables can be built for either Windows or Mac, while some projects build for an embedded controller. Any project that uses the special "Embedded" platform will receive the configuration map.
+It can be useful to specify a map globally for a workspace, but only apply it if the target configuration is actually present in the project. In this example, host executables can be built for either Windows or Mac, while some projects build for an embedded controller. Any project that uses the special "Embedded" platform will receive the configuration map.
 
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
    configurations { "Debug", "Release" }
    platforms { "Windows", "Mac" }
 

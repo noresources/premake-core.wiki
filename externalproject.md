@@ -24,6 +24,6 @@ externalproject "MyExternalProject"
    language "C++"
 ```
 
-The calls to uuid(), kind(), and language() are mandatory; this information is needed to properly assemble the Premake-generated solution. The call to location() is optional and used to locate the directory containing the external project file.
+The calls to uuid(), kind(), and language() are mandatory; this information is needed to properly assemble the Premake-generated workspace. The call to location() is optional and used to locate the directory containing the external project file.
 
-The external project file does not need to exist at the time the solution is generated.
+The external project file does not need to exist at the time the workspace is generated.

@@ -14,7 +14,7 @@ The Premake script for a typical C program, such as this example, would be:
 
 ```lua
 -- premake5.lua
-solution "HelloWorld"
+workspace "HelloWorld"
    configurations { "Debug", "Release" }
 
 project "HelloWorld"
@@ -39,7 +39,7 @@ If you save this script as a file named **premake5.lua**, and place it in the sa
 $ premake5 vs2013
 ```
 
-This particular command will generate **HelloWorld.sln** and **HelloWorld.vcxproj** files for Visual Studio 2013 (see [Using Premake](Using_Premake) or run **premake --help** for a complete list of exporters). If you build the generated solution, you will get a command line executable named **HelloWorld.exe** in the **bin/Debug** or **bin/Release** directory, depending on which configuration was selected within Visual Studio.
+This particular command will generate **HelloWorld.sln** and **HelloWorld.vcxproj** files for Visual Studio 2013 (see [Using Premake](Using_Premake) or run **premake --help** for a complete list of exporters). If you build the generated workspace, you will get a command line executable named **HelloWorld.exe** in the **bin/Debug** or **bin/Release** directory, depending on which configuration was selected within Visual Studio.
 
 If you happened to be on Linux, you could generate and build a makefile like so:
 
@@ -66,7 +66,7 @@ Through the rest of this manual I'll break this sample down and walk through all
 
 Premake is built on [Lua](http://www.lua.org/about.html), a powerful, fast, lightweight scripting language. Premake scripts are really Lua programs, so anything you can do in Lua can also be done in a Premake script.
 
-Premake builds on the Lua runtime, adding functions for defining solutions, projects, and configurations as well as common build and file management tasks. It also provides conventions for setting your own command line options and arguments, allowing for construction of sophisticated build configuration and automation scripts.
+Premake builds on the Lua runtime, adding functions for defining workspaces, projects, and configurations as well as common build and file management tasks. It also provides conventions for setting your own command line options and arguments, allowing for construction of sophisticated build configuration and automation scripts.
 
 Because of the descriptive nature of the Lua language, your build scripts will often look more like static configuration files than mini-programs, as you can see from the example above.
 
@@ -84,7 +84,7 @@ You can [learn more about Lua here](http://www.lua.org/about.html) or from their
 Each line in the sample script is actually a function call. When you call a Lua function with a simple string or table argument you may omit the usual parenthesis for readability. So the first two lines of the sample could also be written as:
 
 ```lua
-solution("HelloWorld")
+workspace("HelloWorld")
 configurations({ "Debug", "Release" })
 ```
 
@@ -94,7 +94,7 @@ If you use anything *other* than a simple string or table, the parenthesis becom
 local lang = "C++"
 language (lang)  -- using a variable, needs parenthesis
 
-solution("HelloWorld" .. _ACTION) -- using string concatenation, needs parenthesis
+workspace("HelloWorld" .. _ACTION) -- using string concatenation, needs parenthesis
 ```
 
 

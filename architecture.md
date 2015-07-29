@@ -26,7 +26,7 @@ Premake 5.0 or later.
 Set up 32- and 64-bit Windows builds.
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
    configurations { "Debug32", "Release32", "Debug64", "Release64" }
 
    filter "configurations:*32"

@@ -35,7 +35,7 @@ If this is the first time you have built Premake, or if you have made changes to
 
 This creates a C file (at src/host/scripts.c) which contains all of the Lua scripts as static string buffers. These then get compiled into the executable, which is how we get away with shipping a single file instead of a whole bunch of scripts.
 
-You should now have a solution/makefile/workspace in the top-level folder, which you can go ahead and build. The resulting binaries will placed into the **bin/** folder.
+You should now have a workspace/solution/makefile in the top-level folder, which you can go ahead and build. The resulting binaries will placed into the **bin/** folder.
 
 
 ## Running the Tests ##

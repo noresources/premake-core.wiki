@@ -6,4 +6,4 @@ You can override the default system script file name and location using the **/s
 
     $ premake5 /systemscript=../scripts/my_system_script.lua vs2010
 
-There is nothing particularly special about this file other than its run-first priority. You can put any Premake code in the system script, including configurations, solutions, and projects.
+There is nothing particularly special about this file other than its run-first priority. You can put any Premake code in the system script, including configurations, workspaces, and projects.

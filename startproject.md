@@ -1,4 +1,4 @@
-Specify the startup project for a solution.
+Specify the startup project for a workspace.
 
 ```lua
 startproject "name"
@@ -12,7 +12,7 @@ Startup projects are currently only supported by Visual Studio.
 
 ### Applies To ###
 
-Solutions.
+Workspaces.
 
 ### Availability ###
 
@@ -21,7 +21,7 @@ Solutions.
 ### Examples ###
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
     configurations { "Debug", "Release" }
     startproject "MyProject2"
 

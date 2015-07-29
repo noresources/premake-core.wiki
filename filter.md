@@ -33,7 +33,7 @@ Premake 5.0 or later.
 Define a new symbol which applies only to debug builds.
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
   configurations { "Debug", "Release" }
 
 filter "configurations:Debug"

@@ -29,7 +29,7 @@ To use our new module, we just need to require it in any of our project scripts,
 ```lua
 require "lucky"
 
-solution "MySolution"
+workspace "MyWorkspace"
 	configurations { "Debug", "Release" }
 
 project "MyProject"
@@ -43,7 +43,7 @@ $ premake5 vs2012
 The lucky module has loaded!
 Building configurations...
 Running action 'vs2010'...
-Generating MySolution.sln...
+Generating MyWorkspace.sln...
 Generating MyProject.vcxproj...
 Done.
 ```

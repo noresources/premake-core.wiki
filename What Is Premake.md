@@ -4,7 +4,7 @@ Premake is a command line utility which reads a scripted definition of a softwar
 -----------------------------------------
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
    configurations { "Debug", "Release" }
 
 project "MyProject"
@@ -26,7 +26,7 @@ project "MyProject"
 $ premake5 vs2012
 Building configurations...
 Running action 'vs2012'...
-Generating MySolution.sln...
+Generating MyWorkspace.sln...
 Generating MyProject.vcxproj...
 Generating MyProject.vcxproj.user...
 Done.
@@ -43,7 +43,7 @@ Done.
 
 * Keep builds in sync across toolsets by generating project from the Premake scripts on demand.
 
-* Quickly update large codebases with many solutions and projects: make the change once in your Premake script and then regenerate.
+* Quickly update large codebases with many workspaces and projects: make the change once in your Premake script and then regenerate.
 
 * Create project files for toolsets you don't own.
 

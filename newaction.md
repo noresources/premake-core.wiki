@@ -19,11 +19,11 @@ newaction { description }
 | valid_languages | The list of [languages](language) supported by the action. |
 | valid_tools | The list of [tools](toolset) supported by the action. |
 | onStart     | A callback marking the start of action processing. |
-| onSolution  | A callback for each solution specified in the user script. |
+| onWorkspace | A callback for each workspace specified in the user script. |
 | onProject   | A callback for each project specified in the user script. |
 | onRule      | A callback for each rule specified in the user script. |
 | onEnd       | A callback marking the end of action processing. |
-| onCleanSolution | A callback for each solution, when the clean action is selected. |
+| onCleanWorkspace | A callback for each workspace, when the clean action is selected. |
 | onCleanProject  | A callback for each project, when the clean action is selected. |
 | onCleanTarget   | A callback for each target, when the clean action is selected. |
 | pathVars    | A map of Premake tokens to toolset specific identifiers. |
@@ -31,8 +31,8 @@ newaction { description }
 The callbacks will fire in this order:
 
 1. `onStart()`
-2a. `onSolution()` for each solution
-2b. `onProject()` for each project in each solution
+2a. `onWorkspace()` for each workspace
+2b. `onProject()` for each project in each workspace
 3. `onRule()` for each rule
 4. `execute()`
 5. `onEnd()`

@@ -12,7 +12,7 @@ The platforms listed here are just names to be displayed in the IDE, with no int
 
 ### Applies To ###
 
-Solutions and projects.
+Workspaces and projects.
 
 ### Availability ###
 
@@ -20,10 +20,10 @@ Premake 5.0 or later.
 
 ### Examples ###
 
-Specify debug and release configurations for a solution, with static and shared library "platforms" in 32- and 64-bit variations.
+Specify debug and release configurations for a workspace, with static and shared library "platforms" in 32- and 64-bit variations.
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
   configurations { "Debug", "Release" }
   platforms { "Static32", "Shared32", "Static64", "Shared64" }
 

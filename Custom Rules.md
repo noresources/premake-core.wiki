@@ -1,6 +1,6 @@
 Rule file generation is a new and experimental feature of Premake 5.0, which currently only supports Visual Studio. It allows you describe how to build a particular kind of file, similar to [custom build commands](Custom_Build_Commands), but in a more generic way, and with variables that can be set in your project script.
 
-At generation time, Premake will output the appropriate rule files for the target action, just as it does for solutions and projects.  For Visual Studio 2010+, Premake will generate RuleName.props, RuleName.targets, and RuleName.xml. Currently, no other actions are supported.
+At generation time, Premake will output the appropriate rule files for the target action, just as it does for workspaces and projects.  For Visual Studio 2010+, Premake will generate RuleName.props, RuleName.targets, and RuleName.xml. Currently, no other actions are supported.
 
 The documentation for this feature is still very incomplete. Feel free to ask questions over on the developer forums.
 
@@ -19,7 +19,7 @@ rule "MyCustomRule"
   buildoutputs '%(IntDir)/%(Filename).obj"'
 ```
 
-This rule will pass all files in project with the ".xyz" file extension through the specified build command. At export time, the files **MyCustomRule.props**, **MyCustomRule.targets**, and **MyCustomRule.xml** will be generated in the sample directory. Like solutions and projects, this can be changed with [location()](location) and [filename()](filename).
+This rule will pass all files in project with the ".xyz" file extension through the specified build command. At export time, the files **MyCustomRule.props**, **MyCustomRule.targets**, and **MyCustomRule.xml** will be generated in the sample directory. Like workspaces and projects, this can be changed with [location()](location) and [filename()](filename).
 
 There are still some shortcomings with the current implementation, notably that we don't have a generic set of variables to use in the commands. The example above uses Visual Studio's own variables such as "%(FullPath)" and "%(IntDir)"; obviously these won't work if rules are implemented for a different toolset.
 

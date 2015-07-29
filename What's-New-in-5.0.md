@@ -97,7 +97,7 @@
 * [rule](rule) (new)
 * [rules](rules) (new)
 * [runtime](runtime) (new)
-* [solution](solution) (modified)
+* [solution](workspace) (name changed)
 * [startproject](startproject) (new)
 * [strictaliasing](strictaliasing) (new)
 * [sysincludedirs](sysincludedirs) (new)
@@ -107,6 +107,7 @@
 * [undefines](undefines) (new)
 * [vectorextensions](vectorextensions) (new)
 * [warnings](warnings) (new)
+* [workspace](workspace) (new)
 
 ## New or Modified Lua library calls ##
 

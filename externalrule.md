@@ -35,4 +35,4 @@ externalrule "luac"
 
 You do not need to specify all of the properties in the rule, only those you intend to set from your project scripts.
 
-The external rule file does not need to exist at the time the solution is generated.
+The external rule file does not need to exist at the time the workspace is generated.

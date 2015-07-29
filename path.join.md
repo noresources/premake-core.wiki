@@ -25,12 +25,12 @@ Premake 4.0 or later.
 ### Examples ###
 
 ```lua
--- returns "MySolution/MyProject"
-p = path.join("MySolution", "MyProject")
+-- returns "MyWorkspace/MyProject"
+p = path.join("MyWorkspace", "MyProject")
 
 -- returns "/usr/bin", because the trailing path is absolute
-p = path.join("MySolution", "/usr/bin")
+p = path.join("MyWorkspace", "/usr/bin")
 
 -- tokens are assumed to be absolute; this returns "$(ProjectDir)"
-p = path.join("MySolution", "$(ProjectDir)")
+p = path.join("MyWorkspace", "$(ProjectDir)")
 ```

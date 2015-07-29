@@ -1,4 +1,4 @@
-Starts a "solution group", a virtual folder to contain one or more projects.
+Starts a "workspace group", a virtual folder to contain one or more projects.
 
 ```lua
 group("name")
@@ -10,7 +10,7 @@ group("name")
 
 ### Applies To ###
 
-Solutions.
+Workspaces.
 
 ### Availability ###
 
@@ -19,7 +19,7 @@ Solutions.
 ### Examples ###
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
 
 -- put the projects "Tests1" and "Tests2" in a virtual folder named "Tests"
 

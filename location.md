@@ -1,10 +1,10 @@
-Sets the destination directory for a generated solution or project file.
+Sets the destination directory for a generated workspace or project file.
 
 ```lua
 location ("path")
 ```
 
-By default, solution and project files are generated into the same directory as the script that defines them. The `location` function allows you to change this location.
+By default, workspace and project files are generated into the same directory as the script that defines them. The `location` function allows you to change this location.
 
 Note that unlike other values, `location` does not automatically propagate to the contained projects. Projects will use their default location unless explicitly overridden.
 
@@ -14,7 +14,7 @@ Note that unlike other values, `location` does not automatically propagate to th
 
 ### Applies To ###
 
-Solutions and projects.
+Workspaces and projects.
 
 ### Availability ###
 
@@ -22,10 +22,10 @@ Premake 4.0 or later.
 
 ### Examples ###
 
-Set the destination directory for a solution. Setting the location for a project works the same way.
+Set the destination directory for a workspace. Setting the location for a project works the same way.
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
   location "../build"
 ```
 

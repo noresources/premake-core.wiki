@@ -19,7 +19,7 @@ If no value is set for a configuration, the toolsets settings will be used.
 
 ### Applies To ###
 
-Solutions, projects, and project configurations.
+Project configurations.
 
 ### Availability ###
 

@@ -33,7 +33,7 @@ Premake 5.0 or later.
 ### Examples ###
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
    configurations { "Debug", "Release" }
    platforms { "Windows", "Unix", "Mac" }
 

@@ -14,7 +14,7 @@ Deployment options are currently only supported for Xbox 360 targets.
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 

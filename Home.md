@@ -13,7 +13,7 @@ Welcome to the **Premake 5  User Guide**!
 ## Writing Premake Scripts ##
 
 * [Your First Script](Your-First-Script)
-* [Solutions and Projects](Solutions_and_Projects)
+* [Workspaces and Projects](Workspaces-and-Projects)
 * [Scopes and Inheritance](Scopes-and-Inheritance)
 * [Adding Source Files](Adding_Source_Files)
 * [Linking](Linking)

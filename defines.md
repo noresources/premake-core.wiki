@@ -10,7 +10,7 @@ defines { "symbols" }
 
 ### Applies To ###
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ### Availability ###
 

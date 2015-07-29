@@ -1,4 +1,4 @@
-Specifies the set of build configurations, such as "Debug" and "Release", for a solution or project.
+Specifies the set of build configurations, such as "Debug" and "Release", for a workspace or project.
 
 ```lua
 configurations { "names" }
@@ -14,7 +14,7 @@ For more information, see [Configurations and Platforms](Configurations_and_Plat
 
 ### Applies To ###
 
-Solutions and projects.
+Workspaces and projects.
 
 ### Availability ###
 
@@ -22,10 +22,10 @@ Premake 4.0 or later. Per-project configuration lists were introduced in Premake
 
 ### Examples ###
 
-Specify debug and release configurations for a solution.
+Specify debug and release configurations for a workspace.
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
   configurations { "Debug", "Release" }
 ```
 

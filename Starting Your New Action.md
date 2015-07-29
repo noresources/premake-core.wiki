@@ -21,8 +21,8 @@ newaction {
 		print("Starting JSON generation")
 	end,
 
-	onSolution = function(sln)
-		printf("Generating JSON for solution '%s'", sln.name)
+	onWorkspace = function(wrk)
+		printf("Generating JSON for workspace '%s'", wrk.name)
 	end,
 
 	onProject = function(prj)
@@ -46,7 +46,7 @@ I'll explain what all of that means in a moment, but first let's try it out and 
 ```lua
 require "json"  -- add this to load your module
 
-solution "MySolution"
+workspace "MyWorkspace"
 	configurations { "Debug", "Release" }
 
 project "MyProject"
@@ -60,7 +60,7 @@ $ premake5 json
 Building configurations...
 Running action 'json'...
 Starting JSON generation
-Generating JSON for solution 'MySolution'
+Generating JSON for workspace 'MyWorkspace'
 Generating JSON for project 'MyProject'
 Executing JSON action
 JSON generation complete
@@ -104,8 +104,8 @@ onStart = function()
 	print("Starting JSON generation")
 end,
 
-onSolution = function(sln)
-	printf("Generating JSON for solution '%s'", sln.name)
+onWorkspace = function(wrk)
+	printf("Generating JSON for workspace '%s'", wrk.name)
 end,
 
 onProject = function(prj)
@@ -123,15 +123,15 @@ end
 
 `onStart` is called first to indicate that processing has begun.
 
-`onSolution` is called once for every solution that was declared, via the `solution()` function, in the user's project script.
+`onWorkspace` is called once for every workspace that was declared, via the `workspace()` function, in the user's project script.
 
 `onProject` is called once for every project that was declared, via the `project()` function, in the user's project script.
 
-`execute` is called after all projects and solutions have been processed. This is a good place to put more general code that doesn't require a solution or project as input, and should only run once.
+`execute` is called after all projects and workspaces have been processed. This is a good place to put more general code that doesn't require a workspace or project as input, and should only run once.
 
 `onEnd` is called to indicate the processing is complete.
 
-All of these callbacks are optional. If your action doesn't care about solutions or projects and is oriented more toward pre- or post-processing logic, you can omit `onSolution` and `onProject` and just use `execute`. Similarly, if you don't care about the `onStart` and `onEnd` events, you can leave those out.
+All of these callbacks are optional. If your action doesn't care about workspaces or projects and is oriented more toward pre- or post-processing logic, you can omit `onWorkspace` and `onProject` and just use `execute`. Similarly, if you don't care about the `onStart` and `onEnd` events, you can leave those out.
 
 Finally, we return our module's interface back to the caller (the `require("json")` call in our project or system script).
 

@@ -6,7 +6,7 @@ removes... { "values_to_remove" }
 
 ## Applies To ##
 
-Solutions, projects, and configurations.
+Project configurations.
 
 ## Parameters ##
 

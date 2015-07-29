@@ -113,7 +113,7 @@
 | [rule](rule)                                   |  |
 | [rules](rules)                                 |  |
 | [runtime](runtime)                             |  |
-| [solution](solution)                           |  |
+| [workspace](workspace)                         |  |
 | [startproject](startproject)                   |  |
 | [strictaliasing](strictaliasing)               |  |
 | [sysincludedirs](sysincludedirs)               |  |
@@ -127,7 +127,7 @@
 | [toolset](toolset)                             |  |
 | [undefines](undefines)                         |  |
 | [usingdirs](usingdirs)                         |  |
-| [uuid](uuid)                                   | Set project GUID (for VS projects/solutions) |
+| [uuid](uuid)                                   | Set project GUID (for VS projects/workspaces) |
 | [vectorextensions](vectorextensions)           | Enable hardware vector extensions |
 | [vpaths](vpaths)                               |  |
 | [warnings](warnings)                           |  |

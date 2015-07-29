@@ -44,7 +44,7 @@ kind "SharedLib"
 Build either a static or a shared library, depending on the selected build configuration.
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
    configurations { "DebugLib", "DebugDLL", "ReleaseLib", "ReleaseDLL" }
 
 project "MyProject"

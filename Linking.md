@@ -10,10 +10,10 @@ When specifying libraries, system-specific decorations, such as prefixes or file
 links { "Cocoa.framework" }
 ```
 
-To link to a sibling project (a project in the same solution) use the **project name**. Premake will deduce the correct library path and name based on the current platform and configuration.
+To link to a sibling project (a project in the same workspace) use the **project name**. Premake will deduce the correct library path and name based on the current platform and configuration.
 
 ```lua
-solution "MySolution"
+workspace "MyWorkspace"
 
    project "MyLibraryProject"
       -- ...project settings here...
