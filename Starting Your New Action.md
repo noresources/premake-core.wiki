@@ -72,7 +72,7 @@ Done.
 
 ### Explain. ###
 
-We start out by creating a table to hold our module's interface. Since we'll be referencing this interface quite a lot in our code, we assign it to a the shortcut `m` for "module".
+We start out by creating a table to hold our module's interface. Since we'll be referencing this interface quite a lot in our code, we assign it to the shortcut `m` for "module".
 
 ```lua
 premake.modules.json = {}
@@ -121,6 +121,8 @@ onEnd = function()
 end
 ```
 
+All of these callbacks are optional; you only need to include the ones you are actually interested in receiving.
+
 `onStart` is called first to indicate that processing has begun.
 
 `onWorkspace` is called once for every workspace that was declared, via the `workspace()` function, in the user's project script.
@@ -130,8 +132,6 @@ end
 `execute` is called after all projects and workspaces have been processed. This is a good place to put more general code that doesn't require a workspace or project as input, and should only run once.
 
 `onEnd` is called to indicate the processing is complete.
-
-All of these callbacks are optional. If your action doesn't care about workspaces or projects and is oriented more toward pre- or post-processing logic, you can omit `onWorkspace` and `onProject` and just use `execute`. Similarly, if you don't care about the `onStart` and `onEnd` events, you can leave those out.
 
 Finally, we return our module's interface back to the caller (the `require("json")` call in our project or system script).
 

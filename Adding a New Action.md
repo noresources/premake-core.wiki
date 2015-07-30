@@ -5,6 +5,6 @@ Premake provides the ability to create your own actions. These can be simple one
 This tutorial walks through the process of creating a new action that outputs project information in [JSON format](https://en.wikipedia.org/wiki/JSON).
 
 * [Starting Your New Action](Starting-Your-New-Action)
-* Generating a Workspace
-* Generating a Project
+* [Generating Project Files](Generating-Project-Files)
+* Working with Configurations
 * (More to come!)
