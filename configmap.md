@@ -2,14 +2,14 @@ Map workspace level configuration and platforms to a different project configura
 
 ```lua
 configmap {
-   [{ wrk_cfg }] = { prj_cfg },
+   [{ wks_cfg }] = { prj_cfg },
 ```
 
 You may map multiple configurations in a single configuration map.
 
 ### Parameters ###
 
-`wrk_cfg` is the workspace configuration being mapped. It can be a string representing a build configuration or a platform, or a table holding a build configuration/platform pair.
+`wks_cfg` is the workspace configuration being mapped. It can be a string representing a build configuration or a platform, or a table holding a build configuration/platform pair.
 
 `prj_cfg` is the project configuration to which the workspace configuration should be mapped. It may also be a string or a build configuration/platform pair.
 

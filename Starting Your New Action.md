@@ -21,8 +21,8 @@ newaction {
 		print("Starting JSON generation")
 	end,
 
-	onWorkspace = function(wrk)
-		printf("Generating JSON for workspace '%s'", wrk.name)
+	onWorkspace = function(wks)
+		printf("Generating JSON for workspace '%s'", wks.name)
 	end,
 
 	onProject = function(prj)
@@ -104,8 +104,8 @@ onStart = function()
 	print("Starting JSON generation")
 end,
 
-onWorkspace = function(wrk)
-	printf("Generating JSON for workspace '%s'", wrk.name)
+onWorkspace = function(wks)
+	printf("Generating JSON for workspace '%s'", wks.name)
 end,
 
 onProject = function(prj)
