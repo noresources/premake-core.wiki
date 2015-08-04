@@ -1,4 +1,4 @@
-Secifies the output location of a toolset's build logs.
+Specifies the output location of a toolset's build logs.
 
 ```lua
 buildlog ("path")
