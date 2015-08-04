@@ -3,7 +3,7 @@ For convenience, Premake follows the Visual Studio conventions for structuring a
 
 ## Workspaces ##
 
-At the top level of every build is a *workspace*, acting as a container for *projects*. Other tools, notably Visual Studio, may use the term *workspace*.
+At the top level of every build is a *workspace*, acting as a container for *projects*. Other tools, notably Visual Studio, may use the term *solution*.
 
 Workspaces define a common set of [build configurations and platforms](Configurations_and_Platforms) to be used across all of the contained projects. You may also specify additional build settings (defines, include paths, etc.) at this level which will be similarly inherited by the projects.
 
