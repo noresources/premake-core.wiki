@@ -1,6 +1,6 @@
 Now let's extend our new action to actually output some workspace and project files so we can begin to get a sense for how things work.
 
-First we need to know what we want to generate. Let's start with a very simple Premake project script, then we'll figure out how we want it to appear when we translate it to JSON.
+First we need to know what we want to generate. Let's start with a very simple Premake project script, then we'll figure out how we want it to appear when we translate it to Lua.
 
 ```lua
 workspace "Greetings"
@@ -12,76 +12,85 @@ project "HelloApp"
 	files { "hello.h", "hello.cpp" }
 ```
 
-There are, of course, many ways we could express this in JSON. For the purposes of this tutorial, we'll start by creating two files, starting `Greetings-workspace.json`:
+There are, of course, many ways we could express this in Lua. For the purposes of this tutorial, we'll start by creating two files, starting with `Greetings.wks.lua`:
 
-```js
-"workspace": {
-	"name": "Greetings",
-	"projects": [
-		"HelloApp": {
-			"path": "HelloApp-project.json"
-		}
-	]
+```lua
+workspace = {
+	name = "Greetings",
+	projects = {
+		["HelloApp"] = {
+			path = "HelloApp.prj.lua",
+		},
+	},
 }
 ```
 
-Workspaces generally are used to manage a list of projects, so we'll try to do the same with our JSON version.
+Workspaces generally are used to manage a list of projects, so we'll try to do the same with our Lua version.
 
-We'll also generate a second file named `HelloApp-project.json`, containing some of the easily accessible project information.
+We'll also generate a second file named `HelloApp.prj.lua`, containing some of the easily accessible project information.
 
-```js
-"project": {
-	"name": "MyConsoleApp",
-	"uuid": "B19F86AA-524E-4260-B200-243C70F2DA04",
-	"kind": "ConsoleApp",
-	"language": "C++"
+```lua
+project = {
+	name = "MyConsoleApp",
+	uuid = "B19F86AA-524E-4260-B200-243C70F2DA04",
+	kind = "ConsoleApp",
+	language = "C++",
 }
 ```
 
-(We'll come back to the configurations and the source code files later.)
+This is just to get things started; we'll come back to the configurations and the source code files and all of the other settings later.
+
 
 ### Creating the Files ###
 
-Creating the files is easy: Premake has a built-in function to do just that, which we can leverage in our action's `onWorkspace()` and `onProject()` callbacks.
+Creating these files is easy: Premake has a built-in function to do just that, which we can leverage in our action's `onWorkspace()` and `onProject()` callbacks.
 
 ```lua
--- json/json.lua
+-- lua/lua.lua
 
-premake.modules.json = {}
-local m = premake.modules.json
+premake.modules.lua = {}
+local m = premake.modules.lua
 
 local p = premake
 
 newaction {
-	trigger = "json",
-	description = "Export project information as JSON",
+	trigger = "lua",
+	description = "Export project information as Lua",
 
-	-- create a new file with a "-workspace.json" extension and
+	-- create a new file with a ".wks.lua" extension and
 	-- then call our generateWorkspace() function.
 	onWorkspace = function(wks)
-		p.generate(wks, "-workspace.json", m.generateWorkspace)
+		p.generate(wks, ".wks.lua", m.generateWorkspace)
 	end,
 
-	-- create a new file with a "-project.json" extension and
+	-- create a new file with a ".prj.lua" extension and
 	-- then call our generateProject() function.
 	onProject = function(prj)
-		p.generate(prj, "-project.json", m.generateProject)
+		p.generate(prj, ".prj.lua", m.generateProject)
 	end,
 }
 
 
 function m.generateWorkspace(wks)
-	printf("Generating JSON for workspace '%s'", wks.name)
+	p.w('This is a Lua "workspace" file.')
 end
 
 
 function m.generateProject(prj)
-	printf("Generating JSON for project '%s'", prj.name)
+	p.w('This is a Lua "project" file.')
 end
 
 
 return m
 ```
 
-The `premake.generate()` function uses the information contained in the workspace or project to create a file with the right name and in the right location on the disk. Once the file has been successfully created and opened, it calls the function we provide as an argument and passes it the corresponding workspace or project object to be exported.
+The `premake.generate()` function uses the information contained in the workspace or project to figure out the right name of location for the file, and then creates it on the disk. Once the file has been successfully created and opened, it then calls the function we provide as the last argument in the call (`generateWorkspace()` and `generateProject()` respectively) and passes it the corresponding workspace or project object to be exported.
 
+The `p.w()` function, which stands for "Premake write", simply outputs a text string to the currently open file. You'll be seeing much more of this one.
+
+If you go ahead and generate that project (i.e. run `premake5 lua` again), you will see the files get created on disk, each containing the corresponding "This is a..." message.
+
+
+### Populating the Workspace ###
+
+Coming next!
