@@ -93,4 +93,59 @@ If you go ahead and generate that project (i.e. run `premake5 lua` again), you w
 
 ### Populating the Workspace ###
 
-Coming next!
+Now we can begin to fill in our workspace and project files. Let's begin with the easy parts of the workspace.
+
+```lua
+function m.generateWorkspace(wks)
+	p.push('workspace = {')
+	p.w('name = "%s",', wks.name)
+
+	p.push('projects = {')
+	p.pop('},')
+
+	p.pop('}')
+end
+```
+
+A couple of new functions here: `p.push()` writes the provided string to the output file, and increments an internal indentation level. `p.pop()` decrements the indentation level, and then writes its provided string to the output. `p.w()`, which we saw earlier, indents its output according that value.
+
+So we end up with a nicely indented workspace file with an empty list of projects.
+
+```lua
+workspace = {
+	name = "Greetings",
+	projects = {
+	},
+}
+```
+
+Let's tackle that project list next. Premake has an entire API for working with workspaces, which you can find by browsing the [src/base/workspace.lua](https://github.com/premake/premake-core/blob/master/src/base/workspace.lua) script in Premake's source code.
+
+*(Coming soon, just need to make a few code changes...)*
+
+
+### Populating the Project ###
+
+Since we're only exporting a few of the simple fields, generating our project file is quite easy:
+
+```lua
+function m.generateProject(prj)
+	p.push('project = {')
+	p.w('name = "%s",', prj.name)
+	p.w('uuid = "%s",', prj.uuid)
+	p.w('kind = "%s"', prj.kind)
+	p.pop('}')
+
+end
+```
+
+Which gives us a project file like:
+
+```lua
+project = {
+	name = "MyConsoleApp",
+	uuid = "B19F86AA-524E-4260-B200-243C70F2DA04",
+	kind = "ConsoleApp",
+	language = "C++",
+}
+```
