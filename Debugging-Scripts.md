@@ -16,6 +16,21 @@ Now open the `_premake_main.lua` script, and set a breakpoint in the `_premake_m
 
 Hit F5, and you're good to go. You can add files in the "project explorer", but they will eventually be added automatically as the script executes.
 
+### Visual Studio ###
+
+Install babelua extension from here 
+https://babelua.codeplex.com/
+
+Go to the lua menu ..create a new project just like in decoda ...
+This project will appear in your solution.
+Set it as the default one and run it 
+
+Of course this will not work with embedded scripts. 
+So you will need to pass the /scripts paramaters 
+
+Note that after using the plugin i noticed some issues 
+- visual studio tends to stall a lot when loading a project 
+- i had some issues with another extension that i had installed ... a custom highlighter  
 
 ### Other Options ###
 
