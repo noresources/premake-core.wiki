@@ -152,11 +152,32 @@ project = {
 }
 ```
 
-### Escapes and Indents ###
+### Escapes and Indents and EOLs ###
 
 For the sake of completeness, a few last points.
 
-First, we should consider string escaping. If, for example, someone were to name their project `Joe's "Lucky" Diner`, we would try to generate this Lua script...
+First, indentation. By default, Premake will uses tab characters to indent the output. If your target format uses a different character sequence, two spaces for instances, you can adjust that using Premake's `p.indent()` function.
+
+```lua
+p.indent("  ")
+```
+
+Similarly, Premake will output Unix-style "\n" line endings by default, which can be changed with the `p.eol()` function.
+
+```lua
+p.eol("\r\n")
+```
+
+If you wish to change these values for both your generated workspaces and projects, you can place them in your action's `onStart()` function. If the values are different between workspaces and projects, put then in `onWorkspace()` and `onProject()` instead.
+
+```lua
+onStart = function()
+	p.indent("  ")
+	p.eol("\r\n")
+end
+```
+
+Finally, before we go we should consider string escaping. If, for example, someone were to name their project `Joe's "Lucky" Diner`, we would try to generate this Lua script...
 
 ```lua
 	name = "Joe's "Lucky" Diner",
