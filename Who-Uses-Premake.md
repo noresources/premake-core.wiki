@@ -6,6 +6,7 @@ If you use Premake, feel free to add your organization or project to the lists b
 * [Centaurean](https://github.com/centaurean)
 * [Fresh3D](http://www.freshengine.net)
 * [Kalydo](http://www.kalydo.com/)
+* [Utomik](http://www.utomik.com/)
 * [Mono](http://www.mono-project.com/)
 * [Olde Sküül](http://www.oldeskuul.com)
 * [Simlaps.com](http://www.simlaps.com)
