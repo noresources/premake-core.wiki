@@ -57,6 +57,9 @@ newaction {
 	trigger = "lua",
 	description = "Export project information as Lua",
 
+	onStart = function ()
+	end,
+
 	-- create a new file with a ".wks.lua" extension and
 	-- then call our generateWorkspace() function.
 	onWorkspace = function(wks)
@@ -107,9 +110,9 @@ function m.generateWorkspace(wks)
 end
 ```
 
-A couple of new functions here: `p.push()` writes the provided string to the output file, and increments an internal indentation level. `p.pop()` decrements the indentation level, and then writes its provided string to the output. `p.w()`, which we saw earlier, indents its output according that value.
+A couple of new functions here: `p.push()` writes the provided string to the output file, and increments an internal indentation level. `p.pop()` decrements the indentation level, and then writes its provided string to the output. `p.w()`, which we saw earlier, outputs its string at the current indentation level as set by `push()` and `pop()`.
 
-So we end up with a nicely indented workspace file with an empty list of projects.
+So between all that pushing and popping, we end up with a nicely indented workspace file with an empty list of projects.
 
 ```lua
 workspace = {
@@ -135,7 +138,6 @@ function m.generateProject(prj)
 	p.w('uuid = "%s",', prj.uuid)
 	p.w('kind = "%s"', prj.kind)
 	p.pop('}')
-
 end
 ```
 
@@ -148,4 +150,96 @@ project = {
 	kind = "ConsoleApp",
 	language = "C++",
 }
+```
+
+### Escapes and Indents ###
+
+For the sake of completeness, a few last points.
+
+First, we should consider string escaping. If, for example, someone were to name their project `Joe's "Lucky" Diner`, we would try to generate this Lua script...
+
+```lua
+	name = "Joe's "Lucky" Diner",
+```
+
+...which would fail to load in a Lua interpreter, since the double quotes aren't properly matched. Instead, we ought to be generating:
+
+```lua
+	name = "Joe's \"Lucky\" Diner",
+```
+
+Premake allows exporters to define an "escaper", a function which is used to transform values before they are written to the output. For our Lua exporter, we want to escape those double quotes with a backslash, and we should also escape backslashes while we're at it, which we can do by adding this function to our module:
+
+```lua
+function m.esc(value)
+	value = value:gsub('\\', '\\\\')
+	value = value:gsub('"', '\\"')
+	return value
+end
+```
+
+We can then tell Premake to use this function for both our workspaces and our project by registering our escaper in our action's `onStart()`.
+
+```lua
+onStart = function()
+	p.escaper(m.escaper)
+end
+```
+
+One more step: since we don't *always* want to escape values, Premake provides a separate call `p.x()` for those times when we do. For our example case, we really want to escape every property we write, so we should replace all of the `p.w()` with `p.x()`. So our final script looks like this:
+
+```lua
+-- lua/lua.lua
+
+premake.modules.lua = {}
+local m = premake.modules.lua
+
+local p = premake
+
+newaction {
+	trigger = "lua",
+	description = "Export project information as Lua",
+
+	onStart = function ()
+		p.escaper(m.esc)
+	end,
+
+	onWorkspace = function(wks)
+		p.generate(wks, ".wks.lua", m.generateWorkspace)
+	end,
+
+	onProject = function(prj)
+		p.generate(prj, ".prj.lua", m.generateProject)
+	end,
+}
+
+
+function m.generateWorkspace(wks)
+	p.push('workspace = {')
+	p.x('name = "%s",', wks.name)
+
+	p.push('projects = {')
+	p.pop('},')
+
+	p.pop('}')
+end
+
+
+function m.generateProject(prj)
+	p.push('project = {')
+	p.x('name = "%s",', prj.name)
+	p.x('uuid = "%s",', prj.uuid)
+	p.x('kind = "%s"', prj.kind)
+	p.pop('}')
+end
+
+
+function m.esc(value)
+	value = value:gsub('\\', '\\\\')
+	value = value:gsub('"', '\\"')
+	return value
+end
+
+
+return m
 ```
