@@ -51,11 +51,9 @@ Unless otherwise noted, Premake 5.0 or later.
 
 ### Examples ###
 
-A common configuration: enable debugging symbols in the Debug configuration, and optimize the Release configuration.
-
 ```lua
--- Turn off C++ features
-flags { "NoExceptions", "NoRTTI" }
+-- Create symbols for better debugging experience
+flags { "Symbols" }
 
 ```
 
