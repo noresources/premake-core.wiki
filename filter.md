@@ -21,6 +21,7 @@ Each keyword must include a prefix to specify which field should be tested. The 
   * [options](options)
   * [platforms](platforms)
   * [system](system)
+  * [toolset](toolset)
 
 Keywords may use the `\*` and `\*\*` wildcards to match more than one term or file. You may also use the modifiers `not` and `or` to build more complex conditions. Again, see the examples below for more information.
 
