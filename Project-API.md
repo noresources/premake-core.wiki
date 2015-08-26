@@ -70,6 +70,7 @@
 | [gccprefix](gccprefix)                         |  |
 | [group](group)                                 |  |
 | [icon](icon)                                   |  |
+| [ignoredefaultlibraries](ignoredefaultlibraries) | Specify a list of default libraries to ignore |
 | [imageoptions](imageoptions)                   |  |
 | [imagepath](imagepath)                         |  |
 | [implibdir](implibdir)                         |  |
