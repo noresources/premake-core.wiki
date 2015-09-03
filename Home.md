@@ -15,7 +15,7 @@ Welcome to the **Premake 5  User Guide**!
 * [Your First Script](Your-First-Script)
 * [Workspaces and Projects](Workspaces-and-Projects)
 * [Scopes and Inheritance](Scopes-and-Inheritance)
-* [Adding Source Files](Adding_Source_Files)
+* [Adding Source Files](Adding-Source-Files)
 * [Linking](Linking)
 * [Configurations and Platforms](Configurations_and_Platforms)
 * [Filters](Filters)
