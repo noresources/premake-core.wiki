@@ -8,7 +8,7 @@ files {
 }
 ```
 
-You can use wildcards in the file patterns to match a set of files. The wildcard **\*** will match files in one directory; the wildcard **\*\*** will match files in one directory and also recurse down into any subdirectories.
+You can use wildcards in the file patterns to match a set of files. The wildcard \* will match files in one directory; the wildcard \*\* will match files in one directory and also recurse down into any subdirectories.
 
 Files located in other directories should be specified relative to the script file. For example, if the script is located at **myproject/build** and the source files are at **myproject/src**, the files should be specified as
 
