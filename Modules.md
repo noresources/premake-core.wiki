@@ -2,21 +2,22 @@
 
 These modules are shipped as part of Premake, and may be used out of the box with any source or binary package.
 
-* [CodeLite](https://github.com/premake/premake-codelite) : CodeLite support
+* [CodeLite](https://github.com/premake/premake-codelite) : [CodeLite](http://www.codelite.org) support
 * [D](https://github.com/premake/premake-dlang) : [D](http://dlang.org) programming language support
-* [MonoDevelop](https://github.com/premake/premake-monodevelop) : MonoDevelop support
+* [MonoDevelop](https://github.com/premake/premake-monodevelop) : [MonoDevelop](http://www.monodevelop.com) support
 * [XCode](https://github.com/premake/premake-xcode) : XCode support
 
 ## Third-Party Modules ##
 
 These add-on modules are available from other developers; follow the links for more information. If you've developed a module you would like to share with others, feel free to add a link to the list!
 
-* [Android](https://github.com/TurkeyMan/premake-android) : Android NDK project support
+* [Android](https://github.com/TurkeyMan/premake-android) : [Android NDK](https://developer.android.com/ndk/) project support
 * [CompilationUnit](https://github.com/dcourtois/premake-compilationunit) : [Single compilation unit](https://en.wikipedia.org/wiki/Single_Compilation_Unit) support
-* [Eclipse](https://github.com/premake/premake-eclipse) : Eclipse support.
-* [Emscripten](https://github.com/TurkeyMan/premake-emscripten) : Emscripten support
-* [NaCL](https://github.com/TurkeyMan/premake-nacl) : Google Native Client support
-* [NetBeans](https://github.com/TurkeyMan/premake-netbeans) : NetBeans support
-* [Qt](https://github.com/dcourtois/premake-qt) : Qt support
+* [Eclipse](https://github.com/premake/premake-eclipse) : [Eclipse](http://www.eclipse.org) support.
+* [Emscripten](https://github.com/TurkeyMan/premake-emscripten) : [Emscripten](http://kripken.github.io/emscripten-site/) support
+* [NaCL](https://github.com/TurkeyMan/premake-nacl) : [Google Native Client](https://developer.chrome.com/native-client) support
+* [NetBeans](https://github.com/TurkeyMan/premake-netbeans) : [NetBeans](https://netbeans.org) support
+* [Qt](https://github.com/dcourtois/premake-qt) : [Qt](https://www.qt.io) support
+* [SlickEdit](https://github.com/TurkeyMan/premake-slickedit) : [SlickEdit](http://www.slickedit.com) support 
 * [VS-Tool](https://github.com/TurkeyMan/premake-vstool) : GCC and Clang toolset Visual Studio support via [vs-tool](https://github.com/juj/vs-tool)
 * [WinRT](https://github.com/LORgames/premake-winrt) : Windows Runtime support
