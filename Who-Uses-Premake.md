@@ -11,6 +11,7 @@ If you use Premake, feel free to add your organization or project to the lists b
 * [Simlaps.com](http://www.simlaps.com)
 * [Utomik](http://www.utomik.com/)
 * [WhiteMoonDreams](http://www.whitemoondreams.com)
+* [Xample](http://www.xample.ch/)
 
 ## Open Source Projects Using Premake ##
 
