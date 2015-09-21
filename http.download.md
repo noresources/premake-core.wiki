@@ -17,6 +17,10 @@ True if successful, otherwise nil and an error message.
 ### Examples ###
 
 ```lua
+http.download("http://example.com/file.zip", "file.zip")
+```
+
+```lua
 http.download("http://example.com/file.zip", "file.zip", nil, {"From: Premake", "Referer: Premake"})
 ```
 
