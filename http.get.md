@@ -6,7 +6,7 @@ http.get("url", progress, headers)
 
 ### Parameters ###
 
-`url` is the URL to be downloaded. `file` is the destination path where the resource will be saved. `progress` is an optional Lua callback function that receives two numeric arguments representing total and current download progress in bytes. `headers` is an optional Lua table with HTTP headers to be used on the request.
+`url` is the URL to be downloaded. `progress` is an optional Lua callback function that receives two numeric arguments representing total and current download progress in bytes. `headers` is an optional Lua table with HTTP headers to be used on the request.
 
 
 ### Return Value ###
