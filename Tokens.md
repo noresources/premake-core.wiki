@@ -73,7 +73,7 @@ postbuildcommands {
 You can use command tokens anywhere you specify a command line, including:
 
 * [buildcommands](buildcommands)
-* [cleancommands](buildcommands)
+* [cleancommands](cleancommands)
 * [os.execute](os.execute)
 * [os.executef](os.executef)
 * [postbuildcommands](postbuildcommands)
