@@ -1,4 +1,4 @@
-Downloads an HTTP resource from the specified URL.
+Downloads an HTTP resource from the specified URL to a file.
 
 ```lua
 http.download("url", "file", progress, headers)
