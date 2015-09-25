@@ -20,6 +20,7 @@
 * [Removes](Removing_Values)
 * [System Scripts](System_Scripts)
 * [Tokens](Tokens)
+* [HTTP support](http.download)
 
 ## New or Modified Globals ##
 
@@ -115,6 +116,9 @@
 * [require](require) (modified)
 
 * [debug.prompt](debug.prompt) (new)
+
+* [http.download](http.download) (new)
+* [http.get](http.get) (new)
 
 * [os.chmod](os.chmod) (new)
 * [os.islink](os.islink) (new)
