@@ -24,7 +24,7 @@ require "build/qt"
 
 ### System Modules ###
 
-You may also put your modules anywhere on [Premake's search paths](Locating_Scripts), for example in **~/.premake** or **~/.premake**. In this case no path information is needed, and you can simply call:
+You may also put your modules anywhere on [Premake's search paths](Locating_Scripts), for example in **~/.premake**. In this case no path information is needed, and you can simply call:
 
 ```lua
 require "qt"
