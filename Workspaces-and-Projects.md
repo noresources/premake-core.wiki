@@ -32,7 +32,7 @@ The primary purpose of a workspace is to act as a container for projects. A *pro
 Projects are defined using the [project](project) function. You must create the containing workspace first.
 
 ```lua
-workspace "MyWorkspace
+workspace "MyWorkspace"
   configurations { "Debug", "Release" }
 
 project "MyProject"
