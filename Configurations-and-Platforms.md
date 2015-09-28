@@ -9,7 +9,7 @@ workspace "MyWorkspace"
    configurations { "Debug", "Release" }
 ```
 
-You are not limited to these names, but can use whatever makes sense to your software project and build environment. For instance, if your project can be built as both as both static or shared libraries, you might use this instead:
+You are not limited to these names, but can use whatever makes sense to your software project and build environment. For instance, if your project can be built as both static or shared libraries, you might use this instead:
 
 ```lua
 workspace "MyWorkspace"
