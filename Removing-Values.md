@@ -1,7 +1,7 @@
 The remove...() set of functions remove one or more values from a list of configuration values. Every configuration list in the Premake API has a corresponding remove function: [flags()](flags) has removeflags(), [defines()](defines) has removedefines(), and so on.
 
 ```lua
-removes... { "values_to_remove" }
+remove... { "values_to_remove" }
 ```
 
 ## Applies To ##
