@@ -33,6 +33,11 @@ Use the .NET 3.0 Framework.
 framework "3.0"
 ```
 
+### Remarks ###
+
+This API is deprecated since 5.0, please use [dotnetframework](dotnetframework) instead.
+
 ### See Also ###
 
 * [clr](clr)
+* [dotnetframework](dotnetframework)
