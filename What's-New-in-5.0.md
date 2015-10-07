@@ -55,6 +55,7 @@
 * [debugstartupcommands](debugstartupcommands) (new)
 * [dependson](dependson) (new)
 * [disablewarnings](disablewarnings) (new)
+* [dotnetframework](dotnetframework) (new)
 * [editandcontinue](editandcontinue) (new)
 * [enablewarnings](enablewarnings) (new)
 * [endian](endian) (new)
