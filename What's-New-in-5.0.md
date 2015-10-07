@@ -16,7 +16,7 @@
 * [Per-Configuration File Lists](files)
 * [Per-File Configurations](configuration)
 * [Per-Project Configurations](Configurations_and_Platforms)
-* [Platforms](Configurations_and_Platforms)
+* [Platforms](Configurations-and-Platforms)
 * [Removes](Removing_Values)
 * [System Scripts](System_Scripts)
 * [Tokens](Tokens)
