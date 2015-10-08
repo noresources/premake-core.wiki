@@ -6,7 +6,7 @@ dependson { "project1", "project2", ... }
 
 ### Parameters ###
 
-One more sibling project names.
+One or more sibling project names.
 
 ### Applies To ###
 
