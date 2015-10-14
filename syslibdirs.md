@@ -20,19 +20,19 @@ Premake 5.0 or later.
 
 ### Examples ###
 
-Define two system include file search paths.
+Define two system library search paths.
 
 ```lua
-sysincludedirs { "../lua/include", "../zlib" }
+syslibdirs { "../lua/libs", "../zlib" }
 ```
 
 You can also use wildcards to match multiple directories. The * will match against a single directory, ** will recurse into subdirectories as well.
 
 ```lua
-sysincludedirs { "../includes/**" }
+syslibdirs { "../libs/**" }
 ```
 
 ### See Also ###
 
-* [includedirs](includedirs)
-* [syslibdirs](syslibdirs)
+* [libdirs](libdirs)
+* [sysincludedirs](sysincludedirs)
