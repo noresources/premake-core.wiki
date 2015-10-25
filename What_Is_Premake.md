@@ -1,1 +1,0 @@
-This page has moved, see [What Is Premake](What-Is-Premake)
