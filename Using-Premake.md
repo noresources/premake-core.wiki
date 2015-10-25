@@ -1,4 +1,4 @@
-*New to Premake? You might want to start with [What is Premake?](What_Is_Premake)*
+*New to Premake? You might want to start with [What is Premake?](What-Is-Premake)*
 
 
 ### Getting Premake ###
