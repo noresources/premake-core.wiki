@@ -17,7 +17,7 @@ Welcome to the **Premake 5  User Guide**!
 * [Scopes and Inheritance](Scopes-and-Inheritance)
 * [Adding Source Files](Adding-Source-Files)
 * [Linking](Linking)
-* [Configurations and Platforms](Configurations_and_Platforms)
+* [Configurations and Platforms](Configurations-and-Platforms)
 * [Filters](Filters)
 * [Build Settings](Build_Settings)
 * [Command Line Arguments](Command_Line_Arguments)
