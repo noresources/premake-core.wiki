@@ -14,7 +14,7 @@ By default, generated workspace, project, and rule files use their name the as t
 
 ### Applies To ###
 
-Project configurations.
+Workspaces, projects, and rule files.
 
 
 ### Examples ###
