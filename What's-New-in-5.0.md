@@ -40,7 +40,7 @@
 * [callingconvention](callingconvention) (new)
 * [cleancommands](cleancommands) (new)
 * [cleanextensions](cleanextensions) (new)
-* [clr](clr) (new)
+* [clr](clr) (new, replaces flags `Managed` and `Unsafe`)
 * [configfile](configfile) (new)
 * [configmap](configmap) (new)
 * [configuration](configuration) (retired)
@@ -56,7 +56,7 @@
 * [dependson](dependson) (new)
 * [disablewarnings](disablewarnings) (new)
 * [dotnetframework](dotnetframework) (new)
-* [editandcontinue](editandcontinue) (new)
+* [editandcontinue](editandcontinue) (new, replaces flag `NoEditAndContinue`)
 * [enablewarnings](enablewarnings) (new)
 * [endian](endian) (new)
 * [entrypoint](entrypoint) (new)
@@ -69,7 +69,7 @@
 * [filename](filename) (new)
 * [filter](filter) (new)
 * [flags](flags) (new values)
-* [floatingpoint](floatingpoint) (new)
+* [floatingpoint](floatingpoint) (new, replaces flags `FloatFast` and `FloatStrict`)
 * [forceincludes](forceincludes) (new)
 * [forceusings](forceusings) (new)
 * [fpu](fpu) (new)
@@ -83,10 +83,10 @@
 * [locale](locale) (new)
 * [makesettings](makesettings) (new)
 * [namespace](namespace) (new)
-* [nativewchar](nativewchar) (new)
+* [nativewchar](nativewchar) (new, replaces flag `NativeWChar`)
 * [newaction](newaction) (modified)
 * [objdir](objdir) (modified)
-* [optimize](optimize) (new)
+* [optimize](optimize) (new, replaces flags `OptimizeSize` and `OptimizeSpeed`)
 * [pic](pic) (new)
 * [platforms](platforms) (modified)
 * [postbuildmessage](postbuildmessage) (new)
@@ -107,8 +107,8 @@
 * [system](system) (new)
 * [toolset](toolset) (new)
 * [undefines](undefines) (new)
-* [vectorextensions](vectorextensions) (new)
-* [warnings](warnings) (new)
+* [vectorextensions](vectorextensions) (new, replaces flags `EnableSSE` and `EnableSSE2`)
+* [warnings](warnings) (new, replaces flags `ExtraWarnings` and `NoWarnings`)
 * [workspace](workspace) (new)
 
 ## New or Modified Lua library calls ##
@@ -135,10 +135,10 @@
 * [buildrule](buildrule)
 * [flags](flags): 
 	* Component
-	* EnableSSE: use [vectorextensions](vectorextensions) instead
+	* EnableSSE, EnableSSE2: use [vectorextensions](vectorextensions) instead
 	* ExtraWarnings, NoWarnings: use [warnings](warnings) instead
 	* FloatFast, FloatStrict: use [floatingpoint](floatingpoint) instead
 	* Managed, Unsafe: use [clr](clr) instead
 	* NativeWChar: use [nativewchar](nativewchar) instead
 	* NoEditAndContinue: use [editandcontinue](editandcontinue) instead
-	* Optimize: use [optimize](optimize) instead
+	* OptimizeSize, OptimizeSpeed: use [optimize](optimize) instead
