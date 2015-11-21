@@ -133,4 +133,12 @@
 ## Deprecated Values and Functions ##
 
 * [buildrule](buildrule)
-* [flags](flags): Component, EnableSSE, ExtraWarnings, FloatFast, FloatStrict, Managed, NativeWChar, NoEditAndContinue, NoWarnings, Optimize, Unsafe
+* [flags](flags): 
+	* Component
+	* EnableSSE: use [vectorextensions](vectorextensions) instead
+	* ExtraWarnings, NoWarnings: use [warnings](warnings) instead
+	* FloatFast, FloatStrict: use [floatingpoint](floatingpoint) instead
+	* Managed, Unsafe: use [clr](clr) instead
+	* NativeWChar: use [nativewchar](nativewchar) instead
+	* NoEditAndContinue: use [editandcontinue](editandcontinue) instead
+	* Optimize: use [optimize](optimize) instead
