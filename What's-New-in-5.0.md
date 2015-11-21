@@ -95,7 +95,7 @@
 * [project](project) (modified)
 * [propertydefinition](propertydefinition) (new)
 * [rebuildcommands](rebuildcommands) (new)
-* [rtti](rtti) (new)
+* [rtti](rtti) (new, replaces flag `NoRTTI`)
 * [rule](rule) (new)
 * [rules](rules) (new)
 * [runtime](runtime) (new)
@@ -141,4 +141,5 @@
 	* Managed, Unsafe: use [clr](clr) instead
 	* NativeWChar: use [nativewchar](nativewchar) instead
 	* NoEditAndContinue: use [editandcontinue](editandcontinue) instead
+	* NoRTTI: use [rtti](rtti) instead.
 	* OptimizeSize, OptimizeSpeed: use [optimize](optimize) instead
