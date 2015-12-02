@@ -1,4 +1,4 @@
-Secifies any additional dependencies for the target of a custom build rule.
+Specifies any additional dependencies for the target of a custom build rule.
 
 ```lua
 builddependencies { "files" }
