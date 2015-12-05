@@ -25,3 +25,5 @@ These add-on modules are available from other developers; follow the links for m
 * [VS-Tool](https://github.com/TurkeyMan/premake-vstool) : GCC and Clang toolset Visual Studio support via [vs-tool](https://github.com/juj/vs-tool)
 * [WinRT](https://github.com/LORgames/premake-winrt) : Windows Runtime support
 * [Generate compile_commands.json](https://github.com/tarruda/premake-export-compile-commands) : Export clang compilation database
+* [Platform test](https://github.com/tarruda/premake-platform-test) : Perform platform checks in your premake configuration.
+* [Pkgconfig](https://github.com/tarruda/premake-pkgconfig) : Pure lua implementation of pkgconfig for premake
