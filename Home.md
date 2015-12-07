@@ -3,7 +3,7 @@ Welcome to the **Premake 5  User Guide**!
 ## Getting Started ##
 
 * [What Is Premake?](What-Is-Premake)
-* [Getting Premake](Getting_Premake)
+* [Getting Premake](Getting-Premake)
 * [Using Premake](Using-Premake)
 * [Building Premake](Building-Premake)
 * [Getting Help](Getting_Help)
