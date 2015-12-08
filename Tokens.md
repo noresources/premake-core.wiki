@@ -46,7 +46,7 @@ file.name
 file.relpath
 
 -- These values are available on build and link targets
--- Replace "target" with one of "buildtarget" or "linktarget"
+-- Replace "target" with one of "cfg.buildtarget" or "cfg.linktarget"
 target.abspath
 target.basename
 target.bundlename
