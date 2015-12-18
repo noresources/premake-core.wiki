@@ -88,7 +88,7 @@
 | [linkoptions](linkoptions)                     | Additional linker options (passed directly to linker) |
 | [links](links)                                 |  |
 | [locale](locale)                               |  |
-| [location](location)                           |  |
+| [location](location)                           | Specifies the directory for the generated workspace/project file |
 | [makesettings](makesettings)                   |  |
 | [namespace](namespace)                         |  |
 | [nativewchar](nativewchar)                     |  |
