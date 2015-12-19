@@ -47,5 +47,5 @@ workspace "MyWorkspace"
 
 ### See Also ###
 
-* [Configurations and Platforms](Configurations_and_Platforms)
+* [Configurations and Platforms](Configurations-and-Platforms)
 * [configurations](configurations)
