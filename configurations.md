@@ -38,5 +38,5 @@ configurations { "Debug", "Release", "DebugDLL", "ReleaseDLL" }
 
 ## See Also ##
 
-* [Configurations and Platforms](Configurations_and_Platforms)
+* [Configurations and Platforms](Configurations-and-Platforms)
 * [platforms](platforms)
