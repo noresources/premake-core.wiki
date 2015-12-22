@@ -24,6 +24,7 @@
 | [buildoptions](buildoptions)                   | Additional build options (passed directly to compiler) |
 | [buildoutputs](buildoutputs)                   |  |
 | [callingconvention](callingconvention)         | Sets the function calling convention |
+| [characterset](characterset)                   | Set the character encoding |
 | [cleancommands](cleancommands)                 |  |
 | [cleanextensions](cleanextensions)             |  |
 | [clr](clr)                                     | Use Microsoft's Common Language Runtime |

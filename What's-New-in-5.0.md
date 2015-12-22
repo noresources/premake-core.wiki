@@ -37,6 +37,7 @@
 * [buildlog](buildlog) (new)
 * [buildmessage](buildmessage) (new)
 * [buildoutputs](buildoutputs) (new)
+* [characterset](characterset) (new)
 * [callingconvention](callingconvention) (new)
 * [cleancommands](cleancommands) (new)
 * [cleanextensions](cleanextensions) (new)
