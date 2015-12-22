@@ -207,7 +207,9 @@ onStart = function()
 end
 ```
 
-One more step: since we don't *always* want to escape values, Premake provides a separate call `p.x()` for those times when we do. For our example case, we really want to escape every property we write, so we should replace all of the `p.w()` with `p.x()`. So our final script looks like this:
+One more step: since we don't *always* want to escape values, Premake provides a separate call `p.x()` for those times when we do. For our example case, we really only need to worry about the workspace and solution names right now, since the other fields are limited to values which do not contain special characters (while there is no harm in using `p.x()` on values that do not contain special characters, there is a small performance hit which can add up for large projects).
+
+So our final script looks like this:
 
 ```lua
 -- lua/lua.lua
@@ -249,8 +251,8 @@ end
 function m.generateProject(prj)
 	p.push('project = {')
 	p.x('name = "%s",', prj.name)
-	p.x('uuid = "%s",', prj.uuid)
-	p.x('kind = "%s"', prj.kind)
+	p.w('uuid = "%s",', prj.uuid)
+	p.w('kind = "%s"', prj.kind)
 	p.pop('}')
 end
 
