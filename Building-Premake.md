@@ -15,7 +15,7 @@ Once the core source code has been cloned, you can bootstrap your first Premake 
 
     $ git submodule init
     $ git submodule update
-    $ nmake -f Boostrap.mak windows   # for Windows
+    $ nmake -f Bootstrap.mak windows   # for Windows
     $ make -f Bootstrap.mak osx       # for Mac OS X
     $ make -f Bootstrap.mak linux     # Linux and similar Posix systems
 
