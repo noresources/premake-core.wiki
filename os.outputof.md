@@ -1,7 +1,7 @@
 Runs a shell command and return the output.
 
 ```lua
-result = os.outputof("command")
+result, errorCode = os.outputof("command")
 ```
 
 ### Parameters ###
@@ -11,7 +11,7 @@ result = os.outputof("command")
 
 ### Return Value ###
 
-The output of the command.
+The output and error code of the command.
 
 
 ### Availability ###
