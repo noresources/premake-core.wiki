@@ -19,9 +19,11 @@ Once the core source code has been cloned, you can bootstrap your first Premake 
     $ make -f Bootstrap.mak osx       # for Mac OS X
     $ make -f Bootstrap.mak linux     # Linux and similar Posix systems
 
-If your system or toolset is not fully supported by the bootstrap Makefile, you will need to create new project files using an existing version of Premake. To do that, you will need to have a working Premake executable on your system.
+If your system or toolset is not fully supported by the bootstrap Makefile, you will need to create new project files using an existing version of Premake on most platforms, however on Windows you can optionally specify the version of visual studio to use for the bootstrap using the MSDEV macro as follows:
 
-Otherwise the easiest way to get one is by [downloading prebuilt binary package](http://premake.github.io/download.html). If a binary is not available for your system, or if you would prefer to build one yourself, grab the latest source code package from that same site and follow the steps in **Using a Source Code Package**, above.
+    $ nmake -f Bootstrap.mak MSDEV=vs2015 windows   # for Windows with Visual Studio 2015.
+
+On other platforms, if the bootstrap fails to build, you will need to have a working Premake executable on your system. The easiest way to get one is by [downloading prebuilt binary package](http://premake.github.io/download.html). If a binary is not available for your system, or if you would prefer to build one yourself, grab the latest source code package from that same site and follow the steps in **Using a Source Code Package**, above.
 
 Once you have a working Premake available, you can generate the project files for your toolset by running a command like the following in the top-level Premake directory:
 
