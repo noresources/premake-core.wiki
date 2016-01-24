@@ -1,4 +1,4 @@
-Specifies how a file or set of files should be treated during the compilation process. It is usually paired with a filter to select a file set. If no build action is specified for a file a default action will be used, based on the file's extension.
+Specifies how a file or set of files should be treated during the compilation process. It is usually paired with a filter to select a file set. If no build action is specified for a file a default action will be used, based on the file's extension. Buildactions are only supported in C# projects.
 
 ```lua
 buildaction ("action")
@@ -27,6 +27,8 @@ The descriptive actions such as **Component**, **Form*, and **UserControl** are 
 File configurations.
 
 ### Availability ###
+
+Build actions are only supported for C# projects, and will be ignored for other project types.
 
 `Compile`, `Copy`, `Embed`, and `None` are available in Premake 4.4 or later. All actions are available in Premake 5.0 or later.
 
