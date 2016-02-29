@@ -3,6 +3,7 @@ I am filling this in as I discover missing functionality in the various exporter
 
 | Feature                        | vcproj | vcxproj | csproj | make(C) | make(C#) | xcode |
 |--------------------------------|--------|---------|--------|---------|----------|-------|
+| buildaction()                  | No     | No      | Yes    | No      | Yes      | No    |
 | buildlog()                     | No     | Yes     | No     | No      | No       | No    |
 | cleanextensions()              | No     | Yes     | No     | No      | No       | No    |
 | Command tokens                 | Yes    | Yes     | Yes    | Yes     | No       | Yes   |
