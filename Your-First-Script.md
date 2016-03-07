@@ -5,7 +5,7 @@ Let's start by configuring a build for the traditional ["Hello, world!" program]
 #include <stdio.h>
 
 int main(void) {
-   puts("Hello, word!");
+   puts("Hello, world!");
    return 0;
 }
 ```
