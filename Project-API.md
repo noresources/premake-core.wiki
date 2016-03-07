@@ -51,6 +51,7 @@
 | [disablewarnings](disablewarnings)             |  |
 | [display](display)                             |  |
 | [editandcontinue](editandcontinue)             |  |
+| [editorintegration](editorintegration)         | Enable or disable IDE integration |
 | [enablewarnings](enablewarnings)               |  |
 | [endian](endian)                               |  |
 | [entrypoint](entrypoint)                       | Specify the program entry point function |
