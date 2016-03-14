@@ -31,6 +31,7 @@ workspace "MyWorkspace"
 ### See Also ###
 
 * [project](project)
+* [group](group)
 * [configuration](configuration)
 * [location](location)
 * [filename](filename)
