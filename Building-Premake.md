@@ -19,6 +19,8 @@ Once the core source code has been cloned, you can bootstrap your first Premake 
     $ make -f Bootstrap.mak osx       # for Mac OS X
     $ make -f Bootstrap.mak linux     # Linux and similar Posix systems
 
+**Visual C++ Note:** To successfully compile on Windows with Visual C++ you must run `vcvars32.bat` first! if you don't have Visual C++ as part of your environment variables then you need to use the full path like so `c:\Program Files (x86)\Microsoft Visual Studio <version>\VC\bin\vcvars32.bat` and run it from there.
+
 If your system or toolset is not fully supported by the bootstrap Makefile, you will need to create new project files using an existing version of Premake on most platforms, however on Windows you can optionally specify the version of visual studio to use for the bootstrap using the MSDEV macro as follows:
 
     $ nmake -f Bootstrap.mak MSDEV=vs2015 windows   # for Windows with Visual Studio 2015.
