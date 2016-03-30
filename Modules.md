@@ -27,3 +27,4 @@ These add-on modules are available from other developers; follow the links for m
 * [Generate compile_commands.json](https://github.com/tarruda/premake-export-compile-commands) : Export clang compilation database
 * [Platform test](https://github.com/tarruda/premake-platform-test) : Perform platform checks in your premake configuration.
 * [Pkgconfig](https://github.com/tarruda/premake-pkgconfig) : Pure lua implementation of pkgconfig for premake
+* [CMake](https://github.com/Geequlim/premake-modules/tree/master/cmake) : CMakeLists exporter for premake
