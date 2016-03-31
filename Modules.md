@@ -14,6 +14,7 @@ These add-on modules are available from other developers; follow the links for m
 * [Android](https://github.com/TurkeyMan/premake-android) : [Android NDK](https://developer.android.com/ndk/) project support
 * [Android.mk](https://github.com/Meoo/premake-androidmk) : Generator for Android NDK's [ndk-build system](https://developer.android.com/ndk/guides/build.html)
 * [CompilationUnit](https://github.com/dcourtois/premake-compilationunit) : [Single compilation unit](https://en.wikipedia.org/wiki/Single_Compilation_Unit) support
+* [CMake](https://github.com/Geequlim/premake-modules/tree/master/cmake) : CMakeLists exporter for premake
 * [Eclipse](https://github.com/premake/premake-eclipse) : [Eclipse](http://www.eclipse.org) support.
 * [Emscripten](https://github.com/TurkeyMan/premake-emscripten) : [Emscripten](http://kripken.github.io/emscripten-site/) support
 * [GitHub Packages](https://github.com/mversluys/premake-github-package) : Consume libraries directly from GitHub releases
@@ -27,4 +28,4 @@ These add-on modules are available from other developers; follow the links for m
 * [Generate compile_commands.json](https://github.com/tarruda/premake-export-compile-commands) : Export clang compilation database
 * [Platform test](https://github.com/tarruda/premake-platform-test) : Perform platform checks in your premake configuration.
 * [Pkgconfig](https://github.com/tarruda/premake-pkgconfig) : Pure lua implementation of pkgconfig for premake
-* [CMake](https://github.com/Geequlim/premake-modules/tree/master/cmake) : CMakeLists exporter for premake
+* [Pkgconfig](https://github.com/Geequlim/premake-modules/tree/master/pkgconfig) : pkg-config loader for premake
