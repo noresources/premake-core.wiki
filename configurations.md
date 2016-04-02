@@ -6,7 +6,7 @@ configurations { "names" }
 
 A configuration encapsulates a collection of build settings, allowing the developer to easily switch between them. "Debug" and "Release" are the most common configuration names.
 
-For more information, see [Configurations and Platforms](Configurations_and_Platforms).
+For more information, see [Configurations and Platforms](Configurations-and-Platforms).
 
 ### Parameters ###
 
@@ -38,5 +38,5 @@ configurations { "Debug", "Release", "DebugDLL", "ReleaseDLL" }
 
 ## See Also ##
 
-* [Configurations and Platforms](Configurations_and_Platforms)
+* [Configurations and Platforms](Configurations-and-Platforms)
 * [platforms](platforms)
