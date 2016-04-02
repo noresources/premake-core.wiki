@@ -4,7 +4,7 @@ Specifies a set of build platforms, which act as another configuration axis when
 platforms { "names" }
 ```
 
-The platforms listed here are just names to be displayed in the IDE, with no intrinsic meaning. A platform named "x86_64" will not create a 64-bit build; the appropriate architecture still must be specified. For more information, see [Configurations and Platforms](Configurations_and_Platforms).
+The platforms listed here are just names to be displayed in the IDE, with no intrinsic meaning. A platform named "x86_64" will not create a 64-bit build; the appropriate architecture still must be specified. For more information, see [Configurations and Platforms](Configurations-and-Platforms).
 
 ### Parameters ###
 
