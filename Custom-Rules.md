@@ -15,7 +15,7 @@ rule "MyCustomRule"
   fileExtension ".xyz"
 
   buildmessage 'Compiling %(Filename) with MyCustomCC'
-  buildcommand 'MyCustomCC.exe -c "%(FullPath)" -o "%(IntDir)/%(Filename).obj"'
+  buildcommands 'MyCustomCC.exe -c "%(FullPath)" -o "%(IntDir)/%(Filename).obj"'
   buildoutputs '%(IntDir)/%(Filename).obj"'
 ```
 
