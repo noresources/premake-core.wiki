@@ -21,7 +21,7 @@ Premake 5.0 or later.
 
 ### Examples ###
 
-Create a new rule named "luac". For a more complete example, see [Custom Rules](Custom_Rules).
+Create a new rule named "luac". For a more complete example, see [Custom Rules](Custom-Rules).
 
 ```lua
 rule "luac"
@@ -30,7 +30,7 @@ rule "luac"
 
 ### See Also ###
 
-* [Custom Rules](Custom_Rules)
+* [Custom Rules](Custom-Rules)
 * [externalrule](externalrule)
 * [propertydefinition](propertydefinition)
 * [rules](rules)
