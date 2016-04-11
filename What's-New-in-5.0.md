@@ -58,6 +58,7 @@
 * [disablewarnings](disablewarnings) (new)
 * [dotnetframework](dotnetframework) (new)
 * [editandcontinue](editandcontinue) (new, replaces flag `NoEditAndContinue`)
+* [editorintegration](editorintegration) (new)
 * [enablewarnings](enablewarnings) (new)
 * [endian](endian) (new)
 * [entrypoint](entrypoint) (new)
