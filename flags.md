@@ -37,6 +37,8 @@ flags { "flag_list" }
 | Unicode               | Enable Unicode strings. If not specified, the default toolset behavior is used. |
 | WinMain               | Use `WinMain()` as entry point for Windows applications, rather than the default `main()`. |
 | WPF                   | Mark the project as using Windows Presentation Framework, rather than WinForms. |
+| C++11                 | Pass the c++11 flag to the gcc/clang compilers (msvc ignores this currently) |
+| C++14                 | Pass the c++14 flag to the gcc/clang compilers (msvc ignores this currently) |
 
 Flags are often extended by external modules:
 * [D language flags](https://github.com/premake/premake-dlang/wiki/flags)
