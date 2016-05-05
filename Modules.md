@@ -13,6 +13,7 @@ These add-on modules are available from other developers; follow the links for m
 
 * [Android](https://github.com/TurkeyMan/premake-android) : [Android NDK](https://developer.android.com/ndk/) project support
 * [Android.mk](https://github.com/Meoo/premake-androidmk) : Generator for Android NDK's [ndk-build system](https://developer.android.com/ndk/guides/build.html)
+* [Autoconf](https://github.com/Blizzard/premake-autoconf) : Autoconf tools for premake
 * [CMake](https://github.com/Geequlim/premake-modules/tree/master/cmake) : CMakeLists exporter for premake
 * [CompilationUnit](https://github.com/dcourtois/premake-compilationunit) : [Single compilation unit](https://en.wikipedia.org/wiki/Single_Compilation_Unit) support
 * [Eclipse](https://github.com/premake/premake-eclipse) : [Eclipse](http://www.eclipse.org) support.
