@@ -25,11 +25,6 @@ local res = http.get("http://example.com/api.json", nil, {"From: Premake", "Refe
 ```
 
 
-### Remarks ###
-
-HTTPS requests are not supported yet.
-
-
 ### Availability ###
 
 Premake 5.0 or later.
