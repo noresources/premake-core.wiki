@@ -25,11 +25,6 @@ http.download("http://example.com/file.zip", "file.zip", nil, {"From: Premake", 
 ```
 
 
-### Remarks ###
-
-HTTPS requests are not supported yet.
-
-
 ### Availability ###
 
 Premake 5.0 or later.
