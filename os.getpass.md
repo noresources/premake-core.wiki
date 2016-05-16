@@ -1,7 +1,7 @@
 Prompt the user to enter a password.
 
 ```lua
-password = os.getcwd('please enter your password:')
+password = os.getpass('please enter your password:')
 ```
 
 ### Parameters ###
