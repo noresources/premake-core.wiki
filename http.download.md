@@ -54,7 +54,7 @@ end
 local result = http.download("http://example.com/file.zip", "file.zip" {
     progress = progress,
     headers = { "From: Premake", "Referer: Premake" }, 
-    userpwd = 'username:password'
+    userpwd = "username:password"
 })
 ```
 
