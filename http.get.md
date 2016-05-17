@@ -51,7 +51,7 @@ end
 local result = http.get("http://example.com/api.json", {
     progress = progress,
     headers = { "From: Premake", "Referer: Premake" }, 
-    userpwd = 'username:password'
+    userpwd = "username:password"
 })
 ```
 
