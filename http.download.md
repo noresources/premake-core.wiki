@@ -40,7 +40,7 @@ True if successful, otherwise nil and an error message.
 ### Examples ###
 
 ```lua
-local result = http.get("http://example.com/file.zip", "file.zip")
+local result = http.download("http://example.com/file.zip", "file.zip")
 ```
 
 ```lua
@@ -51,7 +51,7 @@ function progress(total, current)
   print("Download progress (" .. percent .. "%/100%)")
 end
 
-local result = http.get("http://example.com/file.zip", "file.zip" {
+local result = http.download("http://example.com/file.zip", "file.zip" {
     progress = progress,
     headers = { "From: Premake", "Referer: Premake" }, 
     userpwd = 'username:password'
