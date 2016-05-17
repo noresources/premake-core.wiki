@@ -23,7 +23,7 @@ Resource as a string if successful, otherwise nil and an error message.
 ### Examples ###
 
 ```lua
-local result = http.get("http://example.com/api.json")
+local result, error = http.get("http://example.com/api.json")
 ```
 
 ```lua
@@ -34,7 +34,7 @@ function progress(total, current)
   print("Download progress (" .. percent .. "%/100%)")
 end
 
-local result = http.get("http://example.com/api.json", {
+local result, error = http.get("http://example.com/api.json", {
     progress = progress,
     headers = { "From: Premake", "Referer: Premake" }, 
     userpwd = "username:password"
