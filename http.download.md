@@ -1,13 +1,36 @@
 Downloads an HTTP resource from the specified URL to a file.
 
 ```lua
-http.download("url", "file", progress, headers)
+http.download(url, file, { options })
 ```
 
 ### Parameters ###
 
-`url` is the URL to be downloaded. `file` is the destination path where the resource will be saved. `progress` is an optional Lua callback function that receives two numeric arguments representing total and current download progress in bytes. `headers` is an optional Lua table with HTTP headers to be used on the request.
+`url` is the URL to be downloaded. 
 
+`file` is the destination file that will be written to.
+
+`options` is a table of options used for this http retrieval
+
+ * `progress` is a Lua callback function that receives two numeric arguments representing total and current download progress in bytes. 
+ * `headers` is a Lua table with HTTP headers to be used on the request.
+ * `userpwd` is a username and optional password in the format of username:password which will be used to authenticate the request
+ * `username` is the username which will be used to authenticate the request
+ * `password` is the password which will be used to authenticate the request
+
+### Backward compatible function signature ###
+
+The previous signature of this function was
+
+```lua
+http.download(url, file, progress, headers)
+```
+
+and continues to be supported. This is equivalent to
+
+```lua
+http.download(url, file, { progress = progress, headers = headers })
+```
 
 ### Return Value ###
 
@@ -17,11 +40,22 @@ True if successful, otherwise nil and an error message.
 ### Examples ###
 
 ```lua
-http.download("http://example.com/file.zip", "file.zip")
+local result = http.get("http://example.com/file.zip", "file.zip")
 ```
 
 ```lua
-http.download("http://example.com/file.zip", "file.zip", nil, {"From: Premake", "Referer: Premake"})
+function progress(total, current)
+  local ratio = current / total;
+  ratio = math.min(math.max(ratio, 0), 1);
+  local percent = math.floor(ratio * 100);
+  print("Download progress (" .. percent .. "%/100%)")
+end
+
+local result = http.get("http://example.com/file.zip", "file.zip" {
+    progress = progress,
+    headers = { "From: Premake", "Referer: Premake" }, 
+    userpwd = 'username:password'
+})
 ```
 
 
