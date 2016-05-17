@@ -18,19 +18,6 @@ http.download(url, file, { options })
  * `username` is the username which will be used to authenticate the request
  * `password` is the password which will be used to authenticate the request
 
-### Backward compatible function signature ###
-
-The previous signature of this function was
-
-```lua
-http.download(url, file, progress, headers)
-```
-
-and continues to be supported. This is equivalent to
-
-```lua
-http.download(url, file, { progress = progress, headers = headers })
-```
 
 ### Return Value ###
 
@@ -58,6 +45,19 @@ local result = http.download("http://example.com/file.zip", "file.zip" {
 })
 ```
 
+### Backward compatible function signature ###
+
+The previous signature of this function was
+
+```lua
+http.download(url, file, progress, headers)
+```
+
+and continues to be supported. This is equivalent to
+
+```lua
+http.download(url, file, { progress = progress, headers = headers })
+```
 
 ### Availability ###
 
