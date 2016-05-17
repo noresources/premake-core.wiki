@@ -16,20 +16,6 @@ http.get(url, { options })
  * `username` is the username which will be used to authenticate the request
  * `password` is the password which will be used to authenticate the request
 
-### Backward compatible function signature ###
-
-The previous signature of this function was
-
-```lua
-http.get(url, progress, headers)
-```
-
-and continues to be supported. This is equivalent to
-
-```lua
-http.get(url, { progress = progress, headers = headers })
-```
-
 ### Return Value ###
 
 Resource as a string if successful, otherwise nil and an error message.
@@ -53,6 +39,20 @@ local result = http.get("http://example.com/api.json", {
     headers = { "From: Premake", "Referer: Premake" }, 
     userpwd = "username:password"
 })
+```
+
+### Backward compatible function signature ###
+
+The previous signature of this function was
+
+```lua
+http.get(url, progress, headers)
+```
+
+and continues to be supported. This is equivalent to
+
+```lua
+http.get(url, { progress = progress, headers = headers })
 ```
 
 ### Availability ###
