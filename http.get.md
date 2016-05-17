@@ -8,7 +8,7 @@ http.get(url, { options })
 
 `url` is the URL to be downloaded. 
 
-`options` is a table of options used for this http retrieval
+`options` is a table of options used for this HTTP retrieval
 
  * `progress` is a Lua callback function that receives two numeric arguments representing total and current download progress in bytes. 
  * `headers` is a Lua table with HTTP headers to be used on the request.
