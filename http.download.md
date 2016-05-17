@@ -38,7 +38,7 @@ function progress(total, current)
   print("Download progress (" .. percent .. "%/100%)")
 end
 
-local result, error = http.download("http://example.com/file.zip", "file.zip" {
+local result, error = http.download("http://example.com/file.zip", "file.zip", {
     progress = progress,
     headers = { "From: Premake", "Referer: Premake" }, 
     userpwd = "username:password"
