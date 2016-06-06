@@ -16,14 +16,22 @@ http.get(url, { options })
  * `username` is the username which will be used to authenticate the request
  * `password` is the password which will be used to authenticate the request
 
-### Return Value ###
+### Return Values ###
 
-Resource as a string if successful, otherwise nil and an error message.
+There are three return values.
+
+```lua
+resource, result_str, response_code = http.get(url, { options })
+```
+
+ * `resource` is the content that was retrieved or nil if it could not be retrieved.
+ * `result_str` is set to "OK" if successful or contains a description
+ * `result_code` is the HTTP [result code](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html) of the get. 
 
 ### Examples ###
 
 ```lua
-local result, error = http.get("http://example.com/api.json")
+local resource, result_str, response_code = http.get("http://example.com/api.json")
 ```
 
 ```lua
@@ -34,7 +42,7 @@ function progress(total, current)
   print("Download progress (" .. percent .. "%/100%)")
 end
 
-local result, error = http.get("http://example.com/api.json", {
+local resource, result_str, response_code = http.get("http://example.com/api.json", {
     progress = progress,
     headers = { "From: Premake", "Referer: Premake" }, 
     userpwd = "username:password"
