@@ -18,16 +18,21 @@ http.download(url, file, { options })
  * `username` is the username which will be used to authenticate the request
  * `password` is the password which will be used to authenticate the request
 
+### Return Values ###
 
-### Return Value ###
+There are two return values.
 
-True if successful, otherwise nil and an error message.
+```lua
+result_str, response_code = http.download("http://example.com/file.zip", "file.zip")
+```
 
+ * `result_str` is set to "OK" if successful or contains a description of the failure.
+ * `result_code` is the HTTP [result code](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html) of the download. 
 
 ### Examples ###
 
 ```lua
-local result, error = http.download("http://example.com/file.zip", "file.zip")
+local result_str, response_code = http.download("http://example.com/file.zip", "file.zip")
 ```
 
 ```lua
@@ -38,7 +43,7 @@ function progress(total, current)
   print("Download progress (" .. percent .. "%/100%)")
 end
 
-local result, error = http.download("http://example.com/file.zip", "file.zip", {
+local result_str, response_code = http.download("http://example.com/file.zip", "file.zip", {
     progress = progress,
     headers = { "From: Premake", "Referer: Premake" }, 
     userpwd = "username:password"
