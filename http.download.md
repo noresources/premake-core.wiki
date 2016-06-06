@@ -23,7 +23,7 @@ http.download(url, file, { options })
 There are two return values.
 
 ```lua
-result_str, response_code = http.download("http://example.com/file.zip", "file.zip")
+result_str, response_code = http.download(url, file, { options })
 ```
 
  * `result_str` is set to "OK" if successful or contains a description of the failure.
