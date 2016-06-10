@@ -89,6 +89,7 @@
 | [libdirs](libdirs)                             |  |
 | [linkoptions](linkoptions)                     | Additional linker options (passed directly to linker) |
 | [links](links)                                 |  |
+| [linkgroups](linkgroups)                       | Turn on/off linkgroups for gcc/clang |
 | [locale](locale)                               |  |
 | [location](location)                           | Specifies the directory for the generated workspace/project file |
 | [makesettings](makesettings)                   |  |
