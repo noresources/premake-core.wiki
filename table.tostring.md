@@ -6,8 +6,8 @@ table.tostring(tbl, recurse)
 
 ### Parameters ###
 
-`tbl` is the table to be formatted. *recurse* is a boolean; if true any sub-tables will also be formatted.
-
+- `tbl` is the table to be formatted. 
+- *recurse* is an optional integer indicating the depth of recursion
 
 ### Return Value ###
 
