@@ -32,7 +32,6 @@ flags { "flag_list" }
 | OmitDefaultLibrary    | Omit the specification of a runtime library in object files.        |
 | ShadowedVariables     | Warn when a variable, type declaration, or function is shadowed.    |
 | StaticRuntime         | Perform a static link against the standard runtime libraries.       |
-| Symbols               | Generate debugging information.                                     |
 | UndefinedIndentifiers | Warn if an undefined identifier is evaluated in an #if directive.   |
 | Unicode               | Enable Unicode strings. If not specified, the default toolset behavior is used. |
 | WinMain               | Use `WinMain()` as entry point for Windows applications, rather than the default `main()`. |
