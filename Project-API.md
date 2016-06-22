@@ -120,6 +120,8 @@
 | [workspace](workspace)                         |  |
 | [startproject](startproject)                   |  |
 | [strictaliasing](strictaliasing)               |  |
+| [symbols](symbols)                             | Turn symbol generation on/off |
+| [symbolspath](symbolspath)                     | Allows you to specify the target location of the symbols |
 | [sysincludedirs](sysincludedirs)               |  |
 | [syslibdirs](syslibdirs)                       |  |
 | [system](system)                               |  |
