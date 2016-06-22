@@ -33,7 +33,6 @@ flags { "flag_list" }
 | ShadowedVariables     | Warn when a variable, type declaration, or function is shadowed.    |
 | StaticRuntime         | Perform a static link against the standard runtime libraries.       |
 | UndefinedIndentifiers | Warn if an undefined identifier is evaluated in an #if directive.   |
-| Unicode               | Enable Unicode strings. If not specified, the default toolset behavior is used. |
 | WinMain               | Use `WinMain()` as entry point for Windows applications, rather than the default `main()`. |
 | WPF                   | Mark the project as using Windows Presentation Framework, rather than WinForms. |
 | C++11                 | Pass the c++11 flag to the gcc/clang compilers (msvc ignores this currently) |
@@ -53,8 +52,8 @@ Unless otherwise noted, Premake 5.0 or later.
 ### Examples ###
 
 ```lua
--- Create symbols for better debugging experience
-flags { "Symbols" }
+-- Perform a static link against the standard runtime libraries
+flags { "StaticRuntime" }
 
 ```
 
