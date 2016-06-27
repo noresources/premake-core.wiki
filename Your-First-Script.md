@@ -117,7 +117,7 @@ For functions that accept a list of values, you may supply a list using Lua's cu
 
 ```lua
 defines { "DEBUG", "TRACE" }  -- defines multiple values using list syntax
-defines { "NEBUG" }           -- defines a single value using list syntax
+defines { "NDEBUG" }           -- defines a single value using list syntax
 defines "NDEBUG"              -- defines a single value as a simple string
 ```
 
