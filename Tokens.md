@@ -28,6 +28,7 @@ wks.location
 
 prj.name
 prj.language
+prj.group
 
 cfg.architecture
 cfg.buildcfg
