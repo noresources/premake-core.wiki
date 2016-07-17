@@ -1,5 +1,17 @@
 Welcome to the **Premake 5  User Guide**!
 
+## noresources changes
+Each change to premake has its own branch
+### linkmode
+For macOS and Linux
+
+Define a new `linkmode` API to select how sibling shared libraries should be linked and how to set
+* `linkmode "Default"`: Use RPATH (the new default behavior)
+* `linkmode "System"`: Use -l/-L (same as RelativeLinks flags)
+* `linkmode "Absolute"`: links using shared library full path
+
+For more information, see the [Google group discussion](https://groups.google.com/forum/#!topic/premake-development/h_jWScfbBb0)
+
 ## Getting Started ##
 
 * [What Is Premake?](What-Is-Premake)
